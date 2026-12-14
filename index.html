@@ -541,6 +541,22 @@ details>summary::-webkit-details-marker{display:none}
 .faq summary svg{flex:0 0 auto;transition:transform .2s;opacity:.6}
 .faq details[open] summary svg{transform:rotate(180deg)}
 .faq p{margin:0;padding:0 18px 16px;font-size:14px;line-height:1.6}
+.fold{margin-top:4px;border-radius:16px;background:#fff;border:1.5px solid #e4f1ee}
+.fold>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:8px 16px;font-size:14px;font-weight:700;color:var(--metal);border-radius:16px}
+.fold>summary>span:first-child{display:inline-flex;align-items:center;gap:8px}
+.fold>summary:hover{background:var(--mint-2)}
+.fold-hint{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--metal);opacity:.75;white-space:nowrap}
+.fold-hint::after{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+.fold[open]>summary .fold-hint::after{transform:rotate(180deg)}
+.fold[open]>summary{border-radius:16px 16px 0 0}
+.action-card .fold{margin-bottom:4px}
+.demo-fab{right:16px;bottom:16px;gap:8px;padding:6px 6px 6px 16px;background:#fff;color:var(--metal);border:2px solid var(--green);box-shadow:0 10px 30px rgba(51,78,93,.25)}
+.df-t{display:flex;flex-direction:column;line-height:1.15}
+.df-t small{font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
+.df-t b{font-size:13px}
+.demo-fab button{width:38px;height:38px;background:var(--metal);color:#fff}
+.demo-fab button:hover{background:var(--green)}
+.demo-fab button[disabled]{opacity:.35;cursor:not-allowed;background:var(--metal)}
 .hint-express{display:flex;gap:8px;align-items:center;margin-top:8px;padding:8px 12px;border-radius:10px;background:var(--mint);color:var(--green-text);font-size:13px;font-weight:700}
 
 /* ---------- Pied de page du site (inchangé) ---------- */
@@ -754,8 +770,7 @@ dialog .dlg-h .icon-btn:hover{background:var(--mint);color:var(--metal)}
   .tabbar a[aria-current="page"] .tb-ic{color:var(--green)}
   .tb-ic{position:relative;display:flex}
   .tb-badge{position:absolute;top:-4px;right:-9px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--green);color:#fff;font-size:10px;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
-  .demo-fab{bottom:86px;padding-left:6px}
-  .demo-fab span{display:none}
+  .demo-fab{bottom:84px;right:12px}
   .toast{bottom:92px}
   dialog{width:100vw;max-width:100vw;margin:auto 0 0;max-height:88vh;border-radius:24px 24px 0 0}
   dialog[open]{animation:sheet .25s cubic-bezier(.2,.8,.2,1)}
@@ -1293,8 +1308,8 @@ V['24h-dentaire'] = () => {
   <section id="h24-action" class="action-card">
     <div class="sec-row"><h2 class="sec-t" style="margin:0">Action dentaire</h2><span class="badge">Inscription · sans paiement</span></div>
     <p class="lead" style="margin:6px 0 14px">Mettez-vous à plusieurs cabinets pour faire baisser le prix.</p>
-    <details class="more" ${keep('h24why')}><summary>${ico('info2', 15, 2.2)} Pas un achat : comment ça se passe ?</summary>
-      <p class="muted" style="margin:4px 0 0">Ici, ce n'est pas un achat : pas de panier, pas de commande, pas de paiement. Vous inscrivez votre cabinet comme demandeur. Quand un palier est atteint, nous vous rappelons pour passer commande au prix du palier. Un cabinet compte pour 1, quelle que soit la quantité. Prix TTC, réservés aux professionnels de santé.</p></details>
+    <details class="fold" ${keep('h24why')}><summary><span>${ico('info2', 17, 2.2)} Pas un achat : comment ça se passe ?</span><span class="fold-hint">Lire</span></summary>
+      <p class="muted" style="margin:0;padding:0 16px 14px">Ici, ce n'est pas un achat : pas de panier, pas de commande, pas de paiement. Vous inscrivez votre cabinet comme demandeur. Quand un palier est atteint, nous vous rappelons pour passer commande au prix du palier. Un cabinet compte pour 1, quelle que soit la quantité. Prix TTC, réservés aux professionnels de santé.</p></details>
     ${steps([
       ['Vous vous inscrivez', 'Choisissez un produit et cliquez sur « Je m\'inscris au groupe ». Sans paiement.'],
       ['Les cabinets s\'ajoutent', 'La barre avance à chaque nouveau cabinet inscrit. Partagez l\'offre à vos confrères pour aller plus vite.'],
@@ -1494,8 +1509,8 @@ V['offres'] = () => {
       <span class="pbtn pbtn-white">${journey().vipUnlocked ? 'Rejoindre le groupe' : S.newsletter ? 'Voir le Club oofti' : 'Rejoindre le Club oofti'}</span></div>
     <span class="ob-art" aria-hidden="true">${ico('ticket', 64, 1.4)}</span>
   </a>
-  ${CART_LIVE ? '' : `<details class="card cart-sim-card" ${keep('cart')}><summary>Simulation du panier (démo) · ${eur(S.cart.total)}${S.cart.cats.length ? ' · ' + esc(S.cart.cats.join(', ')) : ''}</summary>
-    <div class="cart-sim" style="background:none;padding:14px 0 0">
+  ${CART_LIVE ? '' : `<details class="fold" ${keep('cart')}><summary><span>${ico('cart', 17, 2)} Panier simulé (démo) · ${eur(S.cart.total)}${S.cart.cats.length ? ' · ' + esc(S.cart.cats.join(', ')) : ''}</span><span class="fold-hint">Modifier</span></summary>
+    <div class="cart-sim" style="background:none;padding:4px 16px 16px">
       <div class="fld" style="max-width:180px"><label for="cart-total">Montant du panier</label><input class="input" id="cart-total" type="number" min="0" step="10" value="${S.cart.total}" inputmode="decimal"></div>
       <fieldset class="fld" style="border:0;padding:0;margin:0;flex:1;min-width:260px"><legend class="lbl">Catégories dans le panier</legend><div class="filters">${CONFIG.CART_CATEGORIES.map((c) => `<label class="filter cat-chip ${S.cart.cats.includes(c) ? 'on' : ''}"><input type="checkbox" class="sr" data-cat="${esc(c)}" ${S.cart.cats.includes(c) ? 'checked' : ''}>${esc(c)}</label>`).join('')}</div></fieldset>
     </div></details>`}`;
@@ -1677,14 +1692,15 @@ V['club'] = () => `
       ? `<span class="htag htag-strong">${ico('check', 15, 3)} Vous êtes membre</span><button class="linkbtn" data-act="nl-leave-ask" style="color:#fff">Se désabonner</button>`
       : `<button class="btn btn-onLight" data-act="nl-join">Rejoindre le Club oofti</button>`}</div>
   </section>
-  <details class="card more-card" ${keep('clubmore')}><summary>Ce que vous recevez</summary>
-    <div class="perks" style="margin-top:14px">
+  <section>
+    <h2 class="sec-t">Ce que vous recevez</h2>
+    <div class="perks">
       <div class="perk"><span class="ico">${ico('tag', 22)}</span><b>Offres réservées</b><span>Promotions et ventes flash, envoyées d'abord aux membres.</span></div>
       <div class="perk"><span class="ico">${ico('spark', 22)}</span><b>Opportunités</b><span>Nouveautés, lancements de marques, déstockages.</span></div>
       <div class="perk"><span class="ico">${ico('news', 22)}</span><b>Actualités du métier</b><span>Ce qui change pour votre cabinet, expliqué simplement.</span></div>
     </div>
-    <p class="muted" style="margin:12px 0 0">Envoyé à ${esc(S.account.email || "l'e-mail de votre compte")}.</p>
-  </details>`;
+    <p class="muted" style="margin:12px 4px 0">Envoyé à ${esc(S.account.email || "l'e-mail de votre compte")}.</p>
+  </section>`;
 
 V['vip'] = () => {
   const J = journey(), need = J.vipOrders, done = Math.min(S.orders, need), left = Math.max(0, need - S.orders), unlocked = J.vipUnlocked;
@@ -1756,7 +1772,7 @@ V['aide'] = () => `
 function renderDemo() {
   const el = $('#demo-fab'); if (!CONFIG.DEMO_MODE) { el.hidden = true; return; }
   el.hidden = false;
-  el.innerHTML = `<span>Démo · ${plural(S.orders, 'commande')}</span><button data-act="demo-orders" data-d="-1" aria-label="Retirer une commande">${ico('minus', 14, 2.6)}</button><button data-act="demo-orders" data-d="1" aria-label="Ajouter une commande">${ico('plus', 14, 2.6)}</button>`;
+  el.innerHTML = `<span class="df-t"><small>Mode démo</small><b>${plural(S.orders, 'commande')}</b></span><button data-act="demo-orders" data-d="-1" aria-label="Retirer une commande" ${S.orders ? '' : 'disabled'}>${ico('minus', 16, 2.8)}</button><button data-act="demo-orders" data-d="1" aria-label="Ajouter une commande">${ico('plus', 16, 2.8)}</button>`;
 }
 function render(focus) {
   const r = route();
