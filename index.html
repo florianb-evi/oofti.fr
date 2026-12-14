@@ -518,6 +518,29 @@ details>summary::-webkit-details-marker{display:none}
 .oinfo-head{display:flex;gap:14px;align-items:flex-start}
 .oinfo-head b{display:block;font-size:17px;color:var(--metal)}
 .oinfo-head span{font-size:14px}
+.h24-hero{position:relative;padding:34px;border-radius:24px;color:#fff;background:radial-gradient(90% 130% at 85% 30%, #45b39e 0%, #334e5d 62%);overflow:hidden;box-shadow:0 20px 50px rgba(51,78,93,.22)}
+.h24-hero h1{color:#fff;font-size:40px;font-weight:800;letter-spacing:-.025em;margin:14px 0 8px;max-width:60%}
+.h24-lead{margin:0;font-size:16px;line-height:1.5;max-width:460px}
+.h24-clock{position:absolute;right:46px;top:50%;width:190px;height:190px;margin-top:-95px}
+.h24-clock i{position:absolute;left:50%;top:50%;width:6px;height:16px;margin:-8px 0 0 -3px;border-radius:3px;background:rgba(255,255,255,.35);transform:rotate(calc(var(--i) * 15deg)) translateY(-84px)}
+.h24-clock i.now{background:#fff;height:22px;box-shadow:0 0 12px rgba(255,255,255,.9)}
+.h24-clock span{position:absolute;inset:50px;border-radius:50%;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center}
+.h24-lock{display:flex;flex-direction:column;gap:6px;max-width:320px;margin-top:22px}
+.h24-lock b{font-size:22px;color:#fff}
+.h24-lock small{font-size:12px;opacity:.85}
+.nsteps{list-style:none;margin:0;padding:0}
+.nsteps li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px}
+.nsteps li+li{border-top:1px solid #e4f1ee}
+.nnum{width:32px;height:32px;flex:0 0 32px;border-radius:50%;background:var(--metal);color:#fff;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.nsteps b{display:block;font-size:15px;color:var(--metal)}
+.nsteps small{display:block;font-size:13.5px;line-height:1.5;margin-top:2px}
+.action-card{padding:24px;border-radius:22px;background:var(--mint-2)}
+.action-card .nsteps{background:#fff;border-radius:18px;margin-top:12px}
+.faq details+details{border-top:1px solid #e4f1ee}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:10px 18px;font-size:15px;font-weight:700;color:var(--metal)}
+.faq summary svg{flex:0 0 auto;transition:transform .2s;opacity:.6}
+.faq details[open] summary svg{transform:rotate(180deg)}
+.faq p{margin:0;padding:0 18px 16px;font-size:14px;line-height:1.6}
 .hint-express{display:flex;gap:8px;align-items:center;margin-top:8px;padding:8px 12px;border-radius:10px;background:var(--mint);color:var(--green-text);font-size:13px;font-weight:700}
 
 /* ---------- Pied de page du site (inchangé) ---------- */
@@ -567,6 +590,9 @@ details>summary::-webkit-details-marker{display:none}
   .discover{grid-template-columns:1fr}
   .shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .tabs-row{align-items:stretch}
+  .h24-hero{padding:24px}
+  .h24-hero h1{font-size:32px;max-width:none}
+  .h24-clock{display:none}
   .orow{padding:12px;gap:12px}
   .oic{width:40px;height:40px;flex-basis:40px}
   .otx b{font-size:15px}
@@ -594,6 +620,158 @@ details>summary::-webkit-details-marker{display:none}
   .express .pill{margin-left:0}
   .reassure-in,.footer-in{grid-template-columns:1fr}
 }
+
+/* =================== Refonte : moderne et simple (Apple · Uber · Instagram) =================== */
+body{background:#fff}
+.page{padding-top:8px}
+.card{border-radius:22px;border-color:#e4f1ee;padding:26px}
+.page-title{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.lead{font-size:15px;opacity:.85}
+.big{font-size:34px;font-weight:800;letter-spacing:-.025em;line-height:1.05;color:var(--metal);margin:0}
+.sec-t{font-size:20px;font-weight:800;letter-spacing:-.01em;color:var(--metal);margin:0 0 12px}
+.sec-t.sm{font-size:13px;font-weight:700;letter-spacing:.02em;opacity:.6;margin:22px 4px 8px}
+.sec-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.see-all{font-size:14px;font-weight:700;color:var(--metal);text-decoration:none}
+.see-all:hover{color:var(--green)}
+.main{gap:30px}
+.input,.select,.textarea{background:var(--mint-2);border-color:transparent;border-radius:14px}
+.input:focus,.select:focus,.textarea:focus{background:#fff}
+.filter{background:var(--mint-2);border-color:transparent}
+.filter[aria-pressed="true"]{background:var(--metal);border-color:var(--metal)}
+
+/* Menu latéral : épuré, état actif en pastille foncée */
+.side{border:0;background:transparent;overflow:visible;top:20px}
+.side-head{background:none;color:var(--metal);padding:6px 8px 16px;display:flex;flex-direction:column;gap:14px}
+.side-id{display:flex;gap:12px;align-items:center}
+.side-id .av{width:48px;height:48px;font-size:17px}
+.side-hello{font-size:17px;font-weight:800;color:var(--metal)}
+.side-sub{font-size:13px;color:var(--metal);opacity:.7;margin:0}
+.side nav{padding:0}
+.nav-group{opacity:.5;padding:18px 12px 6px;letter-spacing:.04em}
+.nav-a{min-height:42px;border-radius:12px;font-weight:600;color:var(--metal)}
+.nav-a:hover{background:var(--mint-2)}
+.nav-a[aria-current="page"]{background:var(--metal);color:#fff;box-shadow:none}
+.nav-a[aria-current="page"] .count{background:rgba(255,255,255,.2);color:#fff}
+.nav-a[aria-current="page"] .ndot{background:#fff;box-shadow:none}
+.nav-a .count{background:var(--mint-2);color:var(--metal)}
+
+/* Sélecteur « Qui commande ? » */
+.who-pill,.loc-pill{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:8px 14px 8px 8px;border-radius:999px;border:0;background:var(--mint-2);color:var(--metal);cursor:pointer;text-decoration:none;text-align:left;max-width:100%;transition:background .15s}
+.who-pill:hover,.loc-pill:hover{background:var(--mint);color:var(--metal)}
+.who-pill .av{width:40px;height:40px}
+.loc-pill>svg:first-child{width:40px;height:40px;padding:10px;border-radius:50%;background:#fff;flex:0 0 40px}
+.wp-t{display:flex;flex-direction:column;min-width:0}
+.wp-t small{font-size:11px;font-weight:600;opacity:.65}
+.wp-t b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:220px}
+.who-pill>svg:last-child,.loc-pill>svg:last-child{opacity:.6;flex:0 0 auto}
+.who-wide{width:100%;margin-top:4px}
+.side .who-pill{width:100%}
+.loc-empty{background:var(--metal);color:#fff}
+.loc-empty:hover{background:var(--green);color:#fff}
+.loc-empty>svg:first-child{background:rgba(255,255,255,.18)}
+
+.sheet-list{display:flex;flex-direction:column;gap:6px}
+.sheet-row{display:flex;align-items:center;gap:14px;width:100%;padding:10px 12px;border:0;border-radius:16px;background:transparent;cursor:pointer;text-align:left;color:var(--metal)}
+.sheet-row:hover{background:var(--mint-2)}
+.sheet-row[aria-pressed="true"]{background:var(--mint)}
+.av-md{width:46px;height:46px;font-size:15px}
+.av-xl{width:68px;height:68px;font-size:24px}
+.av-add{background:var(--mint-2)!important;color:var(--metal);border:2px dashed var(--line-2)}
+.sr-t{flex:1;min-width:0;display:flex;flex-direction:column}
+.sr-t b{font-size:15px}
+.sr-t small{font-size:13px;opacity:.75}
+.radio{width:24px;height:24px;border-radius:50%;border:2px solid var(--line-2);display:flex;align-items:center;justify-content:center;flex:0 0 24px}
+.sheet-row[aria-pressed="true"] .radio{background:var(--green);border-color:var(--green);color:#fff}
+
+/* Accueil */
+.home-top{display:flex;flex-direction:column;gap:16px;padding-top:6px}
+.home-pills{display:flex;gap:10px;flex-wrap:wrap}
+.express-line{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin:0;padding:6px 12px;border-radius:999px;background:var(--mint);font-size:13px;font-weight:700;color:var(--metal)}
+.express-line svg{color:var(--green)}
+.rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.promo-card{position:relative;display:flex;flex-direction:column;gap:6px;min-height:178px;padding:20px;border-radius:22px;text-decoration:none;overflow:hidden;transition:transform .18s ease, box-shadow .18s ease}
+.promo-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(51,78,93,.14)}
+.promo-card b{font-size:19px;line-height:1.2;letter-spacing:-.01em;max-width:85%}
+.promo-card small{font-size:13px;opacity:.85}
+.pc-k{font-size:12px;font-weight:700;opacity:.7}
+.pc-ic{position:absolute;right:16px;top:16px;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.pc-mint{background:var(--mint);color:var(--metal)}
+.pc-mint .pc-ic{background:#fff;color:var(--green)}
+.pc-white{background:#fff;border:1.5px solid #e4f1ee;color:var(--metal)}
+.pc-white .pc-ic{background:var(--mint-2);color:var(--metal)}
+.pc-dark{background:var(--glow);color:#fff}
+.pc-dark b,.pc-dark:hover{color:#fff}
+.pc-dark .pc-ic{background:rgba(255,255,255,.16);color:#fff}
+.pc-mint:hover,.pc-white:hover{color:var(--metal)}
+.pbar{display:block;margin-top:auto;height:6px;border-radius:6px;background:rgba(51,78,93,.12);overflow:hidden}
+.pbar span{display:block;height:100%;border-radius:6px;background:var(--green)}
+.pbar.light{background:rgba(255,255,255,.22)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.chips span{font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--metal);color:#fff}
+.apps{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.apps a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--metal);font-size:12.5px;font-weight:600;text-align:center;padding:6px 0;border-radius:16px}
+.apps a:hover{color:var(--metal)}
+.app-ic{position:relative;width:60px;height:60px;border-radius:18px;background:var(--mint-2);display:flex;align-items:center;justify-content:center;transition:background .15s, color .15s, transform .15s}
+.apps a:hover .app-ic{background:var(--metal);color:#fff;transform:scale(1.04)}
+.app-dot{position:absolute;top:-3px;right:-3px;width:14px;height:14px;border-radius:50%;background:var(--green);border:3px solid #fff}
+.list-card{background:#fff;border:1.5px solid #e4f1ee;border-radius:20px;overflow:hidden}
+.lc-row{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 16px;text-decoration:none;color:var(--metal)}
+.lc-row+.lc-row{border-top:1px solid #e4f1ee}
+a.lc-row:hover{background:var(--mint-2);color:var(--metal)}
+.lc-ic{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:var(--mint-2);display:flex;align-items:center;justify-content:center}
+.lc-t{flex:1;min-width:0;display:flex;flex-direction:column}
+.lc-t b{font-size:15px}
+.lc-t small{font-size:13px;opacity:.75}
+.lc-row>svg:last-child{opacity:.45}
+.lc-row .tag,.lc-row .count{font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--green);color:#fff;display:inline-flex;align-items:center}
+.lc-row .count{background:var(--mint);color:var(--metal)}
+.menu-top{display:flex;gap:16px;align-items:center}
+
+/* Barre d'onglets mobile */
+.tabbar{display:none}
+
+/* Fenêtres : douces, et en feuille sur mobile */
+dialog{border-radius:24px}
+dialog[open]{animation:pop .2s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}}
+.dlg-h{border-bottom:0;padding-bottom:6px}
+.dlg-h h2{font-size:21px;font-weight:800}
+.dlg-f{border-top:0}
+dialog .dlg-h .icon-btn{border:0;border-radius:50%;background:var(--mint-2);width:40px;height:40px}
+dialog .dlg-h .icon-btn:hover{background:var(--mint);color:var(--metal)}
+
+@media (max-width: 980px){
+  .crumbs{display:none}
+  .side{display:none}
+  .page{padding:12px 16px 110px}
+  .apps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:16px}
+  .rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .promo-card{flex:0 0 78%;scroll-snap-align:start}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-top:1px solid #e4f1ee;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:50px;justify-content:center;text-decoration:none;color:var(--metal);opacity:.55;font-size:10.5px;font-weight:600}
+  .tabbar a[aria-current="page"]{opacity:1;color:var(--metal)}
+  .tabbar a[aria-current="page"] .tb-ic{color:var(--green)}
+  .tb-ic{position:relative;display:flex}
+  .tb-badge{position:absolute;top:-4px;right:-9px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:var(--green);color:#fff;font-size:10px;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+  .demo-fab{bottom:86px;padding-left:6px}
+  .demo-fab span{display:none}
+  .toast{bottom:92px}
+  dialog{width:100vw;max-width:100vw;margin:auto 0 0;max-height:88vh;border-radius:24px 24px 0 0}
+  dialog[open]{animation:sheet .25s cubic-bezier(.2,.8,.2,1)}
+  @keyframes sheet{from{transform:translateY(100%)}}
+  .dlg-h::before{content:"";position:absolute;top:8px;left:50%;width:38px;height:5px;margin-left:-19px;border-radius:5px;background:var(--line-2)}
+  .big{font-size:30px}
+}
+@media (max-width: 720px){
+  .card{padding:20px;border-radius:20px}
+  .page-title{font-size:26px}
+  .home-pills{flex-direction:column}
+  .who-pill,.loc-pill{width:100%}
+  .wp-t{flex:1}
+  .wp-t b{max-width:none}
+}
+
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -650,15 +828,8 @@ details>summary::-webkit-details-marker{display:none}
   <div class="layout">
     <aside class="side" aria-label="Menu du compte">
       <div class="side-head">
-        <div class="side-hello" id="side-hello">Bonjour</div>
-        <div class="side-sub" id="side-sub">Compte professionnel</div>
-        <div class="who">
-          <label for="who">Qui passe commande ?</label>
-          <div class="who-select">
-            <select id="who"></select>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          </div>
-        </div>
+        <div class="side-id"><span id="side-av"></span><div><div class="side-hello" id="side-hello">Mon compte</div><p class="side-sub" id="side-sub">Compte professionnel</p></div></div>
+        <div id="side-who"></div>
       </div>
       <nav id="side-nav" aria-label="Rubriques du compte"></nav>
     </aside>
@@ -713,6 +884,7 @@ details>summary::-webkit-details-marker{display:none}
 <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="demo-fab" id="demo-fab" hidden></div>
+<nav class="tabbar" id="tabbar" aria-label="Navigation du compte"></nav>
 
 <script>
 /* =====================================================================
@@ -742,8 +914,11 @@ const CONFIG = {
     { id: 'o1', orders: 1, label: '1re commande', reward: 'Un cadeau surprise dans votre 2e commande', icon: 'gift' },
     { id: 'o2', orders: 2, label: '2e commande', reward: '-5 % sur votre 3e commande', icon: 'tag' },
     { id: 'o3', orders: 3, label: '3e commande', reward: 'Accès au groupe WhatsApp VIP Dentaire', icon: 'vip', vip: true },
-    { id: 'o5', orders: 5, label: '5e commande', reward: 'Statut Premium : ventes privées en avant-première', icon: 'trophy' }
+    { id: 'o5', orders: 5, label: '5e commande', reward: 'Statut Premium : ventes privées en avant-première', icon: 'trophy' },
+    { id: 'o8', orders: 8, label: '8e commande', reward: 'Accès au 24h Dentaire : une offre flash chaque heure', icon: 'clock', h24: true }
   ],
+  // Page du 24h Dentaire sur la boutique (laisser vide tant qu'elle n'existe pas : le bouton mène à la boutique)
+  H24_URL: '',
   // Codes et offres. Chaque code doit exister dans la boutique (Remises).
   // Les offres marquées sample: true sont des EXEMPLES à remplacer par vos vraies offres.
   // Conditions possibles : minAmount (€), category, firstOrder, onOrder (n° de commande), unlock: 'profile',
@@ -805,6 +980,10 @@ const ICONS = {
   ticket: 'M3 8a2 2 0 0 0 0 4v0a2 2 0 0 0 0 4v2h18v-2a2 2 0 0 1 0-4 2 2 0 0 1 0-4V6H3zM14 6v12',
   clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
   info2: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v5M12 8h.01',
+  chev: 'm6 9 6 6 6-6',
+  chevr: 'm9 6 6 6-6 6',
+  home: 'M3 11 12 4l9 7M5 10v10h5v-6h4v6h5V10',
+  menu: 'M4 7h16M4 12h16M4 17h16',
   link: 'M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1'
 };
 const ico = (k, size = 22, sw = 1.8) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICONS[k]}"/></svg>`;
@@ -884,7 +1063,7 @@ function journeyCard(full) {
   const code = J.profileDone && S.orders === 0 ? `<div class="code-box"><span>${ico('gift', 22)}</span><div style="flex:1;min-width:200px"><div class="muted" style="color:#fff">Votre code de bienvenue : -10 % sur votre 1re commande</div><b class="code">${esc(CONFIG.WELCOME_CODE)}</b></div><button class="btn btn-green btn-sm" data-act="copy-code">${ico('copy', 16, 2)} Copier le code</button></div>` : '';
   const demo = CONFIG.DEMO_MODE ? `<div class="demo"><span>Mode démo · commandes passées : <b>${S.orders}</b></span><button class="btn btn-ghost btn-sm" data-act="demo-orders" data-d="-1" aria-label="Retirer une commande">${ico('minus', 16, 2.4)}</button><button class="btn btn-ghost btn-sm" data-act="demo-orders" data-d="1" aria-label="Ajouter une commande">${ico('plus', 16, 2.4)}</button></div>` : '';
   return `<section class="journey" aria-labelledby="h-journey">
-    <div class="card-h" style="margin-bottom:4px"><div><div class="eyebrow">Mon parcours</div><h2 id="h-journey" style="font-size:20px;margin-top:4px">${J.next ? 'Prochaine récompense : ' + esc(J.next.reward) : 'Tous les avantages débloqués'}</h2></div>${full ? '' : '<a class="linkbtn" href="#/avantages">Voir mes avantages</a>'}</div>
+    <div class="card-h" style="margin-bottom:4px"><div><div class="eyebrow">Mes avantages</div><h2 id="h-journey" style="font-size:20px;margin-top:4px">${J.next ? 'Prochaine récompense : ' + esc(J.next.reward) : 'Tous les avantages débloqués'}</h2></div>${full ? '' : '<a class="linkbtn" href="#/avantages">Voir mes avantages</a>'}</div>
     <div class="track-wrap"><div class="track" style="--n:${n}" role="list">
       <div class="track-bar" aria-hidden="true"><div class="track-fill" style="width:${Math.round(J.fill * 100)}%"></div></div>
       ${J.steps.map((s, i) => `<div class="step ${s.done ? 'done' : i === J.nextIdx ? 'next' : ''}" role="listitem">
@@ -921,26 +1100,28 @@ const keep = (k, def = false) => `data-keep="${k}" ${(UI[k] ?? def) ? 'open' : '
 /* ---------- Navigation ---------- */
 const ROUTES = [
   { id: 'tableau-de-bord', label: 'Tableau de bord', icon: 'dash' },
-  { id: 'commandes', label: 'Mes commandes', icon: 'orders', group: 'Mes achats' },
-  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', group: 'Mes achats', count: () => S.saved.length },
-  { id: 'devis', label: 'Devis comparatif', icon: 'quote', group: 'Mes achats', tag: () => S.quotes.length ? '' : 'Nouveau' },
-  { id: 'avantages', label: 'Mon parcours', icon: 'trophy', group: 'Mes avantages', dot: () => !!journey().next },
-  { id: 'offres', label: 'Codes et offres', icon: 'ticket', group: 'Mes avantages', count: () => offersByTab().available.length },
-  { id: 'club', label: 'Club oofti', icon: 'club', group: 'Mes avantages' },
-  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', group: 'Mes avantages', tag: () => journey().vipUnlocked ? '' : ico('lock', 12, 2.6) },
+  { id: 'commandes', label: 'Mes commandes', icon: 'orders', group: 'Achats' },
+  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', group: 'Achats', count: () => S.saved.length },
+  { id: 'devis', label: 'Devis comparatif', icon: 'quote', group: 'Achats', tag: () => S.quotes.length ? '' : 'Nouveau' },
+  { id: 'avantages', label: 'Mes avantages', icon: 'trophy', group: 'Fidélité', dot: () => !!journey().next },
+  { id: 'offres', label: 'Codes et offres', icon: 'ticket', group: 'Fidélité', count: () => offersByTab().available.filter((o) => !inWallet(o.code)).length },
+  { id: 'club', label: 'Club oofti', icon: 'club', group: 'Fidélité' },
+  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', group: 'Fidélité', tag: () => journey().vipUnlocked ? '' : ico('lock', 12, 2.6) },
+  { id: '24h-dentaire', label: '24h Dentaire', icon: 'clock', group: 'Fidélité', tag: () => h24Step().done ? '' : ico('lock', 12, 2.6) },
   { id: 'equipe', label: 'Équipe du cabinet', icon: 'team', group: 'Mon cabinet' },
   { id: 'adresses', label: 'Mes adresses', icon: 'addr', group: 'Mon cabinet' },
   { id: 'securite', label: 'Mes informations', icon: 'info', group: 'Mon cabinet' },
   { id: 'aide', label: 'Aide et contact', icon: 'help', group: 'Aide' }
 ];
-const route = () => { const r = (location.hash.replace(/^#\/?/, '') || 'tableau-de-bord').split('?')[0]; return ROUTES.some((x) => x.id === r) ? r : 'tableau-de-bord'; };
+const route = () => { const r = (location.hash.replace(/^#\/?/, '') || 'tableau-de-bord').split('?')[0]; return r === 'menu' || ROUTES.some((x) => x.id === r) ? r : 'tableau-de-bord'; };
 
 function renderSide() {
   const a = S.account;
   $('#side-hello').textContent = [a.firstName, a.lastName].filter(Boolean).join(' ') || 'Mon compte';
   $('#side-sub').textContent = a.company ? a.company : 'Compte professionnel';
   $('#hdr-name').textContent = a.firstName || 'Mon compte';
-  $('#who').innerHTML = S.profiles.map((p) => `<option value="${p.id}" ${p.id === S.activeProfile ? 'selected' : ''}>${esc(p.name)}</option>`).join('');
+  $('#side-who').innerHTML = whoPill();
+  $('#side-av').innerHTML = `<span class="av" style="background:var(--glow-center)" aria-hidden="true">${esc(initials([a.firstName, a.lastName].filter(Boolean).join(' ') || 'oofti'))}</span>`;
   const cur = route();
   let g = '';
   $('#side-nav').innerHTML = ROUTES.map((r) => {
@@ -950,7 +1131,7 @@ function renderSide() {
     return `${head}<a class="nav-a" href="#/${r.id}" ${r.id === cur ? 'aria-current="page"' : ''}>${ico(r.icon, 19)}<span>${r.label}</span>${extra}</a>`;
   }).join('') + `<a class="nav-a nav-out" href="${CONFIG.LOGOUT_URL}">${ico('out', 19)}<span>Se déconnecter</span></a>`;
   const rr = ROUTES.find((x) => x.id === cur);
-  $('#crumb-cur').innerHTML = cur === 'tableau-de-bord' ? '' : `› <span>${rr.label}</span>`;
+  $('#crumb-cur').innerHTML = cur === 'tableau-de-bord' || !rr ? '' : `› <span>${rr.label}</span>`;
 }
 
 function expressBanner() {
@@ -966,64 +1147,166 @@ function expressBanner() {
 /* ---------- Vues ---------- */
 const V = {};
 
+/* ---------- « Qui commande ? » : un bouton, une feuille de choix ---------- */
+function whoPill(cls = '') {
+  const p = profile();
+  return `<button class="who-pill ${cls}" data-act="who-open" aria-haspopup="dialog">${avatar(p)}<span class="wp-t"><small>Commande pour</small><b>${esc(p.name)}</b></span>${ico('chev', 18, 2.4)}</button>`;
+}
+function whoSheet() {
+  const rows = S.profiles.map((x) => `<button type="button" class="sheet-row" data-act="who-pick" data-id="${x.id}" aria-pressed="${x.id === S.activeProfile}">
+      ${avatar(x, 'av-md')}<span class="sr-t"><b>${esc(x.name)}</b><small>${esc(x.role)} · livre à ${esc((shipFor(x) || {}).label || 'adresse à définir')}</small></span>
+      <span class="radio" aria-hidden="true">${x.id === S.activeProfile ? ico('check', 16, 3) : ''}</span></button>`).join('');
+  openDlg('Qui passe commande ?', `<p class="muted" style="margin:0 0 12px">Chaque membre retrouve ses adresses et ses demandes.</p><div class="sheet-list">${rows}
+      <button type="button" class="sheet-row sheet-add" data-act="profile-new"><span class="av av-md av-add">${ico('plus', 18, 2.4)}</span><span class="sr-t"><b>Ajouter un membre</b><small>Praticien, assistant(e), secrétariat…</small></span></button></div>`,
+    `<a class="btn btn-ghost" href="#/equipe" data-act="dlg-close">Gérer l'équipe</a>`, () => {});
+}
+
 V['tableau-de-bord'] = () => {
-  const p = profile(), ship = shipFor(), J = journey(), T = offersByTab(), nMine = T.available.filter((o) => inWallet(o.code)).length, nNew = T.available.length - nMine;
+  const ship = shipFor(), J = journey(), T = offersByTab(), nMine = T.available.filter((o) => inWallet(o.code)).length, nNew = T.available.length - nMine;
   let r1;
-  if (J.next && J.next.id === 'profile') r1 = { t: '-10 % sur votre 1re commande', s: `Profil complété à ${J.pDone}/${J.pTotal}`, pct: J.pDone / J.pTotal, cta: 'Compléter mon profil', go: '#/avantages' };
-  else if (J.profileDone && S.orders === 0) r1 = { t: 'Votre code -10 % est prêt', s: 'Code ' + CONFIG.WELCOME_CODE + ' à utiliser au panier', pct: 1, cta: 'Copier le code', act: 'copy-code' };
-  else if (J.next) r1 = { t: J.next.reward, s: 'Encore ' + plural(J.next.orders - S.orders, 'commande'), pct: J.fill, cta: 'Voir mon parcours', go: '#/avantages' };
-  else r1 = { t: 'Tous les avantages débloqués', s: 'Merci pour votre fidélité', pct: 1, cta: 'Voir mon parcours', go: '#/avantages' };
+  if (J.next && J.next.id === 'profile') r1 = { k: 'Bienvenue', t: '-10 % sur votre 1re commande', s: `Complétez votre profil · ${J.pDone}/${J.pTotal}`, pct: J.pDone / J.pTotal, go: '#/avantages' };
+  else if (J.profileDone && S.orders === 0) r1 = { k: 'Votre cadeau', t: 'Code ' + CONFIG.WELCOME_CODE, s: '-10 % sur votre 1re commande · touchez pour copier', pct: 1, act: 'copy-code' };
+  else if (J.next) r1 = { k: 'Prochaine récompense', t: J.next.reward, s: 'Encore ' + plural(J.next.orders - S.orders, 'commande'), pct: J.fill, go: '#/avantages' };
+  else r1 = { k: 'Fidélité', t: 'Tous vos avantages sont débloqués', s: 'Merci pour votre confiance', pct: 1, go: '#/avantages' };
   const vipLeft = Math.max(0, J.vipOrders - S.orders);
-  const quick = [
-    ['produits', 'bookmark', 'Recommander', S.saved.length ? plural(S.saved.length, 'produit') + ' enregistré' + (S.saved.length > 1 ? 's' : '') : 'Vos produits habituels'],
-    ['devis', 'quote', 'Devis comparatif', 'Payez moins cher'],
-    ['commandes', 'orders', 'Mes commandes', 'Suivi et factures'],
-    ['adresses', 'addr', 'Mes adresses', S.addresses.length ? plural(S.addresses.length, 'adresse') : 'À compléter']
+  const bar = (pct, light) => `<span class="pbar ${light ? 'light' : ''}" aria-hidden="true"><span style="width:${Math.round(Math.max(0.05, Math.min(1, pct)) * 100)}%"></span></span>`;
+  const shortcuts = [
+    ['produits', 'bookmark', 'Recommander'],
+    ['devis', 'quote', 'Devis'],
+    ['commandes', 'orders', 'Commandes'],
+    ['adresses', 'addr', 'Adresses'],
+    ['equipe', 'team', 'Équipe'],
+    ['club', 'club', 'Club'],
+    ['securite', 'info', 'Mes infos'],
+    ['aide', 'help', 'Aide']
   ];
-  const bar = (pct) => `<span class="dbar" aria-hidden="true"><span style="width:${Math.round(Math.max(0.04, Math.min(1, pct)) * 100)}%"></span></span>`;
   return `
-  <h1 class="sr">Mon compte</h1>
-  <section class="hello">
-    <div class="hello-main">
-      <h2>Bonjour ${esc(S.account.firstName || '')}</h2>
-      <p>${ship ? `Livraison vers <b>${esc(ship.label)}</b>` : 'Ajoutez l\'adresse de votre cabinet pour commander plus vite.'}</p>
-      <div class="hello-tags">
-        ${isExpress(ship) ? `<span class="htag htag-strong">${ico('truck', 15, 2.2)} Cabinet privilégié · livraison 24 à 48 h</span>` : ''}
-        ${ship ? `<a class="htag" href="#/adresses">Changer d'adresse</a>` : `<button class="htag htag-strong" data-act="addr-new">${ico('plus', 15, 2.4)} Ajouter une adresse</button>`}
-      </div>
+  <header class="home-top">
+    <h1 class="big">Bonjour ${esc(profile().name.split(' ')[0] || S.account.firstName || '')}</h1>
+    <div class="home-pills">
+      ${whoPill()}
+      ${ship ? `<a class="loc-pill" href="#/adresses">${ico('pin', 18, 2.2)}<span class="wp-t"><small>Livraison</small><b>${esc(ship.label)}</b></span>${ico('chev', 18, 2.4)}</a>`
+             : `<button class="loc-pill loc-empty" data-act="addr-new">${ico('plus', 18, 2.4)}<span class="wp-t"><small>Livraison</small><b>Ajouter l'adresse du cabinet</b></span></button>`}
     </div>
-    <div class="hello-who" role="group" aria-label="Qui passe commande ?">
-      <span class="hello-lbl">Qui commande ?</span>
-      <div class="who-mini">${S.profiles.map((x) => `<button class="wm ${x.id === p.id ? 'on' : ''}" data-act="use-profile" data-id="${x.id}" aria-pressed="${x.id === p.id}" title="${esc(x.name)} · ${esc(x.role)}">${avatar(x)}<span>${esc(x.name.split(' ')[0])}</span></button>`).join('')}
-        <button class="wm wm-add" data-act="profile-new" aria-label="Ajouter un membre de l'équipe" title="Ajouter un membre">${ico('plus', 18, 2.4)}</button></div>
+    ${isExpress(ship) ? `<p class="express-line">${ico('truck', 16, 2.2)} Cabinet privilégié : livraison en 24 à 48 h</p>` : ''}
+  </header>
+
+  <section aria-labelledby="h-foryou">
+    <h2 class="sec-t" id="h-foryou">Pour vous</h2>
+    <div class="rail">
+      <a class="promo-card pc-mint" href="${r1.go || '#/avantages'}" ${r1.act ? `data-act="${r1.act}"` : ''}>
+        <span class="pc-k">${r1.k}</span><b>${esc(r1.t)}</b><small>${esc(r1.s)}</small>${bar(r1.pct)}
+        <span class="pc-ic">${ico('gift', 26, 1.8)}</span>
+      </a>
+      <a class="promo-card pc-white" href="#/offres">
+        <span class="pc-k">Codes et offres</span><b>${nNew ? plural(nNew, 'offre') + ' à ajouter' : nMine ? plural(nMine, 'offre') + ' prête' + (nMine > 1 ? 's' : '') : 'Bientôt de nouvelles offres'}</b>
+        <span class="chips">${T.available.slice(0, 3).map((o) => `<span>${esc(o.value)}</span>`).join('')}</span>
+        <span class="pc-ic">${ico('ticket', 26, 1.8)}</span>
+      </a>
+      ${!J.vipUnlocked ? `<a class="promo-card pc-dark" href="#/vip">
+        <span class="pc-k">VIP Dentaire</span><b>Jusqu'à -60 % entre membres</b><small>Encore ${plural(vipLeft, 'commande')}</small>
+        ${bar(S.orders / J.vipOrders, true)}<span class="pc-ic">${ico('lock', 26, 1.8)}</span></a>`
+      : !h24Step().done ? `<a class="promo-card pc-dark" href="#/24h-dentaire">
+        <span class="pc-k">Prochain accès</span><b>24h Dentaire : une offre flash chaque heure</b><small>Encore ${plural(h24Step().orders - S.orders, 'commande')}</small>
+        ${bar(S.orders / h24Step().orders, true)}<span class="pc-ic">${ico('lock', 26, 1.8)}</span></a>`
+      : `<a class="promo-card pc-dark" href="#/24h-dentaire">
+        <span class="pc-k">24h Dentaire</span><b>L'offre de l'heure vous attend</b><small>Prix flash réservés aux professionnels de santé</small>
+        <span class="pc-ic">${ico('clock', 26, 1.8)}</span></a>`}
     </div>
   </section>
 
-  <div class="discover">
-    <a class="dcard" href="${r1.go || '#/avantages'}" ${r1.act ? `data-act="${r1.act}"` : ''}>
-      <span class="dicon">${ico('gift', 22, 2)}</span>
-      <span class="dk">Prochaine récompense</span><b>${esc(r1.t)}</b><small>${esc(r1.s)}</small>${bar(r1.pct)}
-      <span class="dgo">${r1.cta} →</span>
-    </a>
-    <a class="dcard" href="#/offres">
-      <span class="dicon">${ico('ticket', 22, 2)}</span>
-      <span class="dk">Codes et offres</span><b>${nNew ? plural(nNew, 'nouvelle offre') + ' à ajouter' : nMine ? plural(nMine, 'offre') + ' prête' + (nMine > 1 ? 's' : '') + ' à utiliser' : 'Bientôt de nouvelles offres'}</b>
-      <span class="dchips">${T.available.slice(0, 3).map((o) => `<span>${esc(o.value)}</span>`).join('')}${T.locked.length ? `<span class="lk">${ico('lock', 11, 2.8)} ${T.locked.length} à débloquer</span>` : ''}</span>
-      <span class="dgo">${nNew ? 'Ajouter mes offres' : 'Voir mes offres'} →</span>
-    </a>
-    <a class="dcard dcard-vip" href="#/vip">
-      <span class="dicon">${ico(J.vipUnlocked ? 'vip' : 'lock', 22, 2)}</span>
-      <span class="dk">VIP Dentaire</span><b>${J.vipUnlocked ? 'Votre accès est ouvert' : 'Jusqu\'à -60 % entre membres'}</b><small>${J.vipUnlocked ? 'Rejoignez le groupe WhatsApp' : 'Encore ' + plural(vipLeft, 'commande') + ' pour entrer'}</small>
-      ${J.vipUnlocked ? '' : bar(S.orders / J.vipOrders)}
-      <span class="dgo">${J.vipUnlocked ? 'Rejoindre' : 'Découvrir'} →</span>
-    </a>
-  </div>
+  <section aria-labelledby="h-short">
+    <h2 class="sec-t" id="h-short">Raccourcis</h2>
+    <nav class="apps" aria-label="Raccourcis">${shortcuts.map(([r, i, t]) => `<a href="#/${r}"><span class="app-ic">${ico(i, 24, 1.9)}${r === 'devis' && !S.quotes.length ? '<i class="app-dot" aria-label="Nouveau"></i>' : ''}</span><span>${t}</span></a>`).join('')}</nav>
+  </section>
 
-  <nav class="shortcuts" aria-label="Raccourcis">${quick.map(([r, i, t, d]) => `<a href="#/${r}"><span class="qi">${ico(i, 22, 1.9)}</span><span class="qt"><b>${t}</b><small>${d}</small></span>${r === 'devis' && !S.quotes.length ? '<span class="qnew">Nouveau</span>' : ''}</a>`).join('')}</nav>
+  <section aria-labelledby="h-orders">
+    <div class="sec-row"><h2 class="sec-t" id="h-orders">Commandes récentes</h2><a class="see-all" href="#/commandes">Tout voir</a></div>
+    <div class="list-card"><div class="lc-row"><span class="lc-ic">${ico('orders', 22, 1.9)}</span><span class="lc-t"><b>Aucune commande pour l'instant</b><small>Vos commandes et factures apparaîtront ici</small></span><a class="pbtn pbtn-light" href="${CONFIG.SHOP}/collections/all">Catalogue</a></div></div>
+  </section>`;
+};
 
-  <section class="card card-slim">
-    <div class="card-h" style="margin:0"><h2 style="font-size:17px">Commandes récentes</h2><a class="linkbtn" href="#/commandes">Tout voir</a></div>
-    <p class="muted" style="margin:4px 0 0">Aucune commande pour l'instant. <a href="${CONFIG.SHOP}/collections/all">Découvrir le catalogue</a></p>
+/* ---------- Menu (mobile) : façon Réglages d'Apple ---------- */
+V['menu'] = () => {
+  const groups = {};
+  ROUTES.filter((r) => r.id !== 'tableau-de-bord').forEach((r) => (groups[r.group] = groups[r.group] || []).push(r));
+  const a = S.account;
+  return `
+  <header class="menu-top">
+    <span class="av av-xl" style="background:${AV_COLORS[(profile().color || 0) % AV_COLORS.length]}" aria-hidden="true">${esc(initials([a.firstName, a.lastName].filter(Boolean).join(' ') || 'oofti'))}</span>
+    <div><h1 class="big" style="font-size:26px">${esc([a.firstName, a.lastName].filter(Boolean).join(' ') || 'Mon compte')}</h1><p class="muted" style="margin:2px 0 0">${esc(a.company || 'Compte professionnel')}</p></div>
+  </header>
+  ${whoPill('who-wide')}
+  ${Object.entries(groups).map(([g, items]) => `<section><h2 class="sec-t sm">${g}</h2><div class="list-card">${items.map((r) => {
+      const tg = r.tag ? r.tag() : '', n = r.count ? r.count() : 0;
+      return `<a class="lc-row" href="#/${r.id}"><span class="lc-ic">${ico(r.icon, 20, 2)}</span><span class="lc-t"><b>${r.label}</b></span>${tg ? `<span class="tag">${tg}</span>` : n ? `<span class="count">${n}</span>` : ''}${ico('chevr', 18, 2.2)}</a>`;
+    }).join('')}</div></section>`).join('')}
+  <div class="list-card"><a class="lc-row" href="${CONFIG.LOGOUT_URL}"><span class="lc-ic">${ico('out', 20, 2)}</span><span class="lc-t"><b>Se déconnecter</b></span></a></div>`;
+};
+
+/* ---------- Barre d'onglets (mobile) ---------- */
+function renderTabbar() {
+  const cur = route(), n = offersByTab().available.filter((o) => !inWallet(o.code)).length;
+  const tabs = [['tableau-de-bord', 'home', 'Accueil'], ['offres', 'ticket', 'Offres'], ['produits', 'bookmark', 'Recommander'], ['avantages', 'trophy', 'Avantages'], ['menu', 'menu', 'Compte']];
+  const inMenu = !['tableau-de-bord', 'offres', 'produits', 'avantages'].includes(cur);
+  $('#tabbar').innerHTML = tabs.map(([id, i, t]) => { const on = id === cur || (id === 'menu' && inMenu);
+    return `<a href="#/${id}" ${on ? 'aria-current="page"' : ''}><span class="tb-ic">${ico(i, 24, on ? 2.4 : 1.9)}${id === 'offres' && n ? `<i class="tb-badge">${n}</i>` : ''}</span><span>${t}</span></a>`; }).join('');
+}
+
+/* ---------- 24h Dentaire (débloqué à la 8e commande) ---------- */
+const h24Step = () => journey().steps.find((s) => s.h24) || { orders: 8, done: false };
+V['24h-dentaire'] = () => {
+  const st = h24Step(), open = st.done, need = st.orders, left = Math.max(0, need - S.orders);
+  const steps = (arr) => `<ol class="nsteps">${arr.map(([t, d], i) => `<li><span class="nnum">${i + 1}</span><div><b>${t}</b><small>${d}</small></div></li>`).join('')}</ol>`;
+  const faq = [
+    ['Les prix affichés sont-ils TTC ?', 'Tous les prix affichés sont TTC, comme sur le reste du site. La TVA appliquée est celle du produit (20 % ou 5,5 %).'],
+    ['Combien de temps dure une offre ?', 'Exactement une heure, de l\'heure pile à l\'heure pile suivante (heure de Paris). Le compte à rebours indique le temps restant.'],
+    ['Que se passe-t-il si je paie après la fin de l\'heure ?', 'Le prix 24h est valable pour toute commande validée avant la fin de l\'heure (heure de Paris). Après, c\'est le prix habituel qui s\'applique, même si le produit était déjà dans votre panier.'],
+    ['Les quantités sont-elles limitées ?', 'Oui, chaque offre est valable dans la limite des stocks disponibles. Le badge « Plus que … en stock » signale les produits presque épuisés.'],
+    ['Comment être prévenu de l\'ouverture d\'une offre ?', 'Cliquez sur « Me prévenir » sous l\'offre qui vous intéresse : ajoutez-la à votre agenda (Google, Apple, Outlook) ou laissez votre adresse e-mail.'],
+    ['J\'ai raté une offre flash, que puis-je faire ?', 'Rien n\'est perdu : descendez jusqu\'à « Action dentaire ». Les produits des offres terminées y restent visibles. Inscrivez-vous au groupe, sans paiement : si assez de cabinets s\'inscrivent, on vous rappelle pour commander au prix du palier. Sinon, le produit reste disponible à son prix habituel.'],
+    ['Comment fonctionne l\'Action dentaire ?', 'Plus on est nombreux, moins c\'est cher. Chaque produit a des paliers, affichés sous la barre de progression : par exemple « 20 cabinets : −45 % ». L\'inscription au groupe est gratuite et sans paiement ; chaque cabinet inscrit compte pour 1, quelle que soit la quantité souhaitée. Dès qu\'un palier est atteint, nous rappelons les inscrits pour passer commande au prix du palier. La remise 24h, elle, vaut pour tout acheteur, même seul, pendant l\'heure flash.'],
+    ['Qui peut profiter des offres ?', 'Les offres 24h Dentaire sont réservées aux professionnels de santé : cabinets dentaires, centres et laboratoires.']
+  ];
+  return `
+  <section class="h24-hero">
+    <span class="vipx-pill">${ico(open ? 'check' : 'lock', 14, 2.6)} ${open ? 'Accès débloqué' : 'Débloqué à votre ' + need + 'e commande'}</span>
+    <h1>24h Dentaire</h1>
+    <p class="h24-lead">Une nouvelle offre chaque heure, pendant 24 h. Prix flash réservés aux professionnels de santé.</p>
+    <div class="h24-clock" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--i:${i}" class="${i === new Date().getHours() ? 'now' : ''}"></i>`).join('')}<span>${ico('clock', 30, 1.8)}</span></div>
+    ${open
+      ? `<div class="vipx-cta"><a class="btn btn-primary" href="${CONFIG.H24_URL || CONFIG.SHOP}">${ico('clock', 18, 2)} Voir l'offre de l'heure</a><button class="btn btn-onDark" data-act="scroll-to" data-target="h24-action">Action dentaire</button></div>`
+      : `<div class="h24-lock"><b>Encore ${plural(left, 'commande')}</b><span class="pbar light" aria-hidden="true"><span style="width:${Math.round(Math.max(0.05, S.orders / need) * 100)}%"></span></span><small>${S.orders}/${need} commandes</small></div>
+         <div class="vipx-cta"><a class="btn btn-primary" href="${CONFIG.SHOP}/collections/all">${ico('cart', 18, 2)} Commander</a><a class="btn btn-onDark" href="#/avantages">Mes avantages</a></div>`}
+  </section>
+
+  <section>
+    <h2 class="sec-t">Comment ça marche ?</h2>
+    <div class="list-card">${steps([
+      ['Une offre par heure', 'Chaque heure, un nouveau produit passe à prix flash pendant 60 minutes exactement (heure de Paris).'],
+      ['Activez le rappel', 'Repérez les offres à venir dans le programme et cliquez sur « Me prévenir » pour être averti à l\'ouverture de l\'offre.'],
+      ['Achetez pendant l\'heure', 'Achetez avant la fin du compte à rebours pour profiter du prix 24h, même seul.'],
+      ['Plus on est nombreux, moins c\'est cher', 'Avec « Action dentaire », les cabinets se mettent à plusieurs. Chaque palier atteint (par exemple 20, 40, 60 cabinets) fait baisser le prix. Après l\'heure flash, inscrivez-vous au groupe, sans paiement : on vous rappelle quand un palier est atteint.']
+    ])}</div>
+  </section>
+
+  <section id="h24-action" class="action-card">
+    <div class="sec-row"><h2 class="sec-t" style="margin:0">Action dentaire</h2><span class="badge">Inscription · sans paiement</span></div>
+    <p class="lead" style="margin:6px 0 14px">Mettez-vous à plusieurs cabinets pour faire baisser le prix.</p>
+    <details class="more" ${keep('h24why')}><summary>${ico('info2', 15, 2.2)} Pas un achat : comment ça se passe ?</summary>
+      <p class="muted" style="margin:4px 0 0">Ici, ce n'est pas un achat : pas de panier, pas de commande, pas de paiement. Vous inscrivez votre cabinet comme demandeur. Quand un palier est atteint, nous vous rappelons pour passer commande au prix du palier. Un cabinet compte pour 1, quelle que soit la quantité. Prix TTC, réservés aux professionnels de santé.</p></details>
+    ${steps([
+      ['Vous vous inscrivez', 'Choisissez un produit et cliquez sur « Je m\'inscris au groupe ». Sans paiement.'],
+      ['Les cabinets s\'ajoutent', 'La barre avance à chaque nouveau cabinet inscrit. Partagez l\'offre à vos confrères pour aller plus vite.'],
+      ['On vous rappelle', 'Dès qu\'un palier est atteint, nous vous appelons pour passer commande au prix du palier.']
+    ])}
+    <div class="empty" style="margin-top:14px"><b>Aucune offre terminée pour le moment.</b><p>Dès qu'une offre flash se termine, elle arrive ici : mettez-vous à plusieurs pour faire baisser le prix.</p></div>
+  </section>
+
+  <section>
+    <h2 class="sec-t">Questions fréquentes</h2>
+    <div class="list-card faq">${faq.map(([q, a]) => `<details><summary><span>${q}</span>${ico('chev', 18, 2.4)}</summary><p>${a}</p></details>`).join('')}</div>
+    <p class="muted" style="margin:12px 4px 0;font-size:12px">Chaque offre dure exactement une heure (heure de Paris) et s'applique automatiquement au produit pendant son créneau. Prix TTC, dans la limite des stocks disponibles. Offres réservées aux professionnels de santé.</p>
   </section>`;
 };
 
@@ -1436,7 +1719,7 @@ V['vip'] = () => {
           </div>
           <div class="vipx-cta">
             <a class="btn btn-primary" href="${CONFIG.SHOP}/collections/all">${ico('cart', 18, 2)} ${done ? 'Commande suivante' : 'Ma 1re commande'}</a>
-            <a class="btn btn-onDark" href="#/avantages">Mon parcours</a>
+            <a class="btn btn-onDark" href="#/avantages">Mes avantages</a>
           </div>
           ${!J.profileDone ? `<p class="vipx-note">${ico('gift', 15, 2.2)} Astuce : complétez votre profil pour obtenir -10 % sur votre 1re commande.</p>` : ''}`}
       </div>
@@ -1479,8 +1762,9 @@ function render(focus) {
   const r = route();
   renderDemo();
   renderSide();
+  renderTabbar();
   $('#main').innerHTML = V[r]();
-  document.title = (r === 'tableau-de-bord' ? 'Mon compte' : ROUTES.find((x) => x.id === r).label) + ' – oofti.fr';
+  document.title = (r === 'tableau-de-bord' || r === 'menu' ? 'Mon compte' : ROUTES.find((x) => x.id === r).label) + ' – oofti.fr';
   if (focus) { $('#main').focus({ preventScroll: true }); window.scrollTo({ top: 0, behavior: 'smooth' }); }
 }
 window.addEventListener('hashchange', () => render(true));
@@ -1633,7 +1917,7 @@ document.addEventListener('click', (e) => {
   switch (act) {
     case 'dlg-close': dlg.close(); break;
     case 'use-profile': S.activeProfile = id; save(); render(); toast('Profil actif : ' + profile().name); break;
-    case 'profile-new': profileForm(); break;
+    case 'profile-new': if (dlg.open) dlg.close(); profileForm(); break;
     case 'profile-edit': profileForm(profile(id)); break;
     case 'profile-del': { const p = profile(id); confirmDlg('Retirer ' + esc(p.name) + ' ?', 'Ce profil sera retiré de l\'équipe. Ses demandes de devis passées restent dans l\'historique.', 'Retirer le profil', () => { S.profiles = S.profiles.filter((x) => x.id !== id); if (S.activeProfile === id) S.activeProfile = S.profiles[0].id; save(); render(); toast('Profil retiré'); }); break; }
     case 'addr-new': addrForm(); break;
@@ -1659,6 +1943,9 @@ document.addEventListener('click', (e) => {
     case 'of-add': { const c = b.dataset.code; if (!inWallet(c)) S.wallet.push(c); save(); if (dlg.open) dlg.close(); render(); toast('Ajoutée à vos offres : utilisez-la quand vous commandez'); break; }
     case 'of-remove': S.wallet = S.wallet.filter((x) => x !== b.dataset.code); save(); dlg.close(); render(); toast('Offre retirée'); break;
     case 'of-info': offerInfo(b.dataset.code); break;
+    case 'who-open': whoSheet(); break;
+    case 'scroll-to': { const el = document.getElementById(b.dataset.target); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); break; }
+    case 'who-pick': S.activeProfile = id; save(); dlg.close(); render(); toast('Commande pour ' + profile().name); break;
     case 'of-past': SHOW_PAST = !SHOW_PAST; render(); break;
     case 'copy-code': copyText(CONFIG.WELCOME_CODE, 'Code ' + CONFIG.WELCOME_CODE + ' copié'); break;
     case 'demo-orders': setOrdersCount(S.orders + (+b.dataset.d)); { const J = journey(); const just = J.steps.find((s) => s.orders === S.orders && s.done); if (just && +b.dataset.d > 0) toast('Débloqué : ' + just.reward); } break;
