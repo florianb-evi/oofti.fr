@@ -381,6 +381,143 @@ dialog::backdrop{background:rgba(51,78,93,.55)}
 .offers-strip .cart-ico{background:var(--mint);color:var(--green-text)}
 .offers-strip b{display:block;color:var(--ink);font-size:15px}
 .offers-strip small{display:block;font-size:13px}
+/* ---------- Allègement : typo, menu, tableau de bord ---------- */
+.page-title{font-size:24px}
+.lead{font-size:14.5px;margin-top:4px}
+.nav-group{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--metal);opacity:.6;padding:14px 12px 4px}
+.nav-a{min-height:40px;font-size:14px}
+.nav-out{opacity:.75}
+.ndot{margin-left:auto;width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(69,179,158,.2)}
+.fc{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 6px;margin-left:4px;border-radius:999px;background:rgba(69,179,158,.18);font-size:11px}
+.filter[aria-pressed="true"] .fc{background:rgba(255,255,255,.22)}
+
+.hello{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;padding:26px 28px;border-radius:20px;background:var(--glow);color:#fff;box-shadow:var(--shadow)}
+.hello h2{color:#fff;font-size:28px;font-weight:800}
+.hello p{margin:6px 0 0;font-size:15px}
+.hello p b{color:#fff}
+.hello-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.htag{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:700;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);text-decoration:none;cursor:pointer}
+.htag:hover{background:rgba(255,255,255,.22);color:#fff}
+.htag-strong{background:#fff;color:var(--metal);border-color:#fff}
+.htag-strong:hover{background:#fff;color:var(--metal)}
+.hello-who{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.hello-lbl{font-size:12px;font-weight:700;opacity:.9}
+.who-mini{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.wm{display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 6px 4px;min-width:58px;border:0;border-radius:14px;background:transparent;color:#fff;cursor:pointer;font-size:12px;font-weight:600}
+.wm .av{width:40px;height:40px;border:2px solid rgba(255,255,255,.5)}
+.wm.on{background:rgba(255,255,255,.16)}
+.wm.on .av{border-color:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+.wm:hover{background:rgba(255,255,255,.12)}
+.wm-add{justify-content:center}
+.wm-add svg{width:40px;height:40px;padding:10px;border-radius:50%;border:2px dashed rgba(255,255,255,.6)}
+
+.discover{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dcard{position:relative;display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:18px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--metal);transition:transform .15s, box-shadow .15s, border-color .15s}
+.dcard:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--green);color:var(--metal)}
+.dicon{width:42px;height:42px;border-radius:12px;background:var(--glow-center);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:8px}
+.dk{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.dcard b{font-size:16px;line-height:1.3;color:var(--metal)}
+.dcard small{font-size:13px}
+.dbar{display:block;height:6px;border-radius:6px;background:var(--mint);margin-top:8px;overflow:hidden}
+.dbar span{display:block;height:100%;border-radius:6px;background:var(--linear)}
+.dchips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.dchips span{font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--mint);color:var(--metal)}
+.dchips .lk{background:transparent;border:1px dashed var(--line-2);display:inline-flex;gap:4px;align-items:center;font-weight:700}
+.dgo{margin-top:auto;padding-top:12px;font-size:13px;font-weight:700;color:var(--metal)}
+.dcard:hover .dgo{color:var(--green)}
+.dcard-vip{background:radial-gradient(120% 120% at 85% 0%, #45b39e 0%, #334e5d 70%);border:0;color:#fff}
+.dcard-vip b,.dcard-vip .dgo,.dcard-vip small{color:#fff}
+.dcard-vip:hover{color:#fff}
+.dcard-vip:hover .dgo{color:#fff;text-decoration:underline}
+.dcard-vip .dicon{background:rgba(255,255,255,.16)}
+.dcard-vip .dbar{background:rgba(255,255,255,.2)}
+.dcard-vip .dbar span{background:#45b39e}
+
+.shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.shortcuts a{position:relative;display:flex;gap:12px;align-items:center;padding:14px;border-radius:16px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--metal)}
+.shortcuts a:hover{border-color:var(--green);color:var(--metal)}
+.qi{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:var(--mint);display:flex;align-items:center;justify-content:center;color:var(--metal)}
+.shortcuts a:hover .qi{background:var(--green);color:#fff}
+.qt{min-width:0}
+.shortcuts b{display:block;font-size:14px;color:var(--metal)}
+.shortcuts small{display:block;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qnew{position:absolute;top:-8px;right:10px;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--green);color:#fff}
+.card-slim{padding:16px 20px}
+
+/* Plis */
+details>summary{cursor:pointer;list-style:none}
+details>summary::-webkit-details-marker{display:none}
+.more summary,.code-det summary,.cart-det summary,.cdet summary,.more-card summary{display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:13px;font-weight:700;color:var(--metal);text-decoration:underline;text-underline-offset:3px}
+.more[open] summary{margin-bottom:8px}
+.cdet summary{min-height:28px;font-size:12px}
+.cdet .conds{margin-top:6px}
+.cline{display:flex;gap:6px;align-items:center;margin:8px 0 0;font-size:13px;font-weight:600}
+.cline.ok svg{color:var(--green)}
+.cline.ko{color:#b42318}
+.cline .warn{color:#7a5c00}
+.tabs-row{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin:16px 0 14px}
+.code-det summary{min-height:38px;padding:0 14px;border:1.5px dashed var(--line-2);border-radius:999px;text-decoration:none}
+.code-det[open] summary{border-style:solid}
+.code-det .add-code{margin-top:8px}
+.cart-det summary{color:#fff;padding:0 18px 12px}
+.cart-det[open] summary{padding-bottom:0}
+.more-card summary{font-size:15px;text-decoration:none}
+.pros{list-style:none;margin:12px 0 0;padding:0;display:flex;gap:8px 16px;flex-wrap:wrap;font-size:13px;font-weight:600}
+.pros li{display:inline-flex;gap:6px;align-items:center}
+.pros svg{color:var(--green)}
+.mdl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 10px;font-size:13px}
+.mdl dt{display:flex;gap:6px;align-items:center;font-weight:700}
+.mdl dd{margin:0}
+.club-hero{text-align:left;padding:30px 28px}
+.club-hero .lead{margin:6px 0 0;max-width:560px}
+.club-perks,.vipx-chips{list-style:none;margin:16px 0 0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+.club-perks li,.vipx-chips li{display:inline-flex;gap:6px;align-items:center;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);font-size:13px;font-weight:600}
+.vipx-chips{margin:0 0 20px}
+.club-status{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.btn-onLight{background:#fff;color:var(--metal)}
+.btn-onLight:hover{background:var(--mint);color:var(--metal)}
+.demo-fab{position:fixed;right:16px;bottom:16px;z-index:40;display:flex;gap:6px;align-items:center;padding:6px 6px 6px 14px;border-radius:999px;background:var(--metal);color:#fff;font-size:12px;font-weight:700;box-shadow:var(--shadow)}
+.demo-fab button{width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.demo-fab button:hover{background:var(--green)}
+.demo-fab[hidden]{display:none}
+
+.offers-page .page-title{margin-bottom:14px}
+.code-pill{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 18px;border-radius:999px;background:var(--mint-2);border:1.5px solid var(--line)}
+.code-pill:focus-within{border-color:var(--green);box-shadow:0 0 0 3px rgba(69,179,158,.2)}
+.code-pill input{flex:1;min-width:0;border:0;background:transparent;font-size:15px;min-height:40px;text-transform:uppercase;color:var(--metal)}
+.code-pill input::placeholder{text-transform:none;color:var(--metal);opacity:.7}
+.code-pill input:focus{outline:none}
+.osec{font-size:19px;font-weight:800;color:var(--metal);margin:26px 0 12px}
+.olist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.orow{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1.5px solid var(--line);border-radius:16px;background:#fff}
+.orow.mine{border-color:var(--green);background:var(--mint-2)}
+.orow.locked .oic{background:var(--mint);color:var(--metal)}
+.orow.locked b{opacity:.8}
+.orow.past{opacity:.6}
+.oic{width:46px;height:46px;flex:0 0 46px;border-radius:14px;background:var(--glow-center);color:#fff;display:flex;align-items:center;justify-content:center}
+.otx{flex:1;min-width:0}
+.otx b{display:block;font-size:16px;line-height:1.3;color:var(--metal)}
+.otx>span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 4px;font-size:13px;margin-top:2px}
+.otx .urg{color:#7a5c00;font-weight:700}
+.otx .miss{color:#b42318;font-weight:600}
+.oinfo{width:28px;height:28px;border:0;background:none;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:var(--metal)}
+.oinfo:hover{background:var(--mint)}
+.pbtn{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;justify-content:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.pbtn-dark{background:var(--metal);color:#fff}
+.pbtn-dark:hover{background:var(--green);color:#fff}
+.pbtn-light{background:var(--mint);color:var(--metal)}
+.pbtn-light:hover{background:var(--green);color:#fff}
+.pbtn-white{background:#fff;color:var(--metal);min-height:38px;font-size:13px;margin-top:14px}
+.offers-banner{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:22px 24px;border-radius:20px;background:var(--glow);color:#fff;text-decoration:none;overflow:hidden}
+.offers-banner b{display:block;font-size:17px;max-width:340px;line-height:1.3;color:#fff}
+.offers-banner:hover{color:#fff}
+.offers-banner:hover .pbtn-white{background:var(--mint)}
+.ob-art{opacity:.35;transform:rotate(-14deg) translate(6px,10px)}
+.cart-sim-card{padding:14px 20px}
+.cart-sim-card summary{font-size:13px;font-weight:700;color:var(--metal)}
+.oinfo-head{display:flex;gap:14px;align-items:flex-start}
+.oinfo-head b{display:block;font-size:17px;color:var(--metal)}
+.oinfo-head span{font-size:14px}
 .hint-express{display:flex;gap:8px;align-items:center;margin-top:8px;padding:8px 12px;border-radius:10px;background:var(--mint);color:var(--green-text);font-size:13px;font-weight:700}
 
 /* ---------- Pied de page du site (inchangé) ---------- */
@@ -406,6 +543,9 @@ dialog::backdrop{background:rgba(51,78,93,.55)}
   .nav-a{flex:0 0 auto;white-space:nowrap}
   .nav-sep{display:none}
   .vip,.vip-mini,.vipx-hero{grid-template-columns:1fr}
+  .discover{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .discover .dcard-vip{grid-column:1/-1}
+  .nav-group{display:none}
   .vipx-perks{grid-template-columns:repeat(2,minmax(0,1fr))}
   .reassure-in,.footer-in{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
@@ -423,6 +563,18 @@ dialog::backdrop{background:rgba(51,78,93,.55)}
   .ref-row .r-ref{grid-column:1/-1}
   .card{padding:18px}
   .journey{padding:18px}
+  .hello{grid-template-columns:1fr;padding:20px}
+  .discover{grid-template-columns:1fr}
+  .shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tabs-row{align-items:stretch}
+  .orow{padding:12px;gap:12px}
+  .oic{width:40px;height:40px;flex-basis:40px}
+  .otx b{font-size:15px}
+  .pbtn{padding:0 14px;font-size:13px}
+  .orow.locked .pbtn{width:44px;padding:0}
+  .orow.locked .pt{display:none}
+  .hello-who{align-items:flex-start}
+  .who-mini{justify-content:flex-start}
   .vipx-hero{grid-template-columns:1fr;padding:22px}
   .vipx-visual{order:-1}
   .vipx h1{font-size:28px}
@@ -560,6 +712,7 @@ dialog::backdrop{background:rgba(51,78,93,.55)}
 
 <dialog id="dlg" aria-labelledby="dlg-title"></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="demo-fab" id="demo-fab" hidden></div>
 
 <script>
 /* =====================================================================
@@ -679,7 +832,7 @@ let S;
 try { S = JSON.parse(localStorage.getItem(CONFIG.STORAGE_KEY)) || seed(); } catch (e) { S = seed(); }
 if (!S.profiles || !S.profiles.length) S = seed();
 S.saved = S.saved || []; S.orders = S.orders || 0;
-S.cart = S.cart || { total: 120, cats: ['Endodontie'] }; S.activeOffer = S.activeOffer || null; S.customCodes = S.customCodes || [];
+S.cart = S.cart || { total: 120, cats: ['Endodontie'] }; S.customCodes = S.customCodes || []; S.wallet = S.wallet || (S.activeOffer ? [S.activeOffer] : []); delete S.activeOffer;
 if (!PROFESSIONS.includes(S.account.profession)) S.account.profession = '';
 function save() { try { localStorage.setItem(CONFIG.STORAGE_KEY, JSON.stringify(S)); } catch (e) {} }
 
@@ -731,7 +884,7 @@ function journeyCard(full) {
   const code = J.profileDone && S.orders === 0 ? `<div class="code-box"><span>${ico('gift', 22)}</span><div style="flex:1;min-width:200px"><div class="muted" style="color:#fff">Votre code de bienvenue : -10 % sur votre 1re commande</div><b class="code">${esc(CONFIG.WELCOME_CODE)}</b></div><button class="btn btn-green btn-sm" data-act="copy-code">${ico('copy', 16, 2)} Copier le code</button></div>` : '';
   const demo = CONFIG.DEMO_MODE ? `<div class="demo"><span>Mode démo · commandes passées : <b>${S.orders}</b></span><button class="btn btn-ghost btn-sm" data-act="demo-orders" data-d="-1" aria-label="Retirer une commande">${ico('minus', 16, 2.4)}</button><button class="btn btn-ghost btn-sm" data-act="demo-orders" data-d="1" aria-label="Ajouter une commande">${ico('plus', 16, 2.4)}</button></div>` : '';
   return `<section class="journey" aria-labelledby="h-journey">
-    <div class="card-h" style="margin-bottom:4px"><div><div class="eyebrow">Votre parcours oofti</div><h2 id="h-journey" style="font-size:20px;margin-top:4px">${J.next ? 'Prochaine récompense : ' + esc(J.next.reward) : 'Tous les avantages débloqués'}</h2></div>${full ? '' : '<a class="linkbtn" href="#/avantages">Voir mes avantages</a>'}</div>
+    <div class="card-h" style="margin-bottom:4px"><div><div class="eyebrow">Mon parcours</div><h2 id="h-journey" style="font-size:20px;margin-top:4px">${J.next ? 'Prochaine récompense : ' + esc(J.next.reward) : 'Tous les avantages débloqués'}</h2></div>${full ? '' : '<a class="linkbtn" href="#/avantages">Voir mes avantages</a>'}</div>
     <div class="track-wrap"><div class="track" style="--n:${n}" role="list">
       <div class="track-bar" aria-hidden="true"><div class="track-fill" style="width:${Math.round(J.fill * 100)}%"></div></div>
       ${J.steps.map((s, i) => `<div class="step ${s.done ? 'done' : i === J.nextIdx ? 'next' : ''}" role="listitem">
@@ -739,7 +892,7 @@ function journeyCard(full) {
         <b>${esc(s.label)}</b><small>${esc(s.reward)}</small><span class="sr">${s.done ? 'débloqué' : 'à débloquer'}</span></div>`).join('')}
     </div></div>
     <div class="journey-foot"><p style="margin:0;flex:1;min-width:240px">${msg}</p>${cta}</div>
-    ${code}${demo}
+    ${code}
   </section>`;
 }
 
@@ -761,36 +914,41 @@ function billFor(p = profile()) {
 const avatar = (p, cls = '') => `<span class="av ${cls}" style="background:${AV_COLORS[(p.color || 0) % AV_COLORS.length]}" aria-hidden="true">${esc(initials(p.name))}</span>`;
 const addrLine = (a) => a ? [a.line1, [a.zip, a.city].filter(Boolean).join(' ')].filter(Boolean).join(', ') : '';
 
+const UI = {};
+document.addEventListener('toggle', (e) => { const k = e.target.dataset && e.target.dataset.keep; if (k) UI[k] = e.target.open; }, true);
+const keep = (k, def = false) => `data-keep="${k}" ${(UI[k] ?? def) ? 'open' : ''}`;
+
 /* ---------- Navigation ---------- */
 const ROUTES = [
   { id: 'tableau-de-bord', label: 'Tableau de bord', icon: 'dash' },
-  { id: 'avantages', label: 'Mes avantages', icon: 'trophy', tag: () => { const J = journey(); return J.next ? Math.round(J.fill * 100) + ' %' : ico('check', 12, 3); } },
-  { id: 'offres', label: 'Codes et offres', icon: 'ticket', tag: () => { const n = offersByTab().available.length; return n ? n + '' : ''; } },
-  { id: 'commandes', label: 'Mes commandes', icon: 'orders' },
-  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', count: () => S.saved.length },
-  { id: 'devis', label: 'Devis comparatif', icon: 'quote', tag: 'NOUVEAU' },
-  { id: 'equipe', label: 'Équipe du cabinet', icon: 'team', count: () => S.profiles.length },
-  { id: 'adresses', label: 'Mes adresses', icon: 'addr', count: () => S.addresses.length },
-  { id: 'securite', label: 'Connexion et sécurité', icon: 'info' },
-  { id: 'club', label: 'Club oofti', icon: 'club' },
-  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', tag: () => journey().vipUnlocked ? 'VIP' : ico('lock', 12, 2.6) },
-  { id: 'aide', label: 'Aide et contact', icon: 'help' }
+  { id: 'commandes', label: 'Mes commandes', icon: 'orders', group: 'Mes achats' },
+  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', group: 'Mes achats', count: () => S.saved.length },
+  { id: 'devis', label: 'Devis comparatif', icon: 'quote', group: 'Mes achats', tag: () => S.quotes.length ? '' : 'Nouveau' },
+  { id: 'avantages', label: 'Mon parcours', icon: 'trophy', group: 'Mes avantages', dot: () => !!journey().next },
+  { id: 'offres', label: 'Codes et offres', icon: 'ticket', group: 'Mes avantages', count: () => offersByTab().available.length },
+  { id: 'club', label: 'Club oofti', icon: 'club', group: 'Mes avantages' },
+  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', group: 'Mes avantages', tag: () => journey().vipUnlocked ? '' : ico('lock', 12, 2.6) },
+  { id: 'equipe', label: 'Équipe du cabinet', icon: 'team', group: 'Mon cabinet' },
+  { id: 'adresses', label: 'Mes adresses', icon: 'addr', group: 'Mon cabinet' },
+  { id: 'securite', label: 'Mes informations', icon: 'info', group: 'Mon cabinet' },
+  { id: 'aide', label: 'Aide et contact', icon: 'help', group: 'Aide' }
 ];
 const route = () => { const r = (location.hash.replace(/^#\/?/, '') || 'tableau-de-bord').split('?')[0]; return ROUTES.some((x) => x.id === r) ? r : 'tableau-de-bord'; };
 
 function renderSide() {
   const a = S.account;
-  $('#side-hello').textContent = 'Bonjour ' + (a.firstName || 'à vous');
+  $('#side-hello').textContent = [a.firstName, a.lastName].filter(Boolean).join(' ') || 'Mon compte';
   $('#side-sub').textContent = a.company ? a.company : 'Compte professionnel';
   $('#hdr-name').textContent = a.firstName || 'Mon compte';
   $('#who').innerHTML = S.profiles.map((p) => `<option value="${p.id}" ${p.id === S.activeProfile ? 'selected' : ''}>${esc(p.name)}</option>`).join('');
   const cur = route();
+  let g = '';
   $('#side-nav').innerHTML = ROUTES.map((r) => {
-    const tg = r.tag ? (typeof r.tag === 'function' ? r.tag() : r.tag) : '';
-    const extra = tg ? `<span class="tag">${tg}</span>` : (r.count ? `<span class="count">${r.count()}</span>` : '');
-    const sep = r.id === 'securite' || r.id === 'club' ? '<div class="nav-sep" role="presentation"></div>' : '';
-    return `${sep}<a class="nav-a" href="#/${r.id}" ${r.id === cur ? 'aria-current="page"' : ''}>${ico(r.icon, 20)}<span>${r.label}</span>${extra}</a>`;
-  }).join('') + `<div class="nav-sep" role="presentation"></div><a class="nav-a" href="${CONFIG.LOGOUT_URL}">${ico('out', 20)}<span>Se déconnecter</span></a>`;
+    const tg = r.tag ? r.tag() : '', n = r.count ? r.count() : 0;
+    const extra = tg ? `<span class="tag">${tg}</span>` : n ? `<span class="count">${n}</span>` : (r.dot && r.dot() ? '<span class="ndot" aria-label="À débloquer"></span>' : '');
+    const head = r.group && r.group !== g ? ((g = r.group), r.group === 'Aide' ? '<div class="nav-sep" role="presentation"></div>' : `<div class="nav-group">${r.group}</div>`) : '';
+    return `${head}<a class="nav-a" href="#/${r.id}" ${r.id === cur ? 'aria-current="page"' : ''}>${ico(r.icon, 19)}<span>${r.label}</span>${extra}</a>`;
+  }).join('') + `<a class="nav-a nav-out" href="${CONFIG.LOGOUT_URL}">${ico('out', 19)}<span>Se déconnecter</span></a>`;
   const rr = ROUTES.find((x) => x.id === cur);
   $('#crumb-cur').innerHTML = cur === 'tableau-de-bord' ? '' : `› <span>${rr.label}</span>`;
 }
@@ -809,67 +967,65 @@ function expressBanner() {
 const V = {};
 
 V['tableau-de-bord'] = () => {
-  const p = profile(); const ship = shipFor();
-  const tiles = [
-    ['commandes', 'orders', 'Mes commandes', 'Suivre, retourner ou recommander un article'],
-    ['devis', 'quote', 'Devis comparatif', 'Vos produits habituels, moins cher chez nous'],
-    ['equipe', 'team', 'Équipe du cabinet', 'Un profil par praticien et par assistant(e)'],
-    ['adresses', 'addr', 'Mes adresses', 'Livraison et facturation, nommées par cabinet'],
-    ['produits', 'bookmark', 'Produits enregistrés', 'Vos produits mis de côté, à recommander en un clic'],
-    ['avantages', 'trophy', 'Mes avantages', '-10 % de bienvenue, VIP Dentaire et plus à débloquer'],
-    ['offres', 'ticket', 'Codes et offres', S.activeOffer ? 'Code ' + S.activeOffer + ' activé pour votre panier' : 'Vos codes promo à activer avant de commander'],
-    ['securite', 'info', 'Connexion et sécurité', 'E-mail, téléphone, informations du cabinet'],
-    ['club', 'club', 'Club oofti', 'Offres, opportunités et actualités en avant-première'],
-    ['vip', 'vip', 'VIP Dentaire', 'Les meilleures offres sur WhatsApp'],
-    ['aide', 'help', 'Aide et contact', 'Une question ? Notre équipe vous répond']
+  const p = profile(), ship = shipFor(), J = journey(), T = offersByTab(), nMine = T.available.filter((o) => inWallet(o.code)).length, nNew = T.available.length - nMine;
+  let r1;
+  if (J.next && J.next.id === 'profile') r1 = { t: '-10 % sur votre 1re commande', s: `Profil complété à ${J.pDone}/${J.pTotal}`, pct: J.pDone / J.pTotal, cta: 'Compléter mon profil', go: '#/avantages' };
+  else if (J.profileDone && S.orders === 0) r1 = { t: 'Votre code -10 % est prêt', s: 'Code ' + CONFIG.WELCOME_CODE + ' à utiliser au panier', pct: 1, cta: 'Copier le code', act: 'copy-code' };
+  else if (J.next) r1 = { t: J.next.reward, s: 'Encore ' + plural(J.next.orders - S.orders, 'commande'), pct: J.fill, cta: 'Voir mon parcours', go: '#/avantages' };
+  else r1 = { t: 'Tous les avantages débloqués', s: 'Merci pour votre fidélité', pct: 1, cta: 'Voir mon parcours', go: '#/avantages' };
+  const vipLeft = Math.max(0, J.vipOrders - S.orders);
+  const quick = [
+    ['produits', 'bookmark', 'Recommander', S.saved.length ? plural(S.saved.length, 'produit') + ' enregistré' + (S.saved.length > 1 ? 's' : '') : 'Vos produits habituels'],
+    ['devis', 'quote', 'Devis comparatif', 'Payez moins cher'],
+    ['commandes', 'orders', 'Mes commandes', 'Suivi et factures'],
+    ['adresses', 'addr', 'Mes adresses', S.addresses.length ? plural(S.addresses.length, 'adresse') : 'À compléter']
   ];
+  const bar = (pct) => `<span class="dbar" aria-hidden="true"><span style="width:${Math.round(Math.max(0.04, Math.min(1, pct)) * 100)}%"></span></span>`;
   return `
-  ${expressBanner()}
-  ${journeyCard(false)}
-  ${offersStrip()}
-  <section class="card" aria-labelledby="h-who">
-    <div class="card-h"><div><div class="eyebrow">Profil actif</div><h2 id="h-who" style="font-size:20px;margin-top:4px">Qui passe commande aujourd'hui ?</h2></div><a class="linkbtn" href="#/equipe">Gérer l'équipe</a></div>
-    <div class="who-row">
-      ${S.profiles.map((x) => `<button class="who-chip" data-act="use-profile" data-id="${x.id}" aria-pressed="${x.id === p.id}">${avatar(x)}<span><b>${esc(x.name)}</b><small>${esc(x.role)}</small></span></button>`).join('')}
-      <button class="who-chip add-chip" data-act="profile-new">${ico('plus', 18, 2.4)} Ajouter un membre</button>
+  <h1 class="sr">Mon compte</h1>
+  <section class="hello">
+    <div class="hello-main">
+      <h2>Bonjour ${esc(S.account.firstName || '')}</h2>
+      <p>${ship ? `Livraison vers <b>${esc(ship.label)}</b>` : 'Ajoutez l\'adresse de votre cabinet pour commander plus vite.'}</p>
+      <div class="hello-tags">
+        ${isExpress(ship) ? `<span class="htag htag-strong">${ico('truck', 15, 2.2)} Cabinet privilégié · livraison 24 à 48 h</span>` : ''}
+        ${ship ? `<a class="htag" href="#/adresses">Changer d'adresse</a>` : `<button class="htag htag-strong" data-act="addr-new">${ico('plus', 15, 2.4)} Ajouter une adresse</button>`}
+      </div>
     </div>
-    <div class="shipto" style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">
-      <span class="ico">${ico('pin', 22)}</span>
-      ${ship ? `<div style="flex:1;min-width:220px"><div class="muted">Livraison pour ${esc(p.name)} vers</div><b style="color:var(--ink)">${esc(ship.label)}</b> · <span>${esc(addrLine(ship))}</span> ${isExpress(ship) ? '<span class="badge badge-express" style="margin-left:6px">Express 24-48 h</span>' : ''}</div><a class="btn btn-ghost btn-sm" href="#/equipe">Changer</a>`
-             : `<div style="flex:1;min-width:220px"><b style="color:var(--ink)">Aucune adresse enregistrée</b><div class="muted">Ajoutez l'adresse du cabinet pour commander plus vite.</div></div><button class="btn btn-primary btn-sm" data-act="addr-new">Ajouter une adresse</button>`}
+    <div class="hello-who" role="group" aria-label="Qui passe commande ?">
+      <span class="hello-lbl">Qui commande ?</span>
+      <div class="who-mini">${S.profiles.map((x) => `<button class="wm ${x.id === p.id ? 'on' : ''}" data-act="use-profile" data-id="${x.id}" aria-pressed="${x.id === p.id}" title="${esc(x.name)} · ${esc(x.role)}">${avatar(x)}<span>${esc(x.name.split(' ')[0])}</span></button>`).join('')}
+        <button class="wm wm-add" data-act="profile-new" aria-label="Ajouter un membre de l'équipe" title="Ajouter un membre">${ico('plus', 18, 2.4)}</button></div>
     </div>
   </section>
-  <h1 class="sr">Mon compte</h1>
-  <div class="tiles">${tiles.map(([r, i, t, d]) => `<a class="tile" href="#/${r}"><span class="ico">${ico(i, 24)}</span><span><b>${t}</b><small>${d}</small></span></a>`).join('')}</div>
-  <div class="two">
-    <section class="card">
-      <div class="card-h"><h2 style="font-size:18px">Commandes récentes</h2><a class="linkbtn" href="#/commandes">Tout voir</a></div>
-      <div class="empty"><b>Aucune commande pour l'instant</b><p>Suivi, factures et « recommander en un clic » apparaîtront ici.</p><a class="btn btn-primary" href="${CONFIG.SHOP}/collections/all">Découvrir le catalogue</a></div>
-    </section>
-    <section class="card promo">
-      <span class="badge badge-light">NOUVEAU</span>
-      <h2 style="font-size:22px;margin:12px 0 8px">Devis comparatif</h2>
-      <p style="margin:0 0 18px;font-size:15px;color:#fff">Envoyez votre liste ou le devis d'un autre fournisseur : on vous renvoie les mêmes produits moins cher, et des équivalents tout aussi qualitatifs.</p>
-      <a class="btn btn-green" href="#/devis">Comparer mon devis</a>
-    </section>
+
+  <div class="discover">
+    <a class="dcard" href="${r1.go || '#/avantages'}" ${r1.act ? `data-act="${r1.act}"` : ''}>
+      <span class="dicon">${ico('gift', 22, 2)}</span>
+      <span class="dk">Prochaine récompense</span><b>${esc(r1.t)}</b><small>${esc(r1.s)}</small>${bar(r1.pct)}
+      <span class="dgo">${r1.cta} →</span>
+    </a>
+    <a class="dcard" href="#/offres">
+      <span class="dicon">${ico('ticket', 22, 2)}</span>
+      <span class="dk">Codes et offres</span><b>${nNew ? plural(nNew, 'nouvelle offre') + ' à ajouter' : nMine ? plural(nMine, 'offre') + ' prête' + (nMine > 1 ? 's' : '') + ' à utiliser' : 'Bientôt de nouvelles offres'}</b>
+      <span class="dchips">${T.available.slice(0, 3).map((o) => `<span>${esc(o.value)}</span>`).join('')}${T.locked.length ? `<span class="lk">${ico('lock', 11, 2.8)} ${T.locked.length} à débloquer</span>` : ''}</span>
+      <span class="dgo">${nNew ? 'Ajouter mes offres' : 'Voir mes offres'} →</span>
+    </a>
+    <a class="dcard dcard-vip" href="#/vip">
+      <span class="dicon">${ico(J.vipUnlocked ? 'vip' : 'lock', 22, 2)}</span>
+      <span class="dk">VIP Dentaire</span><b>${J.vipUnlocked ? 'Votre accès est ouvert' : 'Jusqu\'à -60 % entre membres'}</b><small>${J.vipUnlocked ? 'Rejoignez le groupe WhatsApp' : 'Encore ' + plural(vipLeft, 'commande') + ' pour entrer'}</small>
+      ${J.vipUnlocked ? '' : bar(S.orders / J.vipOrders)}
+      <span class="dgo">${J.vipUnlocked ? 'Rejoindre' : 'Découvrir'} →</span>
+    </a>
   </div>
-  <section class="vip-mini" aria-label="Groupe WhatsApp VIP Dentaire">
-    <img src="${IMG.coupon}" alt="Jusqu'à -60 % de réduction sur certains produits. Des remises exclusives, disponibles uniquement dans le groupe et pour une période limitée." style="border-radius:12px">
-    <div style="display:flex;flex-direction:column;gap:12px">
-      <div class="eyebrow" style="color:#fff;opacity:.9">Groupe WhatsApp VIP Dentaire</div>
-      <p style="margin:0;font-size:15px">Les meilleures offres d'oofti.fr, avant tout le monde, directement sur votre téléphone.</p>
-      ${vipAccess()}
-    </div>
+
+  <nav class="shortcuts" aria-label="Raccourcis">${quick.map(([r, i, t, d]) => `<a href="#/${r}"><span class="qi">${ico(i, 22, 1.9)}</span><span class="qt"><b>${t}</b><small>${d}</small></span>${r === 'devis' && !S.quotes.length ? '<span class="qnew">Nouveau</span>' : ''}</a>`).join('')}</nav>
+
+  <section class="card card-slim">
+    <div class="card-h" style="margin:0"><h2 style="font-size:17px">Commandes récentes</h2><a class="linkbtn" href="#/commandes">Tout voir</a></div>
+    <p class="muted" style="margin:4px 0 0">Aucune commande pour l'instant. <a href="${CONFIG.SHOP}/collections/all">Découvrir le catalogue</a></p>
   </section>`;
 };
-
-function offersStrip() {
-  const T = offersByTab(); const n = T.available.length; if (!n) return '';
-  const ok = T.available.filter(offerEligible);
-  return `<a class="offers-strip" href="#/offres"><span class="cart-ico">${ico('ticket', 22, 2)}</span>
-    <span style="flex:1;min-width:200px"><b>${S.activeOffer ? 'Offre activée : ' + esc(S.activeOffer) : plural(n, 'offre') + ' disponible' + (n > 1 ? 's' : '') + ' pour vous'}</b><small>${T.available.slice(0, 3).map((o) => esc(o.value + ' ' + o.title)).join(' · ')}</small></span>
-    <span class="btn btn-green btn-sm">${S.activeOffer ? 'Voir mes offres' : 'Activer une offre'}</span></a>`;
-}
 
 function vipAccess() {
   const J = journey();
@@ -912,17 +1068,17 @@ V['produits'] = () => {
   const chip = (id, t) => `<button class="filter" data-act="sv-filter" data-f="${esc(id)}" aria-pressed="${SF === id}">${esc(t)}</button>`;
   return `
   <section class="card">
-    <div class="card-h"><div><h1 class="page-title">Produits enregistrés</h1><p class="lead">Mettez de côté les produits que vous commandez souvent, avec la bonne quantité, puis recommandez-les en quelques clics. Idéal pour le réassort du cabinet.</p></div>
+    <div class="card-h"><div><h1 class="page-title">Produits enregistrés</h1><p class="lead">Vos produits habituels, prêts à recommander en un clic.</p></div>
       <button class="btn btn-primary" data-act="sv-new">${ico('plus', 18, 2.4)} Enregistrer un produit</button></div>
     ${S.saved.length ? `
     <div class="filters" role="group" aria-label="Filtrer par liste" style="margin-bottom:14px">${chip('all', 'Tous (' + S.saved.length + ')')}${lists.map((l) => chip(l, l)).join('')}</div>
     <div class="bulk">
       <label class="check" style="padding:0;min-height:44px;align-items:center"><input type="checkbox" data-act-change="sv-all" id="sv-all" ${allSel ? 'checked' : ''}> ${nSel ? plural(nSel, 'produit') + ' sélectionné' + (nSel > 1 ? 's' : '') : 'Tout sélectionner'}</label>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-left:auto">
-        <button class="btn btn-primary btn-sm" data-act="sv-cart" ${nSel ? '' : 'disabled'}>${ico('cart', 16, 2)} Ajouter au panier</button>
-        <button class="btn btn-ghost btn-sm" data-act="sv-quote" ${nSel ? '' : 'disabled'}>${ico('quote', 16, 2)} Demander un devis</button>
-        <button class="btn btn-ghost btn-sm" data-act="sv-copy" ${nSel ? '' : 'disabled'}>${ico('copy', 16, 2)} Copier la liste</button>
-      </div>
+      ${nSel ? `<div style="display:flex;gap:8px;flex-wrap:wrap;margin-left:auto">
+        <button class="btn btn-primary btn-sm" data-act="sv-cart">${ico('cart', 16, 2)} Ajouter au panier</button>
+        <button class="btn btn-ghost btn-sm" data-act="sv-quote">${ico('quote', 16, 2)} Demander un devis</button>
+        <button class="btn btn-ghost btn-sm" data-act="sv-copy">${ico('copy', 16, 2)} Copier</button>
+      </div>` : '<span class="muted" style="margin-left:auto">Cochez des produits pour les commander ensemble</span>'}
     </div>
     <ul class="saved">${items.map((it) => `<li class="sv ${SEL.has(it.id) ? 'sel' : ''}">
       <input type="checkbox" class="sv-ck" data-sel="${it.id}" ${SEL.has(it.id) ? 'checked' : ''} aria-label="Sélectionner ${esc(it.name)}">
@@ -992,52 +1148,89 @@ const offerEligible = (o) => offerConds(o).every((c) => c.ok);
 function offersByTab() {
   const r = { available: [], locked: [], expired: [] };
   allOffers().forEach((o) => r[offerState(o).s].push(o));
-  r.available.sort((a, b) => (offerEligible(b) - offerEligible(a)) || ((a.code === S.activeOffer ? -1 : 0) - (b.code === S.activeOffer ? -1 : 0)));
+  r.available.sort((a, b) => offerEligible(b) - offerEligible(a));
   return r;
 }
 const discountUrl = (code) => CONFIG.SHOP + '/discount/' + encodeURIComponent(code) + '?redirect=/cart';
-let OT = 'available';
+const offerIcon = (o) => o.vip ? 'vip' : /port/i.test(o.value) ? 'truck' : o.firstOrder || o.onOrder || o.unlock ? 'gift' : o.expires && daysLeft(o.expires) <= 7 ? 'clock' : 'tag';
+const shortDay = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' });
+function offerHeadline(o) {
+  if (o.custom) return 'Code ' + o.code;
+  let h = /port/i.test(o.value) ? 'Livraison offerte' : o.value;
+  if (o.category) h += ' sur l\'' + o.category.toLowerCase().replace(/^l'/, '');
+  if (o.minAmount) h += ' dès ' + eur(o.minAmount).replace(',00', '');
+  if (o.firstOrder) h += ' sur votre 1re commande';
+  if (o.onOrder) h += ' sur votre ' + o.onOrder + 'e commande';
+  if (o.vip) h += ' · sélection VIP';
+  if (!o.category && !o.minAmount && !o.firstOrder && !o.onOrder && !o.vip && !/port/i.test(o.value)) h += ' sur tout le site';
+  return h;
+}
+function offerSub(o, inWallet) {
+  const parts = [];
+  if (o.expires) parts.push((daysLeft(o.expires) <= 3 ? '<span class="urg">Plus que ' + plural(Math.max(daysLeft(o.expires), 0) || 1, 'jour') + '</span>' : 'À utiliser avant le ' + shortDay(o.expires)));
+  else parts.push(esc(o.title));
+  if (inWallet && !o.custom) { const miss = offerConds(o).find((c) => !c.ok); if (miss) parts.push('<span class="miss">' + esc(miss.hint || miss.label) + '</span>'); }
+  return parts.join(' · ');
+}
+const inWallet = (c) => S.wallet.includes(c);
+
+let SHOW_PAST = false;
 V['offres'] = () => {
-  const T = offersByTab(), list = T[OT];
-  if (S.activeOffer && !T.available.some((o) => o.code === S.activeOffer)) { S.activeOffer = null; save(); }
-  const nOk = T.available.filter(offerEligible).length;
-  const tab = (id, label) => `<button class="filter" role="tab" data-act="of-tab" data-t="${id}" aria-selected="${OT === id}" aria-pressed="${OT === id}">${label} (${T[id].length})</button>`;
-  const card = (o) => {
-    const st = offerState(o), on = S.activeOffer === o.code, conds = st.s === 'available' ? offerConds(o) : [], ok = st.s === 'available' && conds.every((c) => c.ok);
-    const badge = st.s === 'locked' ? `<span class="badge badge-dark">${ico('lock', 12, 2.6)} Verrouillée</span>`
-      : st.s === 'expired' ? `<span class="badge">${esc(st.why)}</span>`
-      : ok ? `<span class="badge badge-express">${ico('check', 12, 3)} Utilisable sur ce panier</span>` : `<span class="badge badge-warn">Pas encore éligible</span>`;
-    const actions = st.s === 'available'
-      ? (on ? `<button class="btn btn-green btn-sm" data-act="of-toggle" data-code="${esc(o.code)}" aria-pressed="true">${ico('check', 16, 3)} Activée</button>${ok ? `<a class="btn btn-primary btn-sm" href="${discountUrl(o.code)}">${ico('cart', 16, 2)} Utiliser au panier</a>` : ''}`
-            : `<button class="btn btn-primary btn-sm" data-act="of-toggle" data-code="${esc(o.code)}" aria-pressed="false">Activer</button>`) + `<button class="linkbtn" data-act="of-copy" data-code="${esc(o.code)}">Copier le code</button>`
-      : st.s === 'locked' ? `<a class="btn btn-ghost btn-sm" href="${st.go}">Comment la débloquer</a>` : '';
-    return `<article class="offer ${st.s} ${on ? 'on' : ''}">
-      <div class="offer-val"><b>${esc(o.value)}</b><small>${esc(o.code)}</small></div>
-      <div class="offer-body">
-        <div class="offer-top"><h3>${esc(o.title)}</h3>${badge}</div>
-        <p>${esc(o.desc)}</p>
-        ${st.s === 'locked' ? `<p class="offer-why">${ico('lock', 15, 2.4)} ${esc(st.why)}</p>` : ''}
-        ${conds.length ? `<ul class="conds">${conds.map((c) => `<li class="${c.ok ? (c.warn ? 'warn' : 'ok') : 'ko'}">${ico(c.ok ? (c.warn ? 'clock' : 'check') : 'x', 15, 2.6)}<span>${esc(c.label)}${c.hint ? ` <em>· ${esc(c.hint)}</em>` : ''}</span></li>`).join('')}</ul>` : ''}
-        ${actions ? `<div class="offer-act">${actions}</div>` : ''}
-      </div></article>`;
+  const T = offersByTab();
+  const mine = T.available.filter((o) => inWallet(o.code));
+  const fresh = T.available.filter((o) => !inWallet(o.code));
+  const row = (o, kind) => {
+    const btn = kind === 'new' ? `<button class="pbtn pbtn-dark" data-act="of-add" data-code="${esc(o.code)}">Ajouter</button>`
+      : kind === 'mine' ? `<a class="pbtn pbtn-light" href="${discountUrl(o.code)}">Commander</a>`
+      : kind === 'locked' ? `<a class="pbtn pbtn-light" href="${offerState(o).go || '#/avantages'}" aria-label="Débloquer : ${esc(offerHeadline(o))}">${ico('lock', 15, 2.4)}<span class="pt">Débloquer</span></a>` : '';
+    const sub = kind === 'locked' ? (o.unlock === 'profile' ? 'Complétez votre profil' : 'Après votre ' + o.unlockOrders + 'e commande') : kind === 'past' ? esc(offerState(o).why) : offerSub(o, kind === 'mine');
+    return `<li class="orow ${kind}">
+      <span class="oic">${ico(offerIcon(o), 22, 2)}</span>
+      <div class="otx"><b>${esc(offerHeadline(o))}</b><span>${sub} <button class="oinfo" data-act="of-info" data-code="${esc(o.code)}" aria-label="Conditions de l'offre ${esc(o.code)}">${ico('info2', 16, 2)}</button></span></div>
+      ${btn}
+    </li>`;
   };
+  const sec = (title, items, kind, empty) => items.length ? `<h2 class="osec">${title}</h2><ul class="olist">${items.map((o) => row(o, kind)).join('')}</ul>` : (empty || '');
   return `
-  <section class="card">
-    <div class="card-h"><div><h1 class="page-title">Codes et offres</h1><p class="lead">Activez une offre avant de commander : elle s'applique à votre panier si les conditions sont remplies. Un code par commande.</p></div></div>
-    <div class="cart-box">
-      <div class="cart-sum"><span class="cart-ico">${ico('cart', 24, 2)}</span><div><div class="muted" style="color:#fff">Votre panier${CART_LIVE ? '' : ' (simulation)'}</div><b>${eur(S.cart.total)}</b><span> · ${S.cart.cats.length ? esc(S.cart.cats.join(', ')) : 'aucune catégorie'} · ${orderNo()}e commande</span></div>
-        <span class="pill-light">${nOk ? plural(nOk, 'offre') + ' utilisable' + (nOk > 1 ? 's' : '') : 'Aucune offre utilisable'}</span></div>
-      ${CART_LIVE ? '' : `<div class="cart-sim">
-        <div class="fld" style="max-width:180px"><label for="cart-total">Montant du panier</label><input class="input" id="cart-total" type="number" min="0" step="10" value="${S.cart.total}" inputmode="decimal"></div>
-        <fieldset class="fld" style="border:0;padding:0;margin:0;flex:1;min-width:260px"><legend class="lbl">Catégories dans le panier</legend><div class="filters">${CONFIG.CART_CATEGORIES.map((c) => `<label class="filter cat-chip ${S.cart.cats.includes(c) ? 'on' : ''}"><input type="checkbox" class="sr" data-cat="${esc(c)}" ${S.cart.cats.includes(c) ? 'checked' : ''}>${esc(c)}</label>`).join('')}</div></fieldset>
-      </div>`}
-    </div>
-    ${S.activeOffer ? `<div class="hint-express" style="margin-top:14px">${ico('ticket', 18, 2)} Offre activée : ${esc(S.activeOffer)}. ${offerEligible(allOffers().find((o) => o.code === S.activeOffer) || {}) ? 'Elle sera appliquée à votre panier.' : 'Votre panier ne remplit pas encore ses conditions.'}</div>` : ''}
-    <form class="add-code" id="code-form" novalidate><label class="sr" for="code-in">Ajouter un code promo</label><input class="input" id="code-in" placeholder="Vous avez un code ? Saisissez-le ici" autocomplete="off" style="text-transform:uppercase"><button class="btn btn-ghost" type="submit">Ajouter</button></form>
-    <div class="filters" role="tablist" aria-label="Statut des offres" style="margin:18px 0 14px">${tab('available', 'Disponibles')}${tab('locked', 'À débloquer')}${tab('expired', 'Expirées ou utilisées')}</div>
-    <div class="offers">${list.length ? list.map(card).join('') : `<div class="empty"><b>${OT === 'available' ? 'Aucune offre disponible pour le moment' : OT === 'locked' ? 'Toutes vos offres sont débloquées' : 'Aucune offre expirée'}</b><p>${OT === 'available' ? 'Rejoignez le Club oofti pour recevoir les prochaines en avant-première.' : ''}</p></div>`}</div>
-  </section>`;
+  <section class="card offers-page">
+    <h1 class="page-title">Codes et offres</h1>
+    <form class="code-pill" id="code-form" novalidate>
+      <span aria-hidden="true">${ico('tag', 20, 2)}</span>
+      <label class="sr" for="code-in">Saisissez un code promotionnel</label>
+      <input id="code-in" placeholder="Saisissez un code promotionnel" autocomplete="off" autocapitalize="characters">
+      <button type="submit" class="pbtn pbtn-dark">OK</button>
+    </form>
+    ${sec('Vos offres', mine, 'mine')}
+    ${sec(mine.length ? 'Ajoutez de nouvelles offres' : 'Ajoutez vos offres', fresh, 'new')}
+    ${sec('À débloquer', T.locked, 'locked')}
+    ${!mine.length && !fresh.length ? '<div class="empty" style="margin-top:20px"><b>Aucune offre pour le moment</b><p>Les prochaines arrivent en avant-première au Club oofti.</p></div>' : ''}
+    ${T.expired.length ? `<button class="linkbtn" data-act="of-past" style="margin-top:14px">${SHOW_PAST ? 'Masquer' : 'Voir'} les offres passées (${T.expired.length})</button>${SHOW_PAST ? `<ul class="olist">${T.expired.map((o) => row(o, 'past')).join('')}</ul>` : ''}` : ''}
+  </section>
+  <a class="offers-banner" href="#/${journey().vipUnlocked ? 'vip' : 'club'}">
+    <div><b>${journey().vipUnlocked ? 'Les meilleures offres sont dans le groupe VIP Dentaire' : 'Les meilleures offres, avant tout le monde'}</b>
+      <span class="pbtn pbtn-white">${journey().vipUnlocked ? 'Rejoindre le groupe' : S.newsletter ? 'Voir le Club oofti' : 'Rejoindre le Club oofti'}</span></div>
+    <span class="ob-art" aria-hidden="true">${ico('ticket', 64, 1.4)}</span>
+  </a>
+  ${CART_LIVE ? '' : `<details class="card cart-sim-card" ${keep('cart')}><summary>Simulation du panier (démo) · ${eur(S.cart.total)}${S.cart.cats.length ? ' · ' + esc(S.cart.cats.join(', ')) : ''}</summary>
+    <div class="cart-sim" style="background:none;padding:14px 0 0">
+      <div class="fld" style="max-width:180px"><label for="cart-total">Montant du panier</label><input class="input" id="cart-total" type="number" min="0" step="10" value="${S.cart.total}" inputmode="decimal"></div>
+      <fieldset class="fld" style="border:0;padding:0;margin:0;flex:1;min-width:260px"><legend class="lbl">Catégories dans le panier</legend><div class="filters">${CONFIG.CART_CATEGORIES.map((c) => `<label class="filter cat-chip ${S.cart.cats.includes(c) ? 'on' : ''}"><input type="checkbox" class="sr" data-cat="${esc(c)}" ${S.cart.cats.includes(c) ? 'checked' : ''}>${esc(c)}</label>`).join('')}</div></fieldset>
+    </div></details>`}`;
 };
+
+function offerInfo(code) {
+  const o = allOffers().find((x) => x.code === code); if (!o) return;
+  const st = offerState(o), conds = o.custom ? [] : offerConds(o), mine = inWallet(o.code);
+  const body = `<div class="oinfo-head"><span class="oic">${ico(offerIcon(o), 24, 2)}</span><div><b>${esc(offerHeadline(o))}</b><span>${esc(o.desc)}</span></div></div>
+    ${st.s === 'locked' ? `<p class="hint-express">${ico('lock', 16, 2.4)} ${esc(st.why)}</p>` : ''}
+    ${conds.length ? `<h3 class="osec" style="font-size:15px;margin-top:18px">Conditions</h3><ul class="conds">${conds.map((c) => `<li class="${c.ok ? (c.warn ? 'warn' : 'ok') : 'ko'}">${ico(c.ok ? (c.warn ? 'clock' : 'check') : 'x', 15, 2.6)}<span>${esc(c.label)}${c.hint ? ` <em>· ${esc(c.hint)}</em>` : ''}</span></li>`).join('')}</ul>` : ''}
+    <p class="muted" style="margin:14px 0 0">Un code par commande. Code : <b>${esc(o.code)}</b>. Les conditions sont vérifiées par la boutique au paiement.</p>`;
+  const foot = (st.s === 'available' && mine ? `<button type="button" class="linkbtn" data-act="of-remove" data-code="${esc(o.code)}">Retirer de mes offres</button>` : '')
+    + `<button type="button" class="btn btn-ghost" data-act="of-copy" data-code="${esc(o.code)}">${ico('copy', 16, 2)} Copier le code</button>`
+    + (st.s === 'available' ? (mine ? `<a class="btn btn-primary" href="${discountUrl(o.code)}">Commander</a>` : `<button type="button" class="btn btn-primary" data-act="of-add" data-code="${esc(o.code)}">Ajouter à mes offres</button>`) : '');
+  openDlg(esc(o.title), body, foot, () => {});
+}
+
 let CART_LIVE = false;
 (async () => { // Sur la boutique elle-même, lit le vrai panier
   try { if (location.hostname !== new URL(CONFIG.SHOP).hostname) return;
@@ -1088,9 +1281,9 @@ V['devis'] = () => {
 
   return `
   <section class="card">
-    <span class="badge badge-light">NOUVEAU</span>
-    <h1 class="page-title" style="margin-top:10px">Devis comparatif</h1>
-    <p class="lead">Gardez vos produits, payez-les moins cher. Transmettez votre liste habituelle : vous recevez un devis oofti avec les mêmes produits, et des équivalents tout aussi qualitatifs à prix plus bas.</p>
+    <h1 class="page-title">Devis comparatif</h1>
+    <p class="lead">Gardez vos produits, payez-les moins cher.</p>
+    <ul class="pros"><li>${ico('check', 15, 3)} Les mêmes références</li><li>${ico('check', 15, 3)} Des équivalents moins chers</li><li>${ico('check', 15, 3)} Votre prix et le nôtre côte à côte</li></ul>
     <form id="q-form" novalidate>
       <div class="segs" role="group" aria-label="Comment voulez-vous nous transmettre vos produits ?">
         ${seg('file', 1, 'Importer un fichier', 'Excel, CSV ou PDF')}${seg('refs', 2, 'Saisir des références', 'Ligne par ligne')}${seg('quote', 3, "Devis d'un autre fournisseur", 'PDF ou photo')}
@@ -1099,7 +1292,7 @@ V['devis'] = () => {
       <div class="grid-form" style="margin-top:20px">
         <div class="fld"><label for="q-by">Demande faite par</label><select id="q-by" class="select" data-act-change="q-by">${S.profiles.map((x) => `<option value="${x.id}" ${x.id === p.id ? 'selected' : ''}>${esc(x.name)} · ${esc(x.role)}</option>`).join('')}</select></div>
         <div class="fld"><label for="q-ship">Livrer à</label>${ships.length ? `<select id="q-ship" class="select">${ships.map((a) => `<option value="${a.id}" ${ship && a.id === ship.id ? 'selected' : ''}>${esc(a.label)} · ${esc(a.zip)} ${esc(a.city)}</option>`).join('')}</select>` : `<button type="button" class="btn btn-ghost" style="width:100%" data-act="addr-new">${ico('plus', 16, 2.4)} Ajouter une adresse</button>`}</div>
-        <div class="fld full"><label for="q-note">Précisions (facultatif)</label><textarea id="q-note" class="textarea" data-q="note" placeholder="Fréquence de commande, marques à garder impérativement, délai souhaité…">${esc(Q.note)}</textarea></div>
+        <details class="fld full more" ${keep('qnote', !!Q.note)}><summary>${ico('plus', 15, 2.4)} Ajouter une précision</summary><label for="q-note" class="sr">Précisions</label><textarea id="q-note" class="textarea" data-q="note" placeholder="Fréquence de commande, marques à garder impérativement, délai souhaité…">${esc(Q.note)}</textarea></details>
       </div>
       <div class="switch-row" style="margin-top:12px">
         <label class="check"><input type="checkbox" id="q-equiv" ${Q.equiv ? 'checked' : ''}> Proposez-moi aussi des équivalents moins chers</label>
@@ -1107,13 +1300,8 @@ V['devis'] = () => {
       </div>
       <p class="err" id="q-err" role="alert" style="margin:8px 0 0"></p>
     </form>
-    <div class="benefits">
-      <div class="benefit"><b>Vos produits habituels</b><span>Les mêmes références, au prix oofti.</span></div>
-      <div class="benefit"><b>Des équivalents à découvrir</b><span>Même qualité, prix plus bas. Vous choisissez ligne par ligne.</span></div>
-      <div class="benefit"><b>L'économie, en clair</b><span>Votre prix actuel et le nôtre, côte à côte.</span></div>
-    </div>
   </section>
-  <section class="card"><div class="card-h"><h2 style="font-size:18px">Mes demandes de devis</h2></div>${hist}</section>`;
+  ${S.quotes.length ? `<section class="card"><div class="card-h"><h2 style="font-size:18px">Mes demandes de devis</h2></div>${hist}</section>` : ''}`;
 };
 
 /* Équipe */
@@ -1122,14 +1310,13 @@ V['equipe'] = () => {
   const opt = (list, sel, none) => `<option value="">${none}</option>` + list.map((a) => `<option value="${a.id}" ${a.id === sel ? 'selected' : ''}>${esc(a.label)}</option>`).join('');
   return `
   <section class="card">
-    <div class="card-h"><div><h1 class="page-title">Équipe du cabinet</h1><p class="lead">Un profil par personne qui commande : praticiens, assistant(e)s, secrétariat. Chacun retrouve ses adresses et ses demandes, sans se tromper de cabinet.</p></div>
+    <div class="card-h"><div><h1 class="page-title">Équipe du cabinet</h1><p class="lead">Un profil par personne qui commande, avec ses adresses.</p></div>
       <button class="btn btn-primary" data-act="profile-new">${ico('plus', 18, 2.4)} Ajouter un membre</button></div>
     <div class="team">
       ${S.profiles.map((p) => { const act = p.id === S.activeProfile; return `
         <article class="member ${act ? 'active' : ''}">
           <div class="member-h">${avatar(p, 'av-lg')}<div style="flex:1;min-width:0"><b>${esc(p.name)}</b><small>${esc(p.role)}${p.email ? ' · ' + esc(p.email) : ''}</small></div>${act ? '<span class="badge">Profil actif</span>' : ''}</div>
-          <div class="fld"><label for="ps-${p.id}">Adresse de livraison préférée</label><select id="ps-${p.id}" class="select" data-pref="shipId" data-id="${p.id}">${opt(ships, p.shipId, 'Adresse par défaut du compte')}</select></div>
-          <div class="fld"><label for="pb-${p.id}">Adresse de facturation préférée</label><select id="pb-${p.id}" class="select" data-pref="billId" data-id="${p.id}">${opt(bills, p.billId, 'Adresse par défaut du compte')}</select></div>
+          <dl class="mdl"><dt>${ico('truck', 15, 2)} Livraison</dt><dd>${esc((shipFor(p) || {}).label || 'À définir')}</dd><dt>${ico('file', 15, 2)} Facturation</dt><dd>${esc((billFor(p) || {}).label || 'À définir')}</dd></dl>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:auto">
             ${act ? '' : `<button class="btn btn-green btn-sm" data-act="use-profile" data-id="${p.id}">Utiliser ce profil</button>`}
             <button class="btn btn-ghost btn-sm" data-act="profile-edit" data-id="${p.id}">Modifier</button>
@@ -1149,7 +1336,7 @@ V['adresses'] = () => {
   const typeTxt = { ship: 'Livraison', bill: 'Facturation', both: 'Livraison et facturation' };
   return `
   <section class="card">
-    <div class="card-h"><div><h1 class="page-title">Mes adresses</h1><p class="lead">Donnez un nom à chaque adresse pour la reconnaître d'un coup d'œil, par exemple « Cabinet Dr Martin – Vincennes ».</p></div>
+    <div class="card-h"><div><h1 class="page-title">Mes adresses</h1><p class="lead">Nommez chaque adresse pour la reconnaître d'un coup d'œil.</p></div>
       <button class="btn btn-primary" data-act="addr-new">${ico('plus', 18, 2.4)} Ajouter une adresse</button></div>
     <div class="filters" role="group" aria-label="Filtrer les adresses" style="margin-bottom:16px">${f('all', 'Toutes (' + S.addresses.length + ')')}${f('ship', 'Livraison')}${f('bill', 'Facturation')}</div>
     <div class="addr-grid">
@@ -1182,7 +1369,7 @@ V['securite'] = () => {
   const a = S.account;
   const f = (id, label, val, type = 'text', ph = '', full = false, ac = '') => `<div class="fld ${full ? 'full' : ''}"><label for="acc-${id}">${label}</label><input class="input" id="acc-${id}" name="${id}" type="${type}" value="${esc(val)}" placeholder="${ph}" ${ac ? `autocomplete="${ac}"` : ''}></div>`;
   return `<section class="card">
-    <h1 class="page-title">Connexion et sécurité</h1><p class="lead">Les informations du titulaire du compte et du cabinet, utilisées sur vos factures.</p>
+    <h1 class="page-title">Mes informations</h1><p class="lead">Utilisées sur vos factures.</p>
     ${journey().profileDone ? '' : `<div class="hint-express" style="margin-top:14px">${ico('gift', 18, 2)} Profil complété à ${journey().pDone}/${journey().pTotal} : remplissez tout pour débloquer -10 % sur votre 1re commande.</div>`}
     <form id="acc-form" class="grid-form" style="margin-top:20px" novalidate>
       ${f('firstName', 'Prénom', a.firstName, 'text', '', false, 'given-name')}${f('lastName', 'Nom', a.lastName, 'text', '', false, 'family-name')}
@@ -1200,20 +1387,21 @@ V['securite'] = () => {
 
 V['club'] = () => `
   <section class="card club-hero">
-    <span class="badge badge-light">LA NEWSLETTER</span>
-    <h1 class="page-title" style="margin-top:12px;font-size:32px">Le Club oofti</h1>
-    <p class="lead">Bien plus qu'une newsletter : c'est là que partent en premier nos offres, nos opportunités et l'actualité du métier. Ne passez plus à côté.</p>
+    <h1 class="page-title">Le Club oofti</h1>
+    <p class="lead">Bien plus qu'une newsletter : nos offres, opportunités et actualités arrivent ici en premier.</p>
+    <ul class="club-perks"><li>${ico('tag', 18, 2)} Offres réservées</li><li>${ico('spark', 18, 2)} Opportunités</li><li>${ico('news', 18, 2)} Actualités du métier</li></ul>
+    <div class="club-status">${S.newsletter
+      ? `<span class="htag htag-strong">${ico('check', 15, 3)} Vous êtes membre</span><button class="linkbtn" data-act="nl-leave-ask" style="color:#fff">Se désabonner</button>`
+      : `<button class="btn btn-onLight" data-act="nl-join">Rejoindre le Club oofti</button>`}</div>
   </section>
-  <div class="perks">
-    <div class="perk"><span class="ico">${ico('tag', 22)}</span><b>Offres réservées</b><span>Promotions et ventes flash, envoyées d'abord aux membres.</span></div>
-    <div class="perk"><span class="ico">${ico('spark', 22)}</span><b>Opportunités</b><span>Nouveautés, lancements de marques, déstockages.</span></div>
-    <div class="perk"><span class="ico">${ico('news', 22)}</span><b>Actualités du métier</b><span>Ce qui change pour votre cabinet, expliqué simplement.</span></div>
-  </div>
-  <section class="card switch-row">
-    ${S.newsletter
-      ? `<div style="display:flex;gap:12px;align-items:center"><span class="badge" style="font-size:13px;padding:8px 14px;background:var(--green);color:#fff">${ico('check', 16, 3)} Vous êtes membre</span><span class="muted">Envoyé à ${esc(S.account.email || "l'e-mail de votre compte")}</span></div><button class="linkbtn" data-act="nl-leave-ask" style="color:var(--metal)">Se désabonner</button>`
-      : `<div><b style="color:var(--ink)">Vous n'êtes pas encore membre</b><div class="muted">Rejoignez le Club pour recevoir nos offres en avant-première.</div></div><button class="btn btn-primary" data-act="nl-join">Rejoindre le Club oofti</button>`}
-  </section>`;
+  <details class="card more-card" ${keep('clubmore')}><summary>Ce que vous recevez</summary>
+    <div class="perks" style="margin-top:14px">
+      <div class="perk"><span class="ico">${ico('tag', 22)}</span><b>Offres réservées</b><span>Promotions et ventes flash, envoyées d'abord aux membres.</span></div>
+      <div class="perk"><span class="ico">${ico('spark', 22)}</span><b>Opportunités</b><span>Nouveautés, lancements de marques, déstockages.</span></div>
+      <div class="perk"><span class="ico">${ico('news', 22)}</span><b>Actualités du métier</b><span>Ce qui change pour votre cabinet, expliqué simplement.</span></div>
+    </div>
+    <p class="muted" style="margin:12px 0 0">Envoyé à ${esc(S.account.email || "l'e-mail de votre compte")}.</p>
+  </details>`;
 
 V['vip'] = () => {
   const J = journey(), need = J.vipOrders, done = Math.min(S.orders, need), left = Math.max(0, need - S.orders), unlocked = J.vipUnlocked;
@@ -1233,7 +1421,8 @@ V['vip'] = () => {
       <div class="vipx-copy">
         <span class="vipx-pill">${ico(unlocked ? 'check' : 'lock', 14, 2.6)} ${unlocked ? 'Vous faites partie du cercle' : 'Groupe WhatsApp privé · sur invitation'}</span>
         <h1 id="h-vip">${unlocked ? 'Bienvenue dans le cercle VIP Dentaire' : 'Entrez dans le cercle VIP Dentaire'}</h1>
-        <p class="vipx-lead">Les meilleures offres d'oofti.fr arrivent d'abord ici, directement sur votre téléphone. ${unlocked ? 'Votre accès est ouvert.' : 'Un accès réservé à nos clients fidèles.'}</p>
+        <p class="vipx-lead">Les meilleures offres d'oofti.fr, d'abord ici, sur votre téléphone.</p>
+        <ul class="vipx-chips">${perks.map(([i, t]) => `<li>${ico(i, 15, 2.2)} ${t}</li>`).join('')}</ul>
         ${unlocked ? `
           <a class="vip-btn" href="${CONFIG.WHATSAPP_URL}" target="_blank" rel="noopener" data-act="vip-open" aria-label="Rejoindre le groupe vipdentaire.fr sur WhatsApp (nouvel onglet)"><img src="${IMG.button}" alt="" width="939" height="178"></a>
           <p class="vipx-note">${S.vipOpened ? 'Invitation ouverte. Vous ne voyez pas le groupe ? Recliquez sur le bouton depuis votre téléphone.' : "Le lien s'ouvre dans WhatsApp. Votre entrée est validée par l'équipe oofti."}</p>`
@@ -1257,10 +1446,8 @@ V['vip'] = () => {
       </div>
     </div>
 
-    <div class="vipx-perks">${perks.map(([i, t, d]) => `<div class="perkx"><span>${ico(i, 22, 2)}</span><b>${t}</b><small>${d}</small></div>`).join('')}</div>
-
     <div class="vipx-teaser">
-      <div class="teaser-head"><h2>${unlocked ? 'Les offres du moment vous attendent dans le groupe' : 'Ce que les membres reçoivent'}</h2><p>${unlocked ? 'Elles sont publiées dans le groupe WhatsApp, pour une durée limitée.' : 'Les offres sont publiées dans le groupe, pour une durée limitée. Débloquez l\'accès pour en profiter.'}</p></div>
+      <div class="teaser-head"><h2>${unlocked ? 'Les offres du moment vous attendent dans le groupe' : 'Ce que les membres reçoivent'}</h2><p>${unlocked ? 'Publiées dans le groupe, pour une durée limitée.' : 'Publiées dans le groupe, pour une durée limitée.'}</p></div>
       <div class="teaser-grid ${unlocked ? 'solo' : ''}">
         <img class="teaser-coupon" src="${IMG.coupon}" alt="Jusqu'à -60 % de réduction sur certains produits. Des remises exclusives, disponibles uniquement dans le groupe et pour une période limitée." width="939" height="401">
         ${unlocked ? '' : `<div class="teaser-msgs" aria-hidden="true">
@@ -1273,7 +1460,7 @@ V['vip'] = () => {
 };
 
 V['aide'] = () => `
-  <section class="card"><h1 class="page-title">Aide et contact</h1><p class="lead">Une question sur une commande, un produit ou votre devis ? Notre équipe vous répond.</p>
+  <section class="card"><h1 class="page-title">Aide et contact</h1><p class="lead">Notre équipe vous répond.</p>
     <div class="two" style="margin-top:20px">
       <a class="tile" href="tel:${CONFIG.PHONE_TEL}"><span class="ico">${ico('phone', 24)}</span><span><b>Nous appeler</b><small>${CONFIG.PHONE}</small></span></a>
       <a class="tile" href="https://maps.google.com/?q=10+rue+Parmentier+93100+Montreuil" target="_blank" rel="noopener"><span class="ico">${ico('pin', 24)}</span><span><b>Nous rendre visite</b><small>10 rue Parmentier, 93100 Montreuil</small></span></a>
@@ -1283,8 +1470,14 @@ V['aide'] = () => `
   </section>`;
 
 /* ---------- Rendu ---------- */
+function renderDemo() {
+  const el = $('#demo-fab'); if (!CONFIG.DEMO_MODE) { el.hidden = true; return; }
+  el.hidden = false;
+  el.innerHTML = `<span>Démo · ${plural(S.orders, 'commande')}</span><button data-act="demo-orders" data-d="-1" aria-label="Retirer une commande">${ico('minus', 14, 2.6)}</button><button data-act="demo-orders" data-d="1" aria-label="Ajouter une commande">${ico('plus', 14, 2.6)}</button>`;
+}
 function render(focus) {
   const r = route();
+  renderDemo();
   renderSide();
   $('#main').innerHTML = V[r]();
   document.title = (r === 'tableau-de-bord' ? 'Mon compte' : ROUTES.find((x) => x.id === r).label) + ' – oofti.fr';
@@ -1462,11 +1655,11 @@ document.addEventListener('click', (e) => {
     case 'nl-join': S.newsletter = true; save(); render(); toast('Bienvenue au Club oofti !'); break;
     case 'nl-leave-ask': openDlg('Quitter le Club oofti ?', '<p style="margin:0;font-size:15px">Vous ne recevrez plus les offres, ventes flash et opportunités réservées aux membres.</p>',
         '<button type="button" class="btn btn-ghost" data-act="nl-leave">Me désabonner</button><button class="btn btn-primary" type="submit">Rester membre</button>', () => {}); break;
-    case 'of-tab': OT = b.dataset.t; render(); break;
     case 'of-copy': copyText(b.dataset.code, 'Code ' + b.dataset.code + ' copié'); break;
-    case 'of-toggle': { const c = b.dataset.code, prev = S.activeOffer;
-      S.activeOffer = prev === c ? null : c; save(); render();
-      toast(S.activeOffer ? (prev ? c + ' remplace ' + prev + ' : un code par commande' : 'Offre ' + c + ' activée') : 'Offre désactivée'); break; }
+    case 'of-add': { const c = b.dataset.code; if (!inWallet(c)) S.wallet.push(c); save(); if (dlg.open) dlg.close(); render(); toast('Ajoutée à vos offres : utilisez-la quand vous commandez'); break; }
+    case 'of-remove': S.wallet = S.wallet.filter((x) => x !== b.dataset.code); save(); dlg.close(); render(); toast('Offre retirée'); break;
+    case 'of-info': offerInfo(b.dataset.code); break;
+    case 'of-past': SHOW_PAST = !SHOW_PAST; render(); break;
     case 'copy-code': copyText(CONFIG.WELCOME_CODE, 'Code ' + CONFIG.WELCOME_CODE + ' copié'); break;
     case 'demo-orders': setOrdersCount(S.orders + (+b.dataset.d)); { const J = journey(); const just = J.steps.find((s) => s.orders === S.orders && s.done); if (just && +b.dataset.d > 0) toast('Débloqué : ' + just.reward); } break;
     case 'sv-new': savedForm(); break;
@@ -1507,9 +1700,12 @@ document.addEventListener('submit', (e) => {
     e.preventDefault(); const v = $('#code-in').value.trim().toUpperCase().replace(/\s+/g, '');
     if (!v) return;
     const known = allOffers().find((o) => o.code === v);
-    if (known) { const st = offerState(known); OT = st.s; render(); toast(st.s === 'available' ? 'Ce code est déjà dans vos offres' : st.s === 'locked' ? 'Ce code est encore verrouillé' : 'Ce code a expiré'); return; }
+    if (known) { const st = offerState(known);
+      if (st.s === 'available') { if (!inWallet(v)) S.wallet.push(v); save(); render(); toast('Code ' + v + ' ajouté à vos offres'); }
+      else toast(st.s === 'locked' ? 'Ce code se débloque plus tard : ' + st.why.toLowerCase() : 'Ce code n\'est plus valable');
+      return; }
     if (!/^[A-Z0-9_-]{3,30}$/.test(v)) { toast('Code invalide : lettres et chiffres uniquement'); return; }
-    S.customCodes.push(v); S.activeOffer = v; OT = 'available'; save(); render(); toast('Code ' + v + ' ajouté et activé');
+    S.customCodes.push(v); S.wallet.push(v); save(); render(); toast('Code ' + v + ' ajouté à vos offres');
   }
   if (e.target.id === 'q-form') { e.preventDefault(); sendQuote(e.target); }
   if (e.target.id === 'acc-form') {
