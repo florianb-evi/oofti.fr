@@ -899,6 +899,156 @@ body.on-safe>.page,body.on-safe #tabbar,body.on-safe #demo-fab{display:none!impo
 .ndot{width:10px;height:10px;background:var(--green);box-shadow:none;margin-right:7px}
 .it-dot{box-shadow:none}
 @media (prefers-reduced-motion:reduce){.nav-a .count,.lc-row .count{animation:none}}
+.of-d{font-size:18px!important;line-height:1.25!important}
+.of-mail{font-size:14px!important;word-break:break-all}
+.sub-list,.inv-rows{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.sub{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 16px;border-radius:18px;background:#fff;border:1.5px solid var(--line);transition:border-color .15s}
+.sub:hover{border-color:var(--green)}
+.sub.paused{background:var(--mint-2)}.sub.paused .sub-t b{opacity:.7}
+.sub-ic{flex:0 0 44px;width:44px;height:44px;border-radius:14px;background:var(--glow-center);color:#fff;display:flex;align-items:center;justify-content:center}
+.sub.paused .sub-ic{background:var(--line);color:var(--metal)}
+.sub-t{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:3px}
+.sub-t b{font-size:15px;color:var(--ink)}.sub-t small{font-size:13px;opacity:.85}
+.sub-nx{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#2f9c86;font-weight:600}.sub-nx b{color:var(--ink)}
+.sub-a{display:flex;align-items:center;gap:6px}
+.sub-stop{margin-top:14px;color:#b42318}
+.inv-rows li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;border:1.5px solid var(--line);background:#fff}
+.inv-rows .sub-ic{flex-basis:40px;width:40px;height:40px;border-radius:12px;background:var(--mint);color:var(--metal)}
+.inv-rows .lc-t{flex:1;min-width:0;display:flex;flex-direction:column}.inv-rows .lc-t b{font-size:14.5px;color:var(--ink)}.inv-rows small{font-size:12.5px;opacity:.8}
+.inv-amt{font-weight:800;color:var(--ink);white-space:nowrap}
+.qa{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media (max-width:1100px){.qa{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:720px){.sub-a{width:100%;justify-content:flex-end}.inv-rows .badge{display:none}.inv-rows li{gap:10px;padding:10px 12px}}
+@media (max-width:720px){.of-sum{grid-template-columns:repeat(2,minmax(0,1fr))}.of-sum .of-k:nth-child(3){grid-column:1/-1}.inv-rows .sub-ic{display:none}.of-d{font-size:16px!important}}
+.rt-eng{display:flex;flex-direction:column;gap:3px;margin:4px 0 2px}.rt-eng .jn-bar{max-width:260px}.rt-eng small{font-size:12.5px;opacity:.8}
+.rt-claim{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--metal);background:var(--mint);padding:4px 10px;border-radius:99px;align-self:flex-start}
+.rt-hero{display:flex;gap:20px;flex-wrap:wrap;align-items:center;padding:22px;border-radius:22px;color:#fff;background:radial-gradient(circle at 18% 25%,#45b39e 0%,#3b8f86 35%,#334e5d 90%)}
+.rt-h{flex:1 1 280px}.rt-h h2{color:#fff;font-size:26px;margin:8px 0 4px;letter-spacing:-.02em}.rt-h p{margin:0;font-size:14.5px}
+.rt-vs{flex:1 1 300px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rt-vs>div{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:16px;background:#fff;color:var(--metal)}
+.rt-vs small{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.7}.rt-vs b{font-size:20px;color:var(--ink)}.rt-vs span{font-size:12px}
+.rt-vs .rt-vs-buy{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.3)}.rt-vs .rt-vs-buy b{color:#fff;text-decoration:line-through;text-decoration-thickness:2px;opacity:.9}
+.rt-why{list-style:none;margin:16px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rt-why li{display:flex;gap:12px;align-items:center;padding:12px;border-radius:16px;background:var(--mint-2)}.rt-why b{display:block;font-size:14px;color:var(--ink)}.rt-why small{font-size:12.5px}
+.rt-list{list-style:none;margin:0;padding:4px 16px 14px}.rt-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}.rt-list li:last-child{border:0}.rt-list b{white-space:nowrap;color:#2f9c86}
+@media (max-width:720px){.rt-why{grid-template-columns:1fr}.rt-h h2{font-size:22px}.rt-hero{padding:18px}.sub-a .btn{width:100%}}
+.rt-vs .rt-vs-buy b{text-decoration:none;opacity:1}
+@media (max-width:720px){.rt-vs{grid-template-columns:1fr}.rt-vs>div{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:8px}.rt-vs small{flex:0 0 100%}.rt-vs b{font-size:18px;white-space:nowrap}}
+.renew{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;padding:10px 12px;border-radius:14px;background:var(--mint);font-size:13px;color:var(--metal)}
+.renew>span{flex:1 1 240px;display:flex;gap:6px;align-items:flex-start}.renew svg{flex:0 0 auto;margin-top:1px}
+.renew.is-due{background:#fff;border:1.5px solid var(--metal);color:var(--ink)}
+.sub.paused .renew{opacity:1}
+.sub .renew{flex:1 0 100%;margin:4px 0 0 58px}
+.renew>span{display:block;line-height:1.45}.renew>span svg{display:inline-block;vertical-align:-3px;margin-right:4px}
+@media (max-width:720px){.sub .renew{margin-left:0}.renew .btn{width:100%;justify-content:center}}
+.sub .renew{flex:0 0 calc(100% - 58px);box-sizing:border-box;min-width:0}
+@media (max-width:720px){.sub .renew{flex-basis:100%}}
+.rt-drop{display:flex;align-items:center;gap:12px;padding:14px;border:1.5px dashed var(--line-2);border-radius:14px;background:var(--mint-2);cursor:pointer;color:var(--metal)}
+.rt-drop:hover{border-color:var(--green)}
+#rt-f:focus-visible+.rt-files,.rt-drop:focus-within{outline:3px solid rgba(69,179,158,.45)}
+.rt-drop span{display:flex;flex-direction:column}.rt-drop b{color:var(--ink);font-size:14px}.rt-drop small{font-size:12.5px;line-height:1.4}.rt-drop svg{flex:0 0 auto;color:var(--green)}
+.rt-files{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.rt-files li{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 8px;border:1px solid var(--line);border-radius:12px}
+.rt-files img,.rt-fi{flex:0 0 40px;width:40px;height:40px;border-radius:8px;object-fit:cover;background:var(--mint);display:flex;align-items:center;justify-content:center}
+.rt-fn{flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fld label.rt-drop{display:flex;flex-direction:row;align-items:center;margin:0;font-weight:500}
+.fld label.rt-drop small{font-weight:500;color:var(--metal)}
+.rt-more{margin-top:16px}.rt-more-b{padding:4px 16px 16px}.rt-more-b .rt-why{margin-top:8px}
+.au-list{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
+.au-row{padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:#fff}
+.au-row.off{background:var(--mint-2)}
+.au-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.au-name{display:flex;flex-direction:column;gap:2px;min-width:0}.au-name b{font-size:16px;color:var(--ink);line-height:1.3}.au-name small{font-size:13px;opacity:.7}
+.st{flex:0 0 auto;font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:7px}
+.st-on{background:#e3f4f0;color:#2a8f7b}.st-off{background:#eef2f4;color:var(--metal)}.st-due{background:var(--metal);color:#fff}
+.au-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line)}
+.au-grid div{min-width:0}.au-grid dt{font-size:12.5px;opacity:.7;margin-bottom:4px}
+.au-grid dd{margin:0;font-size:15px;font-weight:700;color:var(--ink);line-height:1.35}
+.au-grid dd s{font-weight:500;font-size:13px;opacity:.55;margin-left:4px}
+.au-grid dd small{display:block;font-size:12.5px;font-weight:600;color:#2a8f7b;margin-top:3px;line-height:1.35}
+.au-note{display:flex;gap:8px;align-items:flex-start;margin:14px 0 0;font-size:13.5px;line-height:1.45;opacity:.85}.au-note svg{flex:0 0 auto;margin-top:2px}
+.au-row .renew{margin:14px 0 0}
+.au-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.au-actions .btn{display:inline-flex;align-items:center;gap:6px}
+@media (max-width:720px){.au-grid{grid-template-columns:1fr 1fr;gap:14px}.au-row{padding:16px}.au-actions .btn{flex:1 1 auto;justify-content:center}}
+.au-grid dd .jn-bar{margin-top:6px;max-width:140px}
+
+.svc-tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:5px 11px;border-radius:99px;margin-bottom:6px}
+.svc-tag.free{background:var(--mint);color:#2f9c86}.svc-tag.paid{background:var(--metal);color:#fff}
+.au-why{list-style:none;margin:16px 0 4px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.au-why li{display:flex;gap:10px;align-items:center;padding:12px;border-radius:16px;background:var(--mint-2)}.au-why b{display:block;font-size:14px;color:var(--ink)}.au-why small{font-size:12px}
+.au-why .at-ic{flex:0 0 36px;width:36px;height:36px}
+.lock-p{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px}.lock-p b{color:var(--ink)}.lock-p s{opacity:.55}.lock-p em{font-style:normal;font-weight:800;color:#fff;background:#2f9c86;padding:2px 8px;border-radius:99px;font-size:12px}.lock-p span{opacity:.75}
+.lock-note{display:flex;align-items:center;gap:8px;margin:14px 0 0;padding:10px 12px;border-radius:12px;background:var(--mint-2);font-size:13px;font-weight:600}
+.svc-cross{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;border:1.5px dashed var(--line-2);background:#fff;text-decoration:none;color:var(--metal)}
+.svc-cross:hover{border-color:var(--green);border-style:solid}.svc-cross>span:nth-child(2){flex:1;display:flex;flex-direction:column}.svc-cross b{color:var(--ink);font-size:14.5px}.svc-cross small{font-size:13px}
+@media (max-width:1100px){.au-why{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.au-why li{flex-direction:column;align-items:flex-start;gap:6px}}
+:is(.au-why,.rt-why) li>span>small{display:block;line-height:1.4;margin-top:2px}
+#main div>b+small{display:block;line-height:1.4}
+.perk>span:not(.ico){display:block;line-height:1.45}
+#main small,#side-nav small,#dlg small{line-height:1.4}
+.au-why li>span,.rt-why li>span,.ref-deal{line-height:1.3}
+.slot-lbl{white-space:normal!important;text-align:center;line-height:1.25;max-width:84px}
+@media (max-width:720px){.slot-lbl{font-size:10.5px!important;max-width:none;letter-spacing:-.01em}}
+#main .empty>b,#main .drop b,#main .pf-k,#main div>b:first-child{display:block;line-height:1.3}
+#main li b,#main a b,#main button b,#main .lc-t b,#main .sub-t b,#main .jn-t b,#main .perk b,#main .tile b,#dlg b,#side-nav .nav-t>span{line-height:1.3}
+.eyebrow,.who label,.table th,.nav-group,.dk,.df-t small,.af-h,.hero-k,.rt-vs small,.svc-tag,.pw-tag,.pf-tag{text-transform:none!important;letter-spacing:0!important}
+.nav-group{font-size:12.5px;font-weight:700;opacity:.55}
+.table th{font-size:13px;font-weight:700}
+.af-h,.dk,.df-t small,.who label{font-size:12.5px;font-weight:700}
+.hero-k{font-size:14px;font-weight:600;opacity:.9}
+.rt-vs small{font-size:12.5px;font-weight:700}
+.svc-tag{font-size:13px;font-weight:700;padding:5px 12px}
+.eyebrow{font-size:13px;font-weight:700}
+.vipx-pill{letter-spacing:0}
+.jn-t small{font-size:13.5px;font-weight:500}
+#main.enter>*{animation:none!important}
+.qa a:hover{transform:none}
+.h24-clock i.past{background:rgba(255,255,255,.12)}
+.svc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.svc-head>div:first-child{flex:1 1 420px;min-width:0}
+.svc-price{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;text-align:right;padding-top:6px}
+.svc-price small{font-size:13px;font-weight:500;opacity:.75}
+.svc-price b{font-size:34px;line-height:1;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.svc-price span{font-size:13px;margin-top:4px;opacity:.8}
+.svc-act{margin-top:16px}
+.access{display:flex;align-items:center;gap:8px;margin:12px 0 0;font-size:14px;font-weight:600;opacity:.92}
+.vipx .access{margin-bottom:18px}
+.vipx-chips{display:grid!important;grid-template-columns:repeat(2,max-content);gap:8px 22px!important}
+.vipx-chips li{background:none!important;border:0!important;padding:0!important;font-size:14px;font-weight:600}
+@media (max-width:720px){.svc-price{text-align:left;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:6px;padding:0}.svc-price b{font-size:26px}.svc-price span{margin:0}.svc-act .btn{width:100%;justify-content:center}}
+.t-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.t-row .page-title{margin:0}
+.tag2{display:inline-flex;align-items:center;align-self:center;height:26px;padding:0 10px;border-radius:7px;font-size:13px;font-weight:700;line-height:1;white-space:nowrap}
+.tag2.free{background:#e3f4f0;color:#2a8f7b;box-shadow:inset 0 0 0 1px #c4e7df}
+.tag2.paid{background:var(--metal);color:#fff}
+.tag2.on-dark{align-self:flex-start;background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);margin-bottom:6px}
+.svc-head .lead{margin-top:8px}
+/* Respiration */
+.main{gap:40px}
+.card{padding:32px}
+.lead{max-width:62ch;line-height:1.55}
+.sec-t{margin-bottom:16px}
+.sub-list,.inv-rows{gap:12px}
+.sub{padding:18px 20px}
+/* Chiffres clés : une ligne sobre au lieu de 3 cartes */
+.of-sum{display:flex!important;flex-wrap:wrap;gap:0!important;margin:22px 0 8px!important;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.of-k,.of-k.hot{flex:1 1 0;min-width:0;padding:2px 22px!important;border:0!important;border-radius:0!important;background:none!important;color:var(--metal)!important;box-shadow:none!important}
+.of-k:first-child{padding-left:0!important}
+.of-k+.of-k{border-left:1px solid var(--line)!important}
+.of-k b,.of-k.hot b{color:var(--ink)!important;font-size:26px}
+.of-k.hot b{color:#2f9c86!important}
+.of-k span{font-size:13px;font-weight:500;opacity:.8}
+/* Comment ça marche, replié */
+.how{padding-top:22px!important;padding-bottom:22px!important}
+.how>h2,.how .card-h h2{margin:0!important}
+.how-btn{all:unset;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;cursor:pointer;font:inherit;color:inherit}
+.how-btn svg{flex:0 0 auto;transition:transform .2s;opacity:.7}
+.how.open .how-btn svg{transform:rotate(180deg)}
+.how-btn:focus-visible{outline:3px solid rgba(69,179,158,.5);outline-offset:6px;border-radius:8px}
+.how-body{margin-top:16px}
+section.how:not(.card){padding:18px 22px!important;border:1px solid var(--line);border-radius:22px;background:#fff}
+@media (max-width:720px){.main{gap:28px}.card{padding:22px}.of-sum{display:grid!important;grid-template-columns:1fr 1fr}.of-k,.of-k.hot{padding:8px 12px!important}.of-k:nth-child(3){grid-column:1/-1;border-left:0!important;padding-left:0!important;border-top:1px solid var(--line)!important;margin-top:8px;padding-top:12px!important}.of-k:nth-child(odd){padding-left:0!important}.sub{padding:16px}}
 .hint-express{display:flex;gap:8px;align-items:center;margin-top:8px;padding:8px 12px;border-radius:10px;background:var(--mint);color:var(--green-text);font-size:13px;font-weight:700}
 
 /* ---------- Pied de page du site (inchangé) ---------- */
@@ -1163,6 +1313,101 @@ dialog .dlg-h .icon-btn:hover{background:var(--mint);color:var(--metal)}
 .wp-t small{font-weight:600;opacity:.7;font-size:11.5px}
 .wp-t b{font-size:15px}
 @media (min-width:981px){.home-top .who-pill{display:none}}
+/* ===== Esprit Apple (iPhone Réglages / barre latérale Mac), couleurs oofti ===== */
+:root{--bg-apple:#f3f6f6;--hair:#e3e9ea;--label2:#5f7480;--tint:rgba(69,179,158,.13);--tint-ink:#24806f}
+body,.page{background:var(--bg-apple)}
+/* Groupes : blanc, sans contour, coins doux */
+#main .card,.journey,section.how:not(.card){border:0!important;box-shadow:none!important;border-radius:20px}
+.page-title{letter-spacing:-.025em}
+.lead{color:var(--label2);opacity:1}
+/* Lignes groupées séparées par un fin trait, comme Réglages */
+.au-list,.inv-rows,.sub-list{gap:0!important}
+.au-row,.inv-rows li,.sub{border:0!important;border-radius:0!important;background:none!important;padding-left:0!important;padding-right:0!important;box-shadow:none!important}
+.au-row+.au-row,.inv-rows li+li,.sub+.sub{border-top:1px solid var(--hair)!important}
+.au-row.off .au-name b{opacity:.6}
+.au-grid{border-top:0;padding-top:0;margin-top:14px}
+.au-list{margin-top:8px}
+/* Boutons secondaires teintés, sans contour */
+.btn-ghost,.btn-soft{background:var(--tint)!important;color:var(--tint-ink)!important;border-color:transparent!important;box-shadow:none!important}
+.btn-ghost:hover,.btn-soft:hover{background:rgba(69,179,158,.2)!important}
+.btn-sm{min-height:36px;padding:0 14px;font-size:13.5px}
+.icon-btn{border:0!important;background:var(--tint)!important;color:var(--tint-ink)!important}
+/* Barre latérale façon Mac : sélection douce */
+#side-nav .nav-a[aria-current="page"]{background:var(--tint)!important;color:var(--ink)!important;font-weight:700;box-shadow:none!important}
+#side-nav .nav-a[aria-current="page"] svg{color:var(--tint-ink)}
+#side-nav .nav-a[aria-current="page"] .nav-t small{color:var(--tint-ink)!important}
+#side-nav .nav-a[aria-current="page"] .count{background:linear-gradient(135deg,#45b39e,#2f9c86)!important;color:#fff!important}
+#side-nav .nav-a:hover{background:rgba(51,78,93,.05)}
+/* Volets dépliables : rangée simple */
+.fold{border:0!important;background:var(--bg-apple)!important;border-radius:14px}
+.fold>summary{min-height:48px}
+/* Champs remplis, sans contour */
+.input,.select{border-color:transparent!important;background:#eef3f3!important;border-radius:12px}
+.input:focus,.select:focus{background:#fff!important;box-shadow:0 0 0 3px rgba(69,179,158,.35)!important}
+/* Étiquettes de statut */
+.st{border-radius:6px}
+/* Onglets : contrôle segmenté */
+.it-tabs{background:#e8eeee!important;border:0!important;box-shadow:none!important;padding:3px!important;border-radius:12px!important}
+.it-tabs [role=tab]{border-radius:9px!important;min-height:38px}
+.it-tabs [role=tab][aria-selected=true]{background:#fff!important;color:var(--ink)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important}
+.it-tabs .it-n{background:#e8eeee}
+@media (max-width:720px){.it-tabs{margin:0!important}}
+.svc-cross{border:0!important;background:#fff!important;border-radius:20px}
+.renew.is-due{border:0!important;background:#fff4e5!important;color:#5c3b00}
+.renew.is-due svg{color:#b26a00}
+.st-due{background:#fff4e5!important;color:#8a5300!important}
+.rt-files li,.ref-sh,.bill-opt,.pw-opt,.at,.qa a,.tile{border-color:var(--hair)!important}
+.guide{background:#fff!important;border:0!important;box-shadow:none!important}
+.guide-list li{background:var(--bg-apple)!important;border-color:transparent!important}
+.guide-list li.cur{background:#fff!important;box-shadow:0 0 0 2px rgba(69,179,158,.55)!important}
+.jn-next{background:var(--bg-apple)!important;border:0!important;box-shadow:none!important}
+.rewards li{border:0!important}
+
+.dp{position:relative}
+.dp-box{position:relative}.dp-box .dp-in{padding-right:52px}
+.dp-btn{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;height:40px;border:0;border-radius:10px;background:transparent;color:var(--tint-ink,#24806f);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dp-btn:hover,.dp-btn[aria-expanded=true]{background:rgba(69,179,158,.13)}
+.dp-btn:focus-visible{outline:3px solid rgba(69,179,158,.45)}
+.dp-hint{font-size:12.5px;margin-top:6px;opacity:.75;min-height:18px}.dp-hint.bad{color:#b42318;opacity:1;font-weight:600}
+.dp-pop{position:absolute;left:0;top:calc(100% - 18px);z-index:30;width:320px;padding:14px;border-radius:18px;background:#fff;box-shadow:0 18px 50px rgba(20,35,45,.22),0 0 0 1px rgba(20,35,45,.05)}
+.dp-quick{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}
+.dp-q{border:0;border-radius:12px;background:#f1f5f5;padding:8px 6px;font:inherit;font-size:12.5px;font-weight:700;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:2px;line-height:1.2}
+.dp-q small{font-weight:500;color:var(--metal);font-size:11.5px}
+.dp-q:hover{background:rgba(69,179,158,.15)}.dp-q.on{background:#45b39e;color:#fff}.dp-q.on small{color:#fff}
+.dp-head{display:flex;align-items:center;justify-content:space-between;margin:2px 0 8px}
+.dp-head b{font-size:15px;color:var(--ink)}
+.dp-nav{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:var(--tint-ink,#24806f);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dp-nav:hover{background:rgba(69,179,158,.13)}.dp-nav:disabled{opacity:.25;cursor:default;background:none}
+.dp-wk,.dp-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.dp-wk span{font-size:11.5px;font-weight:700;opacity:.55;padding:4px 0}
+.dp-d{aspect-ratio:1;border:0;border-radius:50%;background:transparent;font:inherit;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.dp-d:hover{background:rgba(69,179,158,.13)}
+.dp-d.today{color:#24806f;font-weight:800}
+.dp-d.sel{background:#45b39e;color:#fff}
+.dp-d:disabled{color:#b9c6cb;cursor:not-allowed;background:none;text-decoration:line-through;text-decoration-color:rgba(0,0,0,.15)}
+.dp-d:focus-visible,.dp-q:focus-visible,.dp-nav:focus-visible{outline:2px solid #334e5d;outline-offset:1px}
+.dp-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;padding-top:10px;border-top:1px solid #e3e9ea;font-size:12.5px}
+.dp-foot span{opacity:.75;line-height:1.35}
+@media (max-width:720px){.dp-pop{position:fixed;left:8px;right:8px;top:auto;bottom:8px;width:auto;border-radius:22px;padding:16px;z-index:2147483001}.dp-d{font-size:15px}}
+.dp-pop,#dlg .dp-pop{position:static!important;width:auto!important;margin-top:4px;box-shadow:none!important;border:1px solid #e3e9ea;border-radius:16px!important;left:auto;right:auto;bottom:auto}
+.dp-pop .dp-grid,.dp-pop .dp-wk,.dp-pop .dp-head,.dp-pop .dp-quick,.dp-pop .dp-foot{max-width:360px;margin-left:auto;margin-right:auto}
+.dp-pop .dp-d{max-height:44px;margin:0 auto;width:100%}
+
+/* Coupures : jamais au milieu d'un mot, lignes équilibrées */
+.em-cur,.of-mail{word-break:normal!important;overflow-wrap:anywhere}
+h1,h2,h3,.page-title,.it-h,.sec-t,b,strong{text-wrap:balance}
+p,small,.lead,dd,li{text-wrap:pretty}
+/* Hiérarchie : titre fort, sous-titre plus léger et plus petit */
+.nav-a .nav-t{gap:1px}
+.nav-a .nav-t>span{font-weight:600;line-height:1.3}
+.nav-a .nav-t small{font-size:12px!important;font-weight:500!important;line-height:1.3!important;margin-top:1px}
+#main b+small,#main strong+small,#dlg b+small{font-weight:500;opacity:.8}
+#main .lc-t small,#main .at-t small,#main .au-name small{font-weight:500}
+/* Texte sur fond dégradé : blanc, lisible, ligne pas trop longue */
+.club-hero .lead,.ref-hero .lead,.vipx .lead,.ad-hero .lead,.h24-hero .lead,.rt-hero .lead,.hero .lead,.vipx-lead,.h24-lead,.ref-sub{color:#fff!important;opacity:.95!important;max-width:46ch;line-height:1.5;font-weight:500}
+.hero-st{max-width:46ch}
+.lock-note,.q-equiv-note,.au-note{align-items:flex-start!important;line-height:1.45}
+.lock-note>svg,.q-equiv-note>svg,.au-note>svg{flex:0 0 16px;width:16px;height:16px;margin-top:2px}
 </style>
 </head>
 <body>
@@ -1312,7 +1557,7 @@ const CONFIG = {
     { id: 'o2', orders: 2, label: '2e commande', short: 'Cadeau surprise', reward: 'Un cadeau surprise glissé dans votre 2e commande', icon: 'gift' },
     { id: 'o3', orders: 3, label: '3e commande', short: '-10 % sélection', reward: '-10 % sur une sélection de produits pour votre 3e commande', icon: 'tag' },
     { id: 'o4', orders: 4, label: '4e commande', short: 'VIP Dentaire', reward: 'VIP Dentaire : les offres du groupe WhatsApp privé', icon: 'vip', vip: true },
-    { id: 'o6', orders: 6, label: '6e commande', short: '24h Dentaire', reward: '24h Dentaire, dans VIP Dentaire : une offre flash chaque heure', icon: 'clock', h24: true },
+    { id: 'o6', orders: 6, label: '6e commande', short: '24h Dentaire', reward: '24h Dentaire, dans VIP Dentaire : une nouvelle offre flash chaque jour', icon: 'clock', h24: true },
     { id: 'o8', orders: 8, label: '8e commande', short: 'Action dentaire', reward: 'Action dentaire : achats groupés entre cabinets', icon: 'crowd', ad: true }
   ],
   // Page du 24h Dentaire sur la boutique (laisser vide tant qu'elle n'existe pas : le bouton mène à la boutique)
@@ -1331,6 +1576,14 @@ const CONFIG = {
   ],
   // Adresse qui reçoit les réponses (Make, Zapier, n8n…). Vide : réponses gardées dans le navigateur seulement.
   PREFS_WEBHOOK: '',
+  // Abonnement : location d'instruments rotatifs Tealth (offre du site, page /pages/offre-tealth)
+  TEALTH: {
+    url: '/pages/offre-tealth', monthly: 15.9, fee: 29.99, months: 24,
+    instruments: ['Contre-angle implant 20:1, bague verte', 'Contre-angle réducteur 16:1, bague verte', 'Contre-angle 4:1 IPR, bague verte (kit avec bandes métalliques)', 'Pièce à main tête droite 1:1', 'Clé manuelle dynamométrique pour implants (ETS)', 'Contre-angle LED, connexion type-C, bague bleue', 'Pièce à main de chirurgie à irrigation externe', 'Turbine fibrée LED, compatible raccord rapide NSK', 'Contre-angle multiplicateur 1:5, bague rouge'],
+    claimWebhook: '' // adresse qui reçoit les déclarations de panne (Make, n8n…)
+  },
+  // Factures PDF : adresse de l'app de factures Shopify (ex. Sufio, Order Printer), {no} = n° de facture
+  INVOICE_URL: '',
   // Parrainage : EXEMPLE de récompenses à remplacer par les vôtres
   REFERRAL: {
     newGift: '-10 % sur sa 1re commande',
@@ -1472,6 +1725,13 @@ let S;
 try { S = JSON.parse(localStorage.getItem(CONFIG.STORAGE_KEY)) || seed(); } catch (e) { S = seed(); }
 if (!S.profiles || !S.profiles.length) S = seed();
 S.saved = S.saved || []; S.prefs = S.prefs || {};
+ICONS.repeat = 'M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3';
+ICONS.receipt = 'M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6M9 16h3';
+ICONS.download = 'M12 3v12M7 10l5 5 5-5M4 20h16';
+ICONS.pause = 'M8 5v14M16 5v14';
+ICONS.play = 'M7 4l13 8-13 8z';
+ICONS.skip = 'M5 5l10 7-10 7zM19 5v14';
+
 // E-mail de connexion : sur la boutique, injectez window.OOFTI_CUSTOMER = { email: {{ customer.email | json }} } dans le thème
 if (window.OOFTI_CUSTOMER && window.OOFTI_CUSTOMER.email) S.account.email = window.OOFTI_CUSTOMER.email;
 if (!S.account.email) S.account.email = CONFIG.DEMO_EMAIL; S.orders = S.orders || 0;
@@ -1509,18 +1769,18 @@ function jnPanel(i) {
   const J = journey(), s = J.steps[i], isNext = i === J.nextIdx;
   if (s.id === 'profile' && !s.done) {
     return `<div class="jn-next" aria-live="polite"><span class="jn-ic">${ico('gift', 24, 2)}</span>
-      <div class="jn-t"><span class="eyebrow">${isNext ? 'Prochaine récompense' : 'À débloquer'} · Profil complété</span><b>${esc(s.reward)}</b><small>Répondez à ${J.pTotal} questions rapides · ${J.pDone}/${J.pTotal}</small><span class="jn-bar"><i style="width:${Math.max(4, Math.round(J.pDone / J.pTotal * 100))}%"></i></span></div>
+      <div class="jn-t"><b>${esc(s.reward)}</b><small>Répondez à ${J.pTotal} questions rapides (${J.pDone}/${J.pTotal} faites)</small><span class="jn-bar"><i style="width:${Math.max(4, Math.round(J.pDone / J.pTotal * 100))}%"></i></span></div>
       <button type="button" class="btn btn-primary" data-act="prefs-open">${J.pDone ? 'Reprendre' : 'Commencer'}</button></div>`;
   }
   if (s.done) {
     const act = s.code && S.orders === 0 ? `<button type="button" class="btn btn-ghost" data-act="copy-code">${ico('copy', 16, 2)} ${esc(CONFIG.WELCOME_CODE)}</button>` : s.vip ? '<a class="btn btn-ghost" href="#/vip">Rejoindre</a>' : s.h24 ? '<a class="btn btn-ghost" href="#/vip">Voir le 24h Dentaire</a>' : s.ad ? '<a class="btn btn-ghost" href="#/action-dentaire">Découvrir</a>' : '';
     return `<div class="jn-next jn-done" aria-live="polite"><span class="jn-ic">${ico('check', 24, 2.6)}</span>
-      <div class="jn-t"><span class="eyebrow">Débloqué · ${esc(s.label)}</span><b>${esc(s.reward)}</b><small>C'est fait, merci pour votre confiance.</small></div>${act}</div>`;
+      <div class="jn-t"><b>${esc(s.reward)}</b><small>Débloqué${s.orders ? ' à votre ' + s.label : ''}. Merci pour votre confiance.</small></div>${act}</div>`;
   }
   const prev = J.steps[J.nextIdx - 1], from = isNext && prev && prev.orders ? prev.orders : 0;
   const left = Math.max(0, s.orders - S.orders), pct = Math.round(Math.max(0, S.orders - from) / Math.max(1, s.orders - from) * 100);
   return `<div class="jn-next" aria-live="polite"><span class="jn-ic">${ico(s.icon, 24, 2)}</span>
-    <div class="jn-t"><span class="eyebrow">${isNext ? 'Prochaine récompense' : 'À débloquer'} · ${esc(s.label)}</span><b>${esc(s.reward)}</b><small>Encore ${plural(left, 'commande')}</small><span class="jn-bar"><i style="width:${Math.max(4, pct)}%"></i></span></div>
+    <div class="jn-t"><b>${esc(s.reward)}</b><small>${isNext ? 'Votre prochaine récompense, encore ' + plural(left, 'commande') : 'À votre ' + s.label + ', encore ' + plural(left, 'commande')}</small><span class="jn-bar"><i style="width:${Math.max(4, pct)}%"></i></span></div>
     <a class="btn btn-primary" href="${CONFIG.SHOP}/collections/all">Commander</a></div>`;
 }
 function journeyCard(full) {
@@ -1530,7 +1790,7 @@ function journeyCard(full) {
   const all = !J.next ? `<div class="jn-next jn-all"><span class="jn-ic">${ico('trophy', 24, 2)}</span><div class="jn-t"><b>Bravo, tous vos avantages sont débloqués</b><small>Merci pour votre fidélité.</small></div></div>` : '';
   const code = J.profileDone && S.orders === 0 ? `<div class="code-box"><span>${ico('gift', 22)}</span><div style="flex:1;min-width:200px"><div class="muted" style="color:#fff">Votre code de bienvenue : -10 % sur votre 1re commande</div><b class="code">${esc(CONFIG.WELCOME_CODE)}</b></div><button class="btn btn-green btn-sm" data-act="copy-code">${ico('copy', 16, 2)} Copier le code</button></div>` : '';
   return `<section class="journey ${anim ? 'jn-anim' : ''}" aria-labelledby="h-journey">
-    <div class="card-h jn-h"><div><div class="eyebrow">Mes avantages</div><h2 id="h-journey">Votre parcours fidélité</h2></div>
+    <div class="card-h jn-h"><div><h2 id="h-journey">Votre parcours fidélité</h2></div>
       <div class="jn-r"><span class="jn-count"><b>${got}</b>/${n} débloqués</span>${full ? '' : '<a class="linkbtn" href="#/avantages">Tout voir</a>'}</div></div>
     <p class="jn-hint">Touchez une étape pour voir sa récompense.</p>
     <div class="track-wrap"><ol class="track" style="--n:${n}">
@@ -1577,27 +1837,30 @@ const keep = (k, def = false) => `data-keep="${k}" ${(UI[k] ?? def) ? 'open' : '
 const ROUTES = [
   { id: 'tableau-de-bord', label: 'Tableau de bord', icon: 'dash' },
   { id: 'equipe', label: 'Équipe du cabinet', icon: 'team' },
+  { id: 'facturation', label: 'Facturation', icon: 'receipt' },
+  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', count: () => S.saved.length },
   { id: 'commandes', label: 'Mes commandes', icon: 'orders', group: 'Commander' },
-  { id: 'produits', label: 'Produits enregistrés', icon: 'bookmark', group: 'Commander', count: () => S.saved.length },
+  { id: 'commandes-auto', label: 'Commandes automatiques', icon: 'repeat', group: 'Commander', sub: () => 'Gratuit · prix garanti sur l’année' },
+  { id: 'location-tealth', label: 'Location Tealth', icon: 'spark', group: 'Commander', sub: () => S.rentals.length ? plural(S.rentals.length, 'instrument') + ' loué' + (S.rentals.length > 1 ? 's' : '') : 'Abonnement · dès ' + eur(CONFIG.TEALTH.monthly) + '/mois' },
   { id: 'devis', label: 'Devis comparatif', icon: 'quote', group: 'Commander', tag: () => S.quotes.length ? '' : 'Nouveau' },
-  { id: 'action-dentaire', label: 'Action dentaire', icon: 'crowd', group: 'Commander', tag: () => journey().adUnlocked ? '' : ico('lock', 12, 2.6), sub: () => journey().adUnlocked ? '' : 'Débloquée à votre ' + journey().adOrders + 'e commande' },
+  { id: 'action-dentaire', label: 'Action dentaire', icon: 'crowd', group: 'Commander', tag: () => journey().adUnlocked ? '' : ico('lock', 12, 2.6), sub: () => journey().adUnlocked ? '' : 'Dès la ' + journey().adOrders + 'e commande' },
   { id: 'avantages', label: 'Mes avantages', icon: 'trophy', group: 'Fidélité', dot: () => !!journey().next },
   { id: 'offres', label: 'Codes et offres', icon: 'ticket', group: 'Fidélité', count: () => offersByTab().available.filter((o) => !inWallet(o.code)).length },
-  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', group: 'Fidélité', sub: () => journey().vipUnlocked ? 'Groupe WhatsApp et 24h Dentaire' : 'Débloqué à votre ' + journey().vipOrders + 'e commande', tag: () => journey().vipUnlocked ? '' : ico('lock', 12, 2.6) },
+  { id: 'vip', label: 'VIP Dentaire', icon: 'vip', group: 'Fidélité', sub: () => journey().vipUnlocked ? 'Groupe WhatsApp et 24h Dentaire' : 'Dès la ' + journey().vipOrders + 'e commande', tag: () => journey().vipUnlocked ? '' : ico('lock', 12, 2.6) },
   { id: 'club', label: 'Newsletter', icon: 'club', group: 'Fidélité' },
   { id: 'parrainage', label: 'Invitez un confrère', icon: 'gift', group: 'Fidélité', sub: () => CONFIG.REFERRAL.short },
   { id: 'infos', label: 'Mes informations', icon: 'account2', group: 'Mon compte', nav: false },
   { id: 'aide', label: 'Aide et contact', icon: 'help', group: 'Aide' }
 ];
 const ROUTE_DESC = {
-  commandes: 'Suivi, factures et retours', produits: 'Vos produits habituels, à recommander en un clic', devis: 'Envoyez votre liste, payez moins cher',
+  commandes: 'Suivi, factures et retours', 'commandes-auto': 'Vos produits livrés automatiquement, gratuit et à prix garanti sur l’année', 'location-tealth': 'Abonnement payant : instruments rotatifs remplacés neufs en cas de panne', facturation: 'Vos factures, raison sociale, SIRET et TVA', produits: 'Vos produits habituels, à recommander en un clic', devis: 'Envoyez votre liste, payez moins cher',
   'action-dentaire': 'Achats groupés entre cabinets, débloqués à votre 8e commande', infos: 'Profil, facturation, adresses, sécurité et préférences',
   equipe: 'Un profil par personne qui commande',
   avantages: 'Ce que chaque commande vous débloque', offres: 'Vos codes promo à utiliser au panier',
   vip: 'Groupe WhatsApp et 24h Dentaire, réservés aux membres', parrainage: 'Offrez une remise à un confrère, soyez récompensé', club: 'Nos offres, nouveautés et actus par e-mail', aide: 'Nous appeler, nous trouver'
 };
 ROUTES.forEach((r) => { r.desc = ROUTE_DESC[r.id] || ''; if (r.group === 'Achats') r.group = 'Commander'; });
-const ROUTE_ALIAS = { questionnaire: 'avantages', 'mot-de-passe': 'infos', adresses: 'infos', securite: 'infos', '24h-dentaire': 'vip' };
+const ROUTE_ALIAS = { abonnements: 'commandes-auto', questionnaire: 'avantages', 'mot-de-passe': 'infos', adresses: 'infos', securite: 'infos', '24h-dentaire': 'vip' };
 const route = () => { let r = (location.hash.replace(/^#\/?/, '') || 'tableau-de-bord').split('?')[0]; r = ROUTE_ALIAS[r] || r; return r === 'menu' || ROUTES.some((x) => x.id === r) ? r : 'tableau-de-bord'; };
 
 function renderSide() {
@@ -1668,7 +1931,7 @@ V['tableau-de-bord'] = () => {
   ];
   return `
   <header class="hero">
-    <div class="hero-t"><span class="hero-k">Mon compte${S.account.company ? ' · ' + esc(S.account.company) : ''}</span>
+    <div class="hero-t">${S.account.company ? `<span class="hero-k">${esc(S.account.company)}</span>` : ''}
       <h1>Bonjour ${esc(profile().name.split(' ')[0] || S.account.firstName || '')}</h1>
       <p class="hero-st">${esc(r1.k)} : <b>${esc(r1.t)}</b><br>${esc(r1.s)}</p>${bar(r1.pct, true)}</div>
     <div class="hero-a">${J.next && J.next.id === 'profile' ? `<button type="button" class="btn btn-onLight" data-act="prefs-open">${ico('gift', 18, 2.2)} Obtenir mes -10 %</button>` : J.profileDone && S.orders === 0 ? `<button type="button" class="btn btn-glass" data-act="copy-code">${ico('copy', 16, 2.2)} ${esc(CONFIG.WELCOME_CODE)}</button>` : `<a class="btn btn-glass" href="#/avantages">Mes avantages</a>`}
@@ -1679,7 +1942,9 @@ V['tableau-de-bord'] = () => {
   <nav class="qa" aria-label="Actions rapides">
     <a href="#/produits"><span class="qa-ic">${ico('bookmark', 22, 2)}</span><span>Mes produits<small>À recommander en un clic</small></span>${S.saved.length ? `<span class="qa-n">${S.saved.length}</span>` : ''}</a>
     <a href="#/devis"><span class="qa-ic">${ico('quote', 22, 2)}</span><span>Devis<small>Comparez vos prix</small></span></a>
-    <a href="#/commandes"><span class="qa-ic">${ico('orders', 22, 2)}</span><span>Commandes<small>Suivi et factures</small></span></a>
+    <a href="#/commandes"><span class="qa-ic">${ico('orders', 22, 2)}</span><span>Commandes<small>Suivi et retours</small></span></a>
+    <a href="#/commandes-auto"><span class="qa-ic">${ico('repeat', 22, 2)}</span><span>Commandes auto<small>Gratuit · prix garanti</small></span>${autoActive().length ? `<span class="qa-n">${autoActive().length}</span>` : ''}</a>
+    <a href="#/facturation"><span class="qa-ic">${ico('receipt', 22, 2)}</span><span>Facturation<small>Factures et SIRET</small></span></a>
     <a href="#/offres"><span class="qa-ic">${ico('ticket', 22, 2)}</span><span>Offres<small>${nNew ? plural(nNew, 'code') + ' à activer' : 'Vos codes promo'}</small></span>${nNew ? `<span class="qa-n">${nNew}</span>` : ''}</a>
   </nav>
 
@@ -1701,10 +1966,10 @@ V['tableau-de-bord'] = () => {
         <span class="pc-k">VIP Dentaire</span><b>Jusqu'à -60 % entre membres</b><small>Encore ${plural(vipLeft, 'commande')}</small>
         ${bar(S.orders / J.vipOrders, true)}<span class="pc-ic">${ico('lock', 26, 1.8)}</span></a>`
       : !h24Step().done ? `<a class="promo-card pc-dark" href="#/vip">
-        <span class="pc-k">Prochain accès</span><b>24h Dentaire : une offre flash chaque heure</b><small>Encore ${plural(h24Step().orders - S.orders, 'commande')}</small>
+        <span class="pc-k">Prochain accès</span><b>24h Dentaire : une offre flash chaque jour</b><small>Encore ${plural(h24Step().orders - S.orders, 'commande')}</small>
         ${bar(S.orders / h24Step().orders, true)}<span class="pc-ic">${ico('lock', 26, 1.8)}</span></a>`
       : `<a class="promo-card pc-dark" href="#/vip">
-        <span class="pc-k">24h Dentaire</span><b>L'offre de l'heure vous attend</b><small>Prix flash réservés aux professionnels de santé</small>
+        <span class="pc-k">24h Dentaire</span><b>L'offre du jour vous attend</b><small>Prix flash réservés aux professionnels de santé</small>
         <span class="pc-ic">${ico('clock', 26, 1.8)}</span></a>`}
     </div>
   </section>
@@ -1785,20 +2050,20 @@ function h24Block() {
   const st = h24Step(), open = st.done, need = st.orders, left = Math.max(0, need - S.orders);
   return `
   <section class="h24-hero" id="h24">
-    <span class="vipx-pill">${ico(open ? 'check' : 'lock', 14, 2.6)} ${open ? 'Exclusivité VIP · accès ouvert' : 'Exclusivité VIP · à votre ' + need + 'e commande'}</span>
     <h2 class="h24-t">24h Dentaire</h2>
-    <p class="h24-lead">Une nouvelle offre chaque heure, pendant 24 h. Prix flash réservés aux membres VIP Dentaire.</p>
-    <div class="h24-clock" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--i:${i}" class="${i === new Date().getHours() ? 'now' : ''}"></i>`).join('')}<span>${ico('clock', 30, 1.8)}</span></div>
+    <p class="h24-lead">Une nouvelle offre chaque jour, pendant 24 h. Prix flash réservés aux membres VIP Dentaire.</p>
+    <p class="access">${ico(open ? 'check' : 'lock', 15, 2.4)} ${open ? 'Accès ouvert' : 'Accessible dès votre ' + need + 'e commande'}</p>
+    <div class="h24-clock" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="--i:${i}" class="${i === new Date().getHours() ? 'now' : i < new Date().getHours() ? 'past' : ''}"></i>`).join('')}<span>${ico('clock', 30, 1.8)}</span></div>
     ${open
-      ? `<div class="vipx-cta"><a class="btn btn-primary" href="${CONFIG.H24_URL || CONFIG.SHOP}">${ico('clock', 18, 2)} Voir l'offre de l'heure</a></div>`
+      ? `<div class="vipx-cta"><a class="btn btn-primary" href="${CONFIG.H24_URL || CONFIG.SHOP}">${ico('clock', 18, 2)} Voir l'offre du jour</a></div>`
       : `<div class="h24-lock"><b>Encore ${plural(left, 'commande')}</b><span class="pbar light" aria-hidden="true"><span style="width:${Math.round(Math.max(0.05, S.orders / need) * 100)}%"></span></span><small>${S.orders}/${need} commandes</small></div>`}
   </section>
   <section>
     <h2 class="sec-t">Comment fonctionne le 24h Dentaire ?</h2>
     <div class="list-card">${nsteps([
-      ['Une offre par heure', 'Chaque heure, un nouveau produit passe à prix flash pendant 60 minutes exactement (heure de Paris).'],
-      ['Activez le rappel', 'Repérez les offres à venir dans le programme et cliquez sur « Me prévenir » pour être averti à l\'ouverture de l\'offre.'],
-      ['Achetez pendant l\'heure', 'Achetez avant la fin du compte à rebours pour profiter du prix 24h, même seul.'],
+      ['Une offre par jour', 'Chaque jour à minuit, un nouveau produit passe à prix flash pendant 24 h (heure de Paris).'],
+      ['Activez le rappel', 'Repérez les offres à venir dans le programme et cliquez sur « Me prévenir » pour être averti chaque matin de l\'offre du jour.'],
+      ['Commandez dans la journée', 'Commandez avant minuit pour profiter du prix 24h, même seul.'],
       ['Offre ratée ?', 'Rien n\'est perdu : les produits des offres terminées passent dans l\'Action dentaire, où les cabinets se mettent à plusieurs pour faire baisser le prix.']
     ])}</div>
   </section>
@@ -1806,23 +2071,23 @@ function h24Block() {
     <h2 class="sec-t">Questions fréquentes</h2>
     ${faqList([
       ['Les prix affichés sont-ils TTC ?', 'Tous les prix affichés sont TTC, comme sur le reste du site. La TVA appliquée est celle du produit (20 % ou 5,5 %).'],
-      ['Combien de temps dure une offre ?', 'Exactement une heure, de l\'heure pile à l\'heure pile suivante (heure de Paris). Le compte à rebours indique le temps restant.'],
-      ['Que se passe-t-il si je paie après la fin de l\'heure ?', 'Le prix 24h est valable pour toute commande validée avant la fin de l\'heure (heure de Paris). Après, c\'est le prix habituel qui s\'applique, même si le produit était déjà dans votre panier.'],
+      ['Combien de temps dure une offre ?', '24 heures, de minuit à minuit (heure de Paris). Le compte à rebours indique le temps restant.'],
+      ['Que se passe-t-il si je paie après minuit ?', 'Le prix 24h est valable pour toute commande validée avant minuit (heure de Paris). Après, c\'est le prix habituel qui s\'applique, même si le produit était déjà dans votre panier.'],
       ['Les quantités sont-elles limitées ?', 'Oui, chaque offre est valable dans la limite des stocks disponibles. Le badge « Plus que … en stock » signale les produits presque épuisés.'],
       ['Comment être prévenu de l\'ouverture d\'une offre ?', 'Cliquez sur « Me prévenir » sous l\'offre qui vous intéresse : ajoutez-la à votre agenda (Google, Apple, Outlook) ou laissez votre adresse e-mail.'],
       ['J\'ai raté une offre flash, que puis-je faire ?', 'Rendez-vous dans l\'Action dentaire. Les produits des offres terminées y restent visibles. Inscrivez-vous au groupe, sans paiement : si assez de cabinets s\'inscrivent, on vous rappelle pour commander au prix du palier. Sinon, le produit reste disponible à son prix habituel.'],
       ['Qui peut profiter des offres ?', 'Le 24h Dentaire est réservé aux membres VIP Dentaire, professionnels de santé : cabinets dentaires, centres et laboratoires.']
     ])}
-    <p class="muted" style="margin:12px 4px 0;font-size:12px">Chaque offre dure exactement une heure (heure de Paris) et s'applique automatiquement au produit pendant son créneau. Prix TTC, dans la limite des stocks disponibles. Offres réservées aux professionnels de santé.</p>
+    <p class="muted" style="margin:12px 4px 0;font-size:12px">Chaque offre dure 24 heures, de minuit à minuit (heure de Paris), et s'applique automatiquement au produit pendant sa journée. Prix TTC, dans la limite des stocks disponibles. Offres réservées aux professionnels de santé.</p>
   </section>`;
 }
 
 /* ---------- Action dentaire : page à part, ouverte à tous ---------- */
 V['action-dentaire'] = () => { const J = journey(), open = J.adUnlocked, left = Math.max(0, J.adOrders - S.orders); return `
   <section class="ad-hero">
-    <span class="vipx-pill">${ico(open ? 'check' : 'lock', 14, 2.6)} ${open ? 'Avantage fidélité · inscription sans paiement' : 'Avantage fidélité · à votre ' + J.adOrders + 'e commande'}</span>
     <h1>Action dentaire</h1>
     <p class="h24-lead">Mettez-vous à plusieurs cabinets pour faire baisser le prix. Plus on est nombreux, moins c'est cher.</p>
+    <p class="access">${ico(open ? 'check' : 'lock', 15, 2.4)} ${open ? 'Inscription sans paiement' : 'Accessible dès votre ' + J.adOrders + 'e commande'}</p>
     <div class="ad-tiers" aria-label="Exemple de paliers">${[['20 cabinets', '−XX %'], ['40 cabinets', '−XX %'], ['60 cabinets', '−XX %']].map(([a, b], i) => `<div style="--i:${i}"><b>${b}</b><small>${a}</small></div>`).join('')}</div>
     <p class="ad-ex">Exemple de paliers : chaque produit a les siens.</p>
     ${open ? '' : `<div class="ad-lock"><span class="lc-t"><b>Encore ${plural(left, 'commande')} pour rejoindre l'Action dentaire</b><small>${plural(S.orders, 'commande')} sur ${J.adOrders}</small><span class="jn-bar"><i style="width:${Math.max(4, Math.round(S.orders / J.adOrders * 100))}%"></i></span></span><a class="btn btn-onLight" href="${CONFIG.SHOP}/collections/all">Commander</a></div>`}
@@ -2128,7 +2393,7 @@ const thumbs = (files) => files.length ? `<ul class="q-files">${files.map((f, i)
 
 V['devis'] = () => {
   const p = profile(); const ships = S.addresses.filter(canShip); const ship = shipFor();
-  const seg = (id, n, t, h) => `<button type="button" class="seg" data-act="q-mode" data-mode="${id}" aria-pressed="${Q.mode === id}"><span class="n">${n}</span><span><b>${t}</b><small>${h}</small></span></button>`;
+  const seg = (id, n, t, h) => `<button type="button" class="seg" data-act="q-mode" data-mode="${id}" aria-pressed="${Q.mode === id}"><span class="n" aria-hidden="true">${ico({ file: 'upload', photo: 'camera', refs: 'search' }[id] || 'file', 18, 2)}</span><span><b>${t}</b><small>${h}</small></span></button>`;
   let panel = '';
   if (Q.mode === 'file') panel = `
     <label class="drop">${ico('upload', 34)}<b>Déposez votre liste de produits ou le devis de votre fournisseur</b><span class="muted">Excel, CSV, PDF ou photo · plusieurs fichiers possibles</span>
@@ -2171,8 +2436,6 @@ V['devis'] = () => {
       </div>
       ${panel}
       <div class="grid-form" style="margin-top:20px">
-        <div class="fld"><label for="q-by">Demande faite par</label><select id="q-by" class="select">${S.profiles.map((x) => `<option value="${x.id}" ${x.id === p.id ? 'selected' : ''}>${esc(x.name)} · ${esc(x.role)}</option>`).join('')}</select></div>
-        <div class="fld"><label for="q-ship">Livrer à</label>${ships.length ? `<select id="q-ship" class="select">${ships.map((a) => `<option value="${a.id}" ${ship && a.id === ship.id ? 'selected' : ''}>${esc(a.label)} · ${esc(a.zip)} ${esc(a.city)}</option>`).join('')}</select>` : `<button type="button" class="btn btn-ghost" style="width:100%" data-act="addr-new">${ico('plus', 16, 2.4)} Ajouter une adresse</button>`}</div>
         <details class="fld full more" ${keep('qnote', !!Q.note)}><summary>${ico('plus', 15, 2.4)} Ajouter une précision</summary><label for="q-note" class="sr">Précisions</label><textarea id="q-note" class="textarea" data-q="note" placeholder="Fréquence de commande, marques à garder impérativement, délai souhaité…">${esc(Q.note)}</textarea></details>
       </div>
       <div class="switch-row" style="margin-top:14px">
@@ -2190,7 +2453,7 @@ async function sendQuote(form) {
   if (Q.mode === 'file' && !Q.files.length) { err.textContent = 'Ajoutez votre liste de produits ou le devis de votre fournisseur.'; return; }
   if (Q.mode === 'photo' && !Q.photos.length) { err.textContent = 'Ajoutez au moins une photo de produit.'; return; }
   if (Q.mode === 'refs' && !Q.rows.length) { err.textContent = 'Ajoutez au moins un produit à votre liste.'; $('#q-search') && $('#q-search').focus(); return; }
-  const by = profile($('#q-by').value); const ship = addr(($('#q-ship') || {}).value);
+  const by = profile(); const ship = shipFor(by);
   const summary = Q.mode === 'file' ? (Q.supplier ? Q.supplier + ' : ' : '') + Q.files.map((f) => f.name).join(', ')
     : Q.mode === 'photo' ? plural(Q.photos.length, 'photo') + ' de produit' + (Q.photos.length > 1 ? 's' : '')
     : plural(Q.rows.length, 'référence');
@@ -2347,15 +2610,15 @@ V['vip'] = () => {
     ['tag', "Jusqu'à -60 %", 'sur certains produits, réservés au groupe'],
     ['lock', 'Offres exclusives', 'disponibles uniquement dans le groupe'],
     ['clock', 'Durée limitée', 'les premiers informés sont les premiers servis'],
-    ['clock', '24h Dentaire', 'une offre flash chaque heure, à la ' + h24Step().orders + 'e commande']
+    ['clock', '24h Dentaire', 'une offre flash chaque jour, à la ' + h24Step().orders + 'e commande']
   ];
   return `
   <section class="vipx" aria-labelledby="h-vip">
     <div class="vipx-hero">
       <div class="vipx-copy">
-        <span class="vipx-pill">${ico(unlocked ? 'check' : 'lock', 14, 2.6)} ${unlocked ? 'Vous faites partie du cercle' : 'Groupe WhatsApp privé · sur invitation'}</span>
         <h1 id="h-vip">${unlocked ? 'Bienvenue dans le cercle VIP Dentaire' : 'Entrez dans le cercle VIP Dentaire'}</h1>
         <p class="vipx-lead">Les meilleures offres d'oofti.fr, d'abord ici, sur votre téléphone.</p>
+        <p class="access">${ico(unlocked ? 'check' : 'lock', 15, 2.4)} ${unlocked ? 'Vous faites partie du groupe' : 'Groupe WhatsApp privé, sur invitation'}</p>
         <ul class="vipx-chips">${perks.map(([i, t]) => `<li>${ico(i, 15, 2.2)} ${t}</li>`).join('')}</ul>
         ${unlocked ? `
           <a class="vip-btn" href="${CONFIG.WHATSAPP_URL}" target="_blank" rel="noopener" data-act="vip-open" aria-label="Rejoindre le groupe vipdentaire.fr sur WhatsApp (nouvel onglet)"><img src="${IMG.button}" alt="" width="939" height="178"></a>
@@ -2473,7 +2736,7 @@ function prefsRender() {
         <h2 id="dlg-title" class="pw-title">Bienvenue sur oofti.fr 👋</h2>
         <p class="pw-lead">En répondant à <b>${n} questions rapides</b>, vous nous aidez à personnaliser votre expérience :</p>
         <ul class="pw-why">${['Des produits sélectionnés selon votre spécialité', 'Des offres et promotions adaptées à votre profil', 'Un service après-vente qui correspond à vos priorités', 'Des recommandations utiles dès votre première commande'].map((t) => `<li>${ico('check', 16, 3)}<span>${t}</span></li>`).join('')}</ul>
-        <div class="pw-reward"><span class="pw-gift">${ico('gift', 30, 2)}</span><div><span class="pw-tag">Récompense exclusive</span><b class="pw-big">10 % de remise</b><span>Sur votre prochaine commande de matériel.</span><small>Complétez ce formulaire pour débloquer votre avantage oofti.</small></div></div>
+        <div class="pw-reward"><span class="pw-gift">${ico('gift', 30, 2)}</span><div><span class="tag2 on-dark">Récompense exclusive</span><b class="pw-big">10 % de remise</b><span>Sur votre prochaine commande de matériel.</span><small>Complétez ce formulaire pour débloquer votre avantage oofti.</small></div></div>
         <p class="pw-meta">Durée estimée : 2 minutes · Vos réponses restent confidentielles.</p>
       </div>
       <div class="dlg-f pw-f pw-f-col"><button type="button" class="btn btn-primary pw-go" data-act="pw-next">Commencer ${ico('chevr', 16, 2.4)}</button><button type="button" class="linkbtn" data-act="dlg-close">Passer cette étape · compléter plus tard</button></div></div>`;
@@ -2487,7 +2750,7 @@ function prefsRender() {
   dlg.innerHTML = `<div class="pw" role="document">
     <div class="dlg-h pw-h"><div class="pw-prog"><div class="pw-pl"><span>Question ${PW.i + 1} / ${n}</span><span>${pct} %</span></div><div class="pw-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${PW.i}" aria-label="Progression du questionnaire"><i style="width:${pct}%"></i></div></div><button type="button" class="icon-btn" data-act="pw-close" aria-label="Fermer et reprendre plus tard">${ico('x', 18, 2)}</button></div>
     <div class="dlg-b">
-      <fieldset class="pw-fs"><legend><span class="eyebrow">Question ${PW.i + 1} / ${n}</span><span id="dlg-title" class="pw-q">${esc(q.q)}</span>${many ? `<span class="pw-help">Plusieurs choix possibles${q.max ? ' (' + q.max + ' maximum)' : ''}${q.max ? ` · <b>${sel.length}/${q.max}</b>` : ''}</span>` : ''}</legend>
+      <fieldset class="pw-fs"><legend><span id="dlg-title" class="pw-q">${esc(q.q)}</span>${many ? `<span class="pw-help">Plusieurs choix possibles${q.max ? ' (' + q.max + ' maximum)' : ''}${q.max ? ` · <b>${sel.length}/${q.max}</b>` : ''}</span>` : ''}</legend>
       <div class="pw-opts">${opts}</div></fieldset>
       ${last ? '<p class="pw-meta">Vos réponses sont confidentielles et utilisées uniquement pour améliorer votre expérience.</p>' : ''}
     </div>
@@ -2661,7 +2924,6 @@ document.addEventListener('input', (e) => { if (e.target.id === 'em-new' || e.ta
 /* ---------- Mes informations : une page, 5 onglets ---------- */
 const ITABS = [
   { id: 'profil', label: 'Profil', icon: 'account2' },
-  { id: 'facturation', label: 'Facturation', icon: 'file' },
   { id: 'adresses', label: 'Adresses', icon: 'pin' },
   { id: 'securite', label: 'Sécurité', icon: 'lock' }
 ];
@@ -2768,7 +3030,7 @@ V['parrainage'] = () => {
   const R = CONFIG.REFERRAL, msg = refMsg(), em = encodeURIComponent;
   const won = S.invites.filter((i) => i.st === 'ordered').length;
   return `<section class="card ref-hero">
-      <div class="ref-txt"><span class="pw-tag">Parrainage</span>
+      <div class="ref-txt">
         <h1 class="page-title">Invitez un confrère</h1>
         <p class="ref-deal"><b>${esc(R.newGift)}</b> pour lui, <b>${esc(R.youGift)}</b> pour vous.</p>
         <p class="ref-sub">Dès sa 1re commande livrée. Sans limite d'invitations.</p></div>
@@ -2832,7 +3094,7 @@ function acctTiles(cls = '') {
     ['#/mot-de-passe', 'lock', 'Mot de passe', S.pwdChangedAt ? pwWhen().replace('Modifié ', '') : 'Modifier'],
     ['#/infos?t=adresses', 'pin', 'Adresses', n ? plural(n, 'adresse') : 'Ajouter'],
     ['#/infos', 'account2', 'Coordonnées', 'Nom, téléphone'],
-    ['#/infos?t=facturation', 'file', 'Facturation', a.company || 'SIRET, TVA']
+    ['#/facturation', 'receipt', 'Facturation', a.company || 'Factures, SIRET, TVA']
   ];
   return `<nav class="acct-tiles ${cls}" aria-label="Gérer mon compte">${t.map(([h, i, l, s]) => `<a class="at" href="${h}"><span class="at-ic">${ico(i, 20, 2)}</span><span class="at-t"><b>${l}</b><small>${esc(s)}</small></span>${ico('chevr', 16, 2.4)}</a>`).join('')}</nav>`;
 }
@@ -2840,7 +3102,9 @@ const FIND = [
   [['mot de passe', 'mdp', 'password', 'securite', 'connexion', 'identifiant'], 'lock', 'Changer mon mot de passe', 'Mes informations · Sécurité', '#/mot-de-passe'],
   [['mail', 'identifiant', 'connexion'], 'mail', 'Modifier mon e-mail de connexion', 'Mes informations · Sécurité', '#/infos?t=securite'],
   [['adresse', 'livraison', 'livrer', 'cabinet'], 'pin', 'Mes adresses de livraison et de facturation', 'Mes informations · Adresses', '#/infos?t=adresses'],
-  [['factur', 'siret', 'tva', 'comptab', 'raison sociale'], 'file', 'Facturation : raison sociale, SIRET, TVA', 'Mes informations · Facturation', '#/infos?t=facturation'],
+  [['factur', 'siret', 'tva', 'comptab', 'raison sociale'], 'receipt', 'Facturation : factures, SIRET, TVA', 'Commander · Facturation', '#/facturation'],
+  [['location', 'louer', 'tealth', 'instrument', 'contre-angle', 'turbine', 'panne', 'piece a main', 'abonnement'], 'spark', 'Location d\'instruments Tealth', 'Abonnement payant · panne, échange neuf', '#/location-tealth'],
+  [['automatique', 'recurren', 'regulier', 'rupture', 'abonnement', 'prix bloque', 'reassort'], 'repeat', 'Commandes automatiques', 'Gratuit · prix garanti sur l’année', '#/commandes-auto'],
   [['facture', 'commande', 'suivi', 'colis', 'retour', 'livraison'], 'orders', 'Mes commandes et factures', 'Commander', '#/commandes'],
   [['telephone', 'tel', 'nom', 'prenom', 'coordonnee', 'profil', 'info'], 'account2', 'Mes coordonnées', 'Mes informations · Profil', '#/infos'],
   [['preference', 'questionnaire', 'question', '-10', 'bienvenue'], 'spark', 'Mes préférences (-10 %)', 'Mes informations · Profil', '#/questionnaire'],
@@ -2886,6 +3150,343 @@ function findAcct(q) {
 })();
 
 
+const DAY = 864e5;
+const isoDay = (d) => new Date(d).toISOString().slice(0, 10);
+const longDay = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short' });
+/* Abonnement Tealth : location d'instruments rotatifs (seule offre d'abonnement à ce jour) */
+const T_ = () => CONFIG.TEALTH;
+const addMonths = (iso, m) => { const d = new Date(iso + 'T12:00:00'); d.setMonth(d.getMonth() + m); return isoDay(d); };
+const monthsSince = (iso) => { const a = new Date(iso + 'T12:00:00'), b = new Date(); return Math.max(0, (b.getFullYear() - a.getFullYear()) * 12 + b.getMonth() - a.getMonth()); };
+const monthDay = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' });
+if (!S.rentals) { // Exemples de démonstration
+  S.rentals = [
+    { id: 'r1', name: 'Contre-angle implant 20:1, bague verte', start: addMonths(isoDay(Date.now()), -7), swapUsed: false, claim: null },
+    { id: 'r2', name: 'Turbine fibrée LED, compatible raccord rapide NSK', start: addMonths(isoDay(Date.now()), -2), swapUsed: false, claim: null }
+  ];
+}
+const subsActive = () => S.rentals;
+const tMonthly = () => S.rentals.length * T_().monthly;
+V['location-tealth'] = () => {
+  const T = T_(), n = S.rentals.length;
+  const rows = S.rentals.map((r) => {
+    const done = Math.min(T.months, monthsSince(r.start)), end = addMonths(r.start, T.months);
+    return `<li class="au-row">
+      <div class="au-top"><div class="au-name"><b>${esc(r.name)}</b><small>En location depuis ${monthDay(r.start)}</small></div>${r.claim ? '<span class="st st-due">Remplacement en cours</span>' : '<span class="st st-on">Active</span>'}</div>
+      <dl class="au-grid">
+        <div><dt>Prix</dt><dd>${eur(T.monthly)}<small>par mois (TTC)</small></dd></div>
+        <div><dt>Engagement</dt><dd>${done} / ${T.months} mois<span class="jn-bar"><i style="width:${Math.max(4, Math.round(done / T.months * 100))}%"></i></span></dd></div>
+        <div><dt>Fin d'engagement</dt><dd>${monthDay(end)}</dd></div>
+        <div><dt>Échange neuf</dt><dd>${r.swapUsed ? 'Utilisé' : '1 disponible'}<small>${r.swapUsed ? 'Remplacement en cas de panne inclus' : 'Même sans panne'}</small></dd></div>
+      </dl>
+      ${r.claim ? `<p class="au-note">${ico('truck', 15, 2.2)} Instrument neuf demandé le ${longDay(r.claim)}${r.claimFiles && r.claimFiles.length ? ', ' + plural(r.claimFiles.length, 'fichier') + ' joint' + (r.claimFiles.length > 1 ? 's' : '') : ''}, expédition sous 48 h ouvrées.</p>` : ''}
+      <div class="au-actions"><button type="button" class="btn btn-ghost btn-sm" data-act="rt-claim" data-id="${r.id}">${ico('info2', 15, 2.2)} Signaler une panne</button></div></li>`;
+  }).join('');
+  const offer = `<section class="card rt-offer">
+      <div class="rt-hero"><div class="rt-h"><h2>Louez vos instruments rotatifs</h2><p><b>À partir de ${eur(T.monthly)} TTC / mois</b> par instrument · prix fixe · engagement ${T.months} mois</p></div>
+        <div class="rt-vs"><div><small>Location, à partir de</small><b>${eur(T.monthly)}/mois</b><span>+ ${eur(T.fee)} de frais de dossier</span></div><div class="rt-vs-buy"><small>Achat classique</small><b>900 à 1 500 €</b><span>par instrument</span></div></div></div>
+      ${n ? `<details class="fold rt-more" ${keep('tealth-more')}><summary><span>${ico('spark', 17, 2.2)} Ce qui est inclus</span><span class="fold-hint">Voir</span></summary><div class="rt-more-b">` : ''}
+      <ul class="rt-why">${[['truck', 'Instrument neuf sous 48 h ouvrées', 'En cas de panne, sans attendre une réparation'], ['tag', 'Réparations à 0 €', 'Incluses pendant l\'engagement'], ['spark', '1 échange neuf par instrument', 'Même sans panne, pendant l\'engagement'], ['check', 'Moteur suisse, certifié MDR', 'Technologie Tealth']].map(([i, t, d]) => `<li><span class="at-ic">${ico(i, 19, 2)}</span><span><b>${t}</b><small>${d}</small></span></li>`).join('')}</ul>
+      <details class="fold" ${keep('tealth-list')}><summary><span>${ico('spark', 17, 2.2)} Les ${T.instruments.length} instruments disponibles</span><span class="fold-hint">Voir</span></summary>
+        <ul class="rt-list">${T.instruments.map((x) => `<li><span>${esc(x)}</span><b>dès ${eur(T.monthly)}/mois</b></li>`).join('')}</ul></details>
+      ${n ? '</div></details>' : ''}
+      <div class="form-end" style="margin-top:14px"><a class="btn btn-ghost" href="tel:${CONFIG.PHONE_TEL}">${ico('phone', 16, 2.2)} Parler à un conseiller</a><a class="btn btn-primary" href="${CONFIG.SHOP}${T.url}">${n ? 'Louer un autre instrument' : 'Composer mon devis'}</a></div>
+      <p class="muted" style="margin:12px 0 0;font-size:12.5px">Offre réservée aux professionnels de santé. Conditions d'usage, exclusions et durée minimale précisées dans le contrat d'adhésion.</p>
+    </section>`;
+  return `<section class="card">
+      <div class="svc-head"><div><div class="t-row"><h1 class="page-title">Location d'instruments Tealth</h1><span class="tag2 paid">Abonnement payant</span></div><p class="lead">${n ? 'Vos instruments rotatifs en location, remplacés neufs en cas de panne.' : 'Louez vos instruments rotatifs au lieu de les acheter.'} Engagement ${T.months} mois.</p></div>
+        <div class="svc-price"><small>à partir de</small><b>${eur(T.monthly)}</b><span>par mois et par instrument</span></div></div>
+      ${n ? `<div class="of-sum">
+        <div class="of-k hot"><b>${n}</b><span>${n > 1 ? 'instruments loués' : 'instrument loué'}</span></div>
+        <div class="of-k"><b class="of-d">${eur(tMonthly())}</b><span>par mois (TTC)</span></div>
+        <div class="of-k"><b class="of-d">48 h</b><span>pour un instrument neuf en cas de panne</span></div></div>
+      <ul class="au-list">${rows}</ul>` : `<div class="empty" style="margin-top:16px">${ico('spark', 28, 2)}<b>Vous ne louez pas encore d'instrument</b><p>Contre-angles, turbine, pièces à main : à partir de ${eur(T.monthly)} par mois, remplacés neufs en 48 h en cas de panne.</p></div>`}
+    </section>
+    ${offer}
+    <a class="svc-cross" href="#/commandes-auto"><span class="at-ic">${ico('repeat', 18, 2)}</span><span><b>Vous voulez recevoir vos consommables automatiquement ?</b><small>C'est un autre service, gratuit : la commande automatique, à prix garanti sur l'année.</small></span>${ico('chevr', 16, 2.4)}</a>`;
+};
+let RT_FILES = [];
+function rtFilesRender() {
+  const ul = $('#rt-files'); if (!ul) return;
+  ul.innerHTML = RT_FILES.map((f, i) => `<li>${f.type.startsWith('image/') ? `<img src="${URL.createObjectURL(f)}" alt="">` : `<span class="rt-fi">${ico(f.type.startsWith('video/') ? 'camera' : 'file', 18, 2)}</span>`}<span class="rt-fn">${esc(f.name)}</span><button type="button" class="icon-btn" data-act="rt-frm" data-i="${i}" aria-label="Retirer ${esc(f.name)}">${ico('x', 16, 2.4)}</button></li>`).join('');
+}
+document.addEventListener('change', (e) => {
+  if (e.target.id !== 'rt-f') return;
+  const add = [...e.target.files].filter((f) => f.size <= 25 * 1024 * 1024);
+  if (add.length < e.target.files.length) toast('Fichier trop lourd : 25 Mo maximum');
+  RT_FILES = RT_FILES.concat(add).slice(0, 5); e.target.value = ''; rtFilesRender();
+});
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-act="rt-frm"]'); if (b) { RT_FILES.splice(+b.dataset.i, 1); rtFilesRender(); } });
+function rtClaim(r) {
+  RT_FILES = [];
+  const ship = S.addresses.find((a) => a.id === S.defaultShip && canShip(a)) || S.addresses.find(canShip);
+  openDlg('Signaler une panne', `<div class="grid-form">
+      <div class="fld full"><span class="lbl">Instrument</span><div class="em-cur">${ico('spark', 18, 2)} ${esc(r.name)}</div></div>
+      <div class="fld full"><label for="rt-d">Que se passe-t-il ?</label><textarea class="input" id="rt-d" name="d" rows="3" placeholder="Ex. bruit anormal, chauffe, ne tourne plus…"></textarea><div class="err" data-err="d" aria-live="polite"></div></div>
+      <div class="fld full"><span class="lbl">Photo, vidéo ou fichier <span class="opt">facultatif</span></span>
+        <label class="rt-drop" for="rt-f">${ico('camera', 20, 2)}<span><b>Ajouter une photo ou un fichier</b><small>Pour nous montrer la panne : photo, vidéo du bruit, document. 5 fichiers maximum.</small></span></label>
+        <input class="sr" id="rt-f" type="file" multiple accept="image/*,video/*,.pdf,.doc,.docx">
+        <ul class="rt-files" id="rt-files" aria-live="polite"></ul></div>
+      <div class="fld full"><span class="lbl">Livraison de l'instrument neuf</span><div class="em-cur">${ico('pin', 18, 2)} ${ship ? esc(ship.label + ' · ' + ship.line1 + ', ' + ship.zip + ' ' + ship.city) : 'Aucune adresse de livraison : vous pourrez l\'ajouter juste après'}</div></div>
+    </div><p class="muted" style="margin:12px 0 0">Un instrument neuf part sous 48 h ouvrées. Renvoyez l'ancien : c'est nécessaire pour bénéficier du remplacement.</p>`,
+    `<button type="button" class="btn btn-ghost" data-act="dlg-close">Annuler</button><button class="btn btn-primary" type="submit">Recevoir un instrument neuf</button>`,
+    (fd, form) => {
+      if (!String(fd.get('d') || '').trim()) { form.querySelector('[data-err="d"]').textContent = 'Décrivez la panne en quelques mots.'; form.querySelector('#rt-d').focus(); return false; }
+      r.claim = isoDay(Date.now()); r.claimFiles = RT_FILES.map((x) => x.name); save();
+      if (CONFIG.TEALTH.claimWebhook) { const b = new FormData(); b.append('email', S.account.email); b.append('instrument', r.name); b.append('panne', fd.get('d')); RT_FILES.forEach((x) => b.append('fichiers', x, x.name)); fetch(CONFIG.TEALTH.claimWebhook, { method: 'POST', body: b }).catch(() => {}); }
+      render(); toast(ship ? 'Demande envoyée' + (RT_FILES.length ? ' avec ' + plural(RT_FILES.length, 'fichier') : '') + ' : instrument neuf sous 48 h ouvrées' : 'Demande envoyée : ajoutez votre adresse de livraison');
+      if (!ship) location.hash = '#/infos?t=adresses';
+    });
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act="rt-claim"]'); if (!b) return;
+  const r = S.rentals.find((x) => x.id === b.dataset.id); if (r) rtClaim(r);
+});
+
+/* Facturation : factures + informations qui y figurent */
+function invoices() { // Démo : une facture par commande passée
+  return Array.from({ length: S.orders }, (_, i) => {
+    const k = S.orders - i;
+    return { no: 'F-2026-' + String(1040 + k).padStart(5, '0'), order: '#OF' + (2100 + k), date: isoDay(Date.now() - i * 17 * DAY - 2 * DAY), ttc: Math.round((96 + ((k * 53) % 240) + k * 7.9) * 100) / 100 };
+  });
+}
+V['facturation'] = () => {
+  const inv = invoices(), y = new Date().getFullYear(), yearTot = inv.filter((x) => x.date.startsWith(String(y))).reduce((t, x) => t + x.ttc, 0);
+  const to = S.account.invoiceEmail || S.account.email;
+  const info = IPANES.facturation().replace('<h2 class="it-h">Facturation</h2><p class="lead">Ce qui figure sur vos factures.</p>', '<h2 class="it-h">Informations de facturation</h2><p class="lead">Ce qui figure sur vos factures.</p>').replace('<a class="linkbtn" href="#/commandes">Télécharger mes factures</a>', '<span></span>');
+  return `<section class="card">
+      <h1 class="page-title">Facturation</h1><p class="lead">Vos factures et les informations qui y figurent.</p>
+      <div class="of-sum">
+        <div class="of-k hot"><b>${inv.length}</b><span>${inv.length > 1 ? 'factures' : 'facture'}</span></div>
+        <div class="of-k"><b class="of-d">${eur(yearTot)}</b><span>commandé en ${y} (TTC)</span></div>
+        <div class="of-k"><b class="of-d of-mail">${esc(to)}</b><span>reçoit vos factures</span></div>
+      </div>
+      <div class="card-h" style="margin:6px 0 0"><h2 class="it-h">Mes factures</h2>${inv.length ? `<button type="button" class="btn btn-ghost btn-sm" data-act="inv-all">${ico('download', 16, 2.2)} Tout télécharger (${y})</button>` : ''}</div>
+      ${inv.length ? `<ul class="inv-rows">${inv.map((x) => `<li><span class="sub-ic">${ico('receipt', 20, 2)}</span><span class="lc-t"><b>${x.no}</b><small>${longDay(x.date)} · commande ${x.order}</small></span><span class="inv-amt">${eur(x.ttc)}</span><span class="badge badge-express">Payée</span><button type="button" class="icon-btn" data-act="inv-dl" data-no="${x.no}" aria-label="Télécharger la facture ${x.no} en PDF" title="Télécharger (PDF)">${ico('download', 18, 2.2)}</button></li>`).join('')}</ul>`
+        : `<div class="empty" style="margin-top:14px">${ico('receipt', 28, 2)}<b>Pas encore de facture</b><p>Chaque commande génère sa facture, envoyée à ${esc(to)} et à retrouver ici.</p><a class="btn btn-primary" href="${CONFIG.SHOP}/collections/all">Commander</a></div>`}
+    </section>
+    ${info}`;
+};
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act="inv-dl"],[data-act="inv-all"]'); if (!b) return;
+  if (CONFIG.INVOICE_URL && b.dataset.no) { window.open(CONFIG.INVOICE_URL.replace('{no}', encodeURIComponent(b.dataset.no)), '_blank', 'noopener'); return; }
+  toast(b.dataset.no ? 'Démo : la facture ' + b.dataset.no + ' sera téléchargée en PDF' : 'Démo : toutes les factures de l\'année seront téléchargées');
+});
+window.addEventListener('hashchange', () => { if (location.hash.startsWith('#/infos?t=facturation')) location.hash = '#/facturation'; });
+if (location.hash.startsWith('#/infos?t=facturation')) location.hash = '#/facturation';
+
+/* ---------- Commandes automatiques (gratuit) : récurrence de produits à prix bloqué ---------- */
+ICONS.edit = ICONS.edit || 'M4 20h4L19 9l-4-4L4 16zM14 6l4 4';
+const FREQS = [2, 4, 6, 8, 12];
+const everyTxt = (w) => w === 4 ? 'tous les mois' : w === 8 ? 'tous les 2 mois' : w === 12 ? 'tous les 3 mois' : 'toutes les ' + w + ' semaines';
+const demoPrice = (s) => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 997; return 8 + (h % 55) + 0.9; };
+if (!S.auto) { // Exemples de démonstration (prix d'exemple)
+  S.auto = [
+    { id: 'a1', name: 'Fil de suture PGA WEGO, polyglycolique', ref: 'WEGO-PGA', qty: 2, every: 4, next: isoDay(Date.now() + 9 * DAY), paused: false, price: 24.9, now: 26.9, since: isoDay(Date.now() - 95 * DAY) },
+    { id: 'a2', name: 'Fuji PLUS GC, ciment verre ionomère', ref: 'GC-FP', qty: 1, every: 8, next: isoDay(Date.now() + 23 * DAY), paused: false, price: 89.9, now: 89.9, since: isoDay(Date.now() - 30 * DAY) },
+    { id: 'a3', name: 'Pola Night SDI, gel de blanchiment', ref: 'SDI-PN', qty: 3, every: 6, next: isoDay(Date.now() + 12 * DAY), paused: false, price: 39.9, now: 42.9, since: isoDay(Date.now() - 380 * DAY) },
+    { id: 'a4', name: 'Recip-One bleues, limes réciproques', ref: 'RO-BL', qty: 4, every: 4, next: isoDay(Date.now() + 5 * DAY), paused: false, price: 44.9, now: 47.9, since: isoDay(Date.now() - 340 * DAY) }
+  ];
+}
+// Garantie de prix : jusqu'au 31 décembre de l'année en cours
+const yearEnd = (iso) => iso.slice(0, 4) + '-12-31';
+const lockEnd = (s) => yearEnd(s.since);
+const today = () => isoDay(Date.now());
+const lockState = (s) => { const end = lockEnd(s), up = (s.now || s.price) > s.price;
+  if (end < today()) return up ? 'renew' : 'ok'; // prix inchangé : la garantie repart automatiquement
+  return up && (new Date(end) - Date.now()) / DAY <= 45 ? 'soon' : 'ok'; };
+S.auto.forEach((s) => { if (lockEnd(s) < today() && !((s.now || s.price) > s.price)) s.since = today(); });
+const autoActive = () => S.auto.filter((s) => !s.paused && lockState(s) !== 'renew');
+const autoNext = () => autoActive().map((s) => s.next).sort()[0];
+const autoSaved = () => S.auto.filter((s) => lockState(s) !== 'renew').reduce((t, s) => t + Math.max(0, (s.now || s.price) - s.price) * s.qty, 0);
+const longDate = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+V['commandes-auto'] = () => {
+  const act = autoActive(), nx = autoNext(), sv = autoSaved();
+  const rows = S.auto.map((s) => {
+    const up = (s.now || s.price) > s.price, ls = lockState(s), off = s.paused || ls === 'renew';
+    const status = ls === 'renew' ? '<span class="st st-due">À renouveler</span>' : s.paused ? '<span class="st st-off">En pause</span>' : '<span class="st st-on">Active</span>';
+    const notice = ls === 'renew'
+      ? `<div class="renew is-due"><span><b>Votre prix garanti a pris fin le ${longDate(lockEnd(s))}.</b> Le prix ${today().slice(0, 4)} est de ${eur(s.now)} (au lieu de ${eur(s.price)}). Les livraisons reprendront dès votre accord.</span><button type="button" class="btn btn-primary btn-sm" data-act="au-renew" data-id="${s.id}">Continuer à ${eur(s.now)}</button></div>`
+      : ls === 'soon' ? `<p class="au-note">${ico('info2', 15, 2.2)} Au 1er janvier, le prix passera à ${eur(s.now)}. Nous vous demanderons de confirmer.</p>` : '';
+    return `<li class="au-row ${off ? 'off' : ''}">
+      <div class="au-top">
+        <div class="au-name"><b>${esc(s.name)}</b><small>Réf. ${esc(s.ref)}</small></div>
+        ${status}
+      </div>
+      <dl class="au-grid">
+        <div><dt>Quantité</dt><dd>${s.qty}</dd></div>
+        <div><dt>Rythme</dt><dd>${everyTxt(s.every).replace(/^./, (c) => c.toUpperCase())}</dd></div>
+        <div><dt>Prochaine livraison</dt><dd>${off ? '–' : longDay(s.next)}</dd></div>
+        <div><dt>Prix garanti</dt><dd>${ls === 'renew' ? '–' : `${eur(s.price)}${up ? ` <s>${eur(s.now)}</s>` : ''}`}<small>${ls === 'renew' ? 'À renouveler' : up ? 'Vous économisez ' + eur((s.now - s.price) * s.qty) + ' par livraison' : 'Jusqu\'au ' + longDate(lockEnd(s))}</small></dd></div>
+      </dl>
+      ${notice}
+      <div class="au-actions">
+        <button type="button" class="btn btn-ghost btn-sm" data-act="au-edit" data-id="${s.id}">${ico('edit', 15, 2.2)} Modifier</button>
+        ${off ? '' : `<button type="button" class="btn btn-ghost btn-sm" data-act="au-skip" data-id="${s.id}">${ico('skip', 15, 2.2)} Décaler la prochaine livraison</button>`}
+        ${ls === 'renew' ? '' : `<button type="button" class="btn btn-ghost btn-sm" data-act="au-pause" data-id="${s.id}">${ico(s.paused ? 'play' : 'pause', 15, 2.2)} ${s.paused ? 'Reprendre' : 'Mettre en pause'}</button>`}
+      </div></li>`;
+  }).join('');
+  return `<section class="card">
+      <div class="svc-head"><div><div class="t-row"><h1 class="page-title">Commandes automatiques</h1><span class="tag2 free">Gratuit et sans engagement</span></div><p class="lead">Pour les produits que vous commandez en volume ou régulièrement : ils arrivent tout seuls, au bon rythme, et vous ne tombez plus jamais en rupture.</p></div></div>
+      ${S.auto.length ? `<div class="svc-act"><button type="button" class="btn btn-primary" data-act="au-new">${ico('plus', 18, 2.4)} Ajouter un produit</button></div>` : ''}
+${S.auto.length ? '' : `<ul class="au-why">${[['clock', 'Prévenu à l\'avance', 'Un e-mail 3 jours avant chaque envoi'], ['lock', 'Prix garanti sur l\'année', 'Protégé des hausses jusqu\'au 31 décembre'], ['repeat', 'Rythme et quantité', 'Modifiables à tout moment'], ['pause', 'Pause ou arrêt', 'En un clic, quand vous voulez']].map(([i, t, d]) => `<li><span class="at-ic">${ico(i, 18, 2.2)}</span><span><b>${t}</b><small>${d}</small></span></li>`).join('')}</ul>`}
+      ${S.auto.length ? `<div class="of-sum">
+        <div class="of-k hot"><b>${act.length}</b><span>${act.length > 1 ? 'produits en commande automatique' : 'produit en commande automatique'}</span></div>
+        <div class="of-k"><b class="of-d">${nx ? longDay(nx) : '–'}</b><span>prochaine livraison</span></div>
+        <div class="of-k"><b class="of-d">${sv ? eur(sv) : autoActive().length}</b><span>${sv ? 'économisés à chaque livraison grâce au prix garanti' : 'prix garantis'}</span></div></div>
+      <ul class="au-list">${rows}</ul>` : `<div class="empty" style="margin-top:16px">${ico('repeat', 28, 2)}<b>Aucune commande automatique pour l'instant</b><p>Choisissez un produit, une quantité et un rythme : il arrive tout seul, au prix d'aujourd'hui garanti jusqu'au 31 décembre.</p><button type="button" class="btn btn-primary" data-act="au-new">${ico('plus', 18, 2.4)} Créer ma première commande automatique</button></div>`}
+    </section>
+    ${S.auto.length ? `<section class="card"><h2 class="it-h">Les avantages</h2><ul class="au-why">${[['clock', 'Prévenu à l\'avance', 'Un e-mail 3 jours avant chaque envoi'], ['lock', 'Prix garanti sur l\'année', 'Protégé des hausses jusqu\'au 31 décembre'], ['repeat', 'Rythme et quantité', 'Modifiables à tout moment'], ['pause', 'Pause ou arrêt', 'En un clic, quand vous voulez']].map(([i, t, d]) => `<li><span class="at-ic">${ico(i, 18, 2.2)}</span><span><b>${t}</b><small>${d}</small></span></li>`).join('')}</ul></section>` : ''}
+    <section class="card"><h2 class="it-h">Comment ça marche</h2>
+      ${nsteps([['Choisissez vos produits', 'Gants, fils de suture, ciments… et la quantité habituelle.'], ['Réglez le rythme', 'Toutes les 2 semaines à tous les 3 mois. Un e-mail vous prévient 3 jours avant chaque envoi.'], ['Votre prix est garanti pour l\'année en cours', 'Le prix du jour de votre inscription est conservé jusqu\'au 31 décembre, même si le tarif du catalogue augmente.'], ['Chaque nouvelle année, vous confirmez', 'Si le prix a augmenté au 1er janvier, nous vous prévenons et vous confirmez au nouveau tarif pour l\'année. S\'il n\'a pas bougé, tout continue automatiquement.'], ['Gardez la main', 'Modifiez la quantité ou le rythme, décalez, mettez en pause ou arrêtez quand vous voulez.']])}
+    </section>
+    <a class="svc-cross" href="#/location-tealth"><span class="at-ic">${ico('spark', 18, 2)}</span><span><b>Vous cherchez la location d'instruments rotatifs ?</b><small>C'est un autre service : l'abonnement payant Tealth, à partir de ${eur(CONFIG.TEALTH.monthly)} par mois et par instrument.</small></span>${ico('chevr', 16, 2.4)}</a>`;
+};
+function autoForm(s) {
+  const pool = [...S.saved.map((p) => ({ name: p.name, ref: p.ref || '' })), ...CONFIG.DEMO_CATALOG].filter((p, i, a) => a.findIndex((x) => x.name === p.name) === i);
+  const isNew = !s; s = s || { qty: 1, every: 4, next: isoDay(Date.now() + 7 * DAY) };
+  openDlg(isNew ? 'Nouvelle commande automatique' : 'Modifier la commande automatique', `<div class="grid-form">
+      ${isNew ? `<div class="fld full"><label for="au-p">Produit</label><select class="select" id="au-p" name="p"><option value="">Choisir un produit…</option>${pool.map((p, i) => `<option value="${i}">${esc(p.name)}</option>`).join('')}</select><div class="err" data-err="p" aria-live="polite"></div></div>` : `<div class="fld full"><span class="lbl">Produit</span><div class="em-cur">${ico('repeat', 18, 2)} ${esc(s.name)}</div></div>`}
+      <div class="fld"><label for="au-q">Quantité</label><input class="input" id="au-q" name="qty" type="number" min="1" max="99" value="${s.qty}" inputmode="numeric"></div>
+      <div class="fld"><label for="au-e">Rythme</label><select class="select" id="au-e" name="every">${FREQS.map((w) => `<option value="${w}" ${w === s.every ? 'selected' : ''}>${everyTxt(w).replace(/^./, (c) => c.toUpperCase())}</option>`).join('')}</select></div>
+      <div class="fld full"><label for="au-n">${isNew ? '1re livraison' : 'Prochaine livraison'}</label><input class="input" id="au-n" name="next" type="date" min="${isoDay(Date.now() + DAY)}" value="${s.next}"></div>
+    </div>
+    <p class="lock-note">${ico('lock', 15, 2.4)} ${isNew ? 'Le prix du jour est garanti pour l\'année en cours, jusqu\'au ' + longDate(yearEnd(today())) + '.' : 'Votre prix garanti (' + eur(s.price) + ') est conservé jusqu\'au ' + longDate(lockEnd(s)) + '.'} Gratuit et sans engagement.</p>
+    ${isNew ? '' : '<button type="button" class="linkbtn sub-stop" data-act="au-stop" data-id="' + s.id + '">Arrêter cette commande automatique</button>'}`,
+    `<button type="button" class="btn btn-ghost" data-act="dlg-close">Annuler</button><button class="btn btn-primary" type="submit">${isNew ? 'Créer' : 'Enregistrer'}</button>`,
+    (fd, form) => {
+      const qty = Math.max(1, Math.min(99, parseInt(fd.get('qty'), 10) || 1)), every = +fd.get('every'), next = fd.get('next') || s.next;
+      if (isNew) {
+        const p = pool[fd.get('p')];
+        if (!p) { form.querySelector('[data-err="p"]').textContent = 'Choisissez un produit.'; form.querySelector('#au-p').focus(); return false; }
+        const price = demoPrice(p.ref || p.name);
+        S.auto.push({ id: 'a' + Date.now().toString(36), name: p.name, ref: p.ref, qty, every, next, paused: false, price, now: price, since: isoDay(Date.now()) });
+        toast('Commande automatique créée : 1re livraison le ' + longDay(next));
+      } else { Object.assign(s, { qty, every, next }); toast('Commande automatique modifiée'); }
+      save(); render();
+    });
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-act^="au-"]'); if (!b) return;
+  const a = b.dataset.act, s = S.auto.find((x) => x.id === b.dataset.id);
+  if (a === 'au-new') autoForm();
+  if (a === 'au-renew' && s) confirmDlg('Continuer au nouveau prix ?', `« ${esc(s.name)} » continuera d'être livré ${everyTxt(s.every)}, au prix de ${eur(s.now)} garanti jusqu'au ${longDate(yearEnd(today()))}.`, 'Continuer', () => { s.price = s.now; s.since = today(); if (s.next < isoDay(Date.now() + DAY)) s.next = isoDay(Date.now() + 7 * DAY); save(); render(); toast('C\'est reparti : prix garanti jusqu\'au ' + longDate(lockEnd(s))); }, false);
+  if (a === 'au-edit' && s) autoForm(s);
+  if (a === 'au-skip' && s) { s.next = isoDay(new Date(s.next + 'T12:00:00').getTime() + s.every * 7 * DAY); save(); render(); toast('Livraison décalée au ' + longDay(s.next)); }
+  if (a === 'au-pause' && s) { s.paused = !s.paused; if (!s.paused && s.next < isoDay(Date.now() + DAY)) s.next = isoDay(Date.now() + 7 * DAY); save(); render(); toast(s.paused ? 'Commande automatique en pause · la garantie de prix continue de courir' : 'Reprise : prochaine livraison le ' + longDay(s.next)); }
+  if (a === 'au-stop' && s) { dlg.close(); confirmDlg('Arrêter cette commande automatique ?', `« ${esc(s.name)} » ne sera plus livré automatiquement, et le prix garanti (${eur(s.price)}) sera perdu.`, 'Arrêter', () => { S.auto = S.auto.filter((x) => x !== s); save(); render(); toast('Commande automatique arrêtée'); }); }
+});
+
+
+// Les blocs « Comment ça marche » se replient : un clic sur le titre pour les ouvrir
+const HOW_OPEN = {};
+function howFold() {
+  document.querySelectorAll('#main section').forEach((sec) => {
+    const h = sec.querySelector(':scope > h2, :scope > .card-h h2'); if (!h || sec.dataset.how) return;
+    if (!/^Comment (ça marche|fonctionne)/.test(h.textContent.trim())) return;
+    sec.dataset.how = 1; const key = location.hash.split('?')[0] + h.textContent;
+    const body = document.createElement('div'); body.className = 'how-body'; body.id = 'how-' + Math.random().toString(36).slice(2, 8);
+    [...sec.childNodes].filter((n) => n !== h && !(n.contains && n.contains(h))).forEach((n) => body.appendChild(n)); sec.appendChild(body);
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'how-btn'; btn.setAttribute('aria-controls', body.id);
+    btn.innerHTML = '<span>' + h.innerHTML + '</span>' + ico('chev', 18, 2.4); h.innerHTML = ''; h.appendChild(btn); sec.classList.add('how');
+    const set = (o) => { btn.setAttribute('aria-expanded', o); body.hidden = !o; sec.classList.toggle('open', o); };
+    set(!!HOW_OPEN[key]); btn.addEventListener('click', () => { HOW_OPEN[key] = !HOW_OPEN[key]; set(HOW_OPEN[key]); });
+  });
+}
+new MutationObserver(howFold).observe($('#main'), { childList: true }); setTimeout(howFold, 0);
+/* ---------- Sélecteur de date oofti (remplace le calendrier du navigateur) ---------- */
+const DP_M = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const DP_D = ['lu', 'ma', 'me', 'je', 've', 'sa', 'di'];
+const dpIso = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const dpDate = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d); };
+const dpFr = (iso) => iso ? iso.split('-').reverse().join('/') : '';
+const dpLong = (iso) => dpDate(iso).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+function dpParse(txt) { // tolérant : 5/3/27, 05.03.2027, 5-3-2027, 5 3 2027
+  const m = String(txt).trim().match(/^(\d{1,2})\D+(\d{1,2})\D+(\d{2}|\d{4})$/); if (!m) return null;
+  let [, d, mo, y] = m.map(Number); if (y < 100) y += 2000;
+  const dt = new Date(y, mo - 1, d); return dt.getMonth() === mo - 1 && dt.getDate() === d ? dpIso(dt) : 'bad';
+}
+function dpEnhance(root) {
+  root.querySelectorAll('input[type="date"]:not([data-dp])').forEach((src) => {
+    const wrap = document.createElement('div'); wrap.className = 'dp';
+    const hid = document.createElement('input'); hid.type = 'hidden'; hid.name = src.name; hid.value = src.value;
+    const txt = document.createElement('input'); txt.type = 'text'; txt.className = 'input dp-in'; txt.id = src.id; txt.inputMode = 'numeric'; txt.autocomplete = 'off';
+    txt.placeholder = 'JJ/MM/AAAA'; txt.value = dpFr(src.value); txt.dataset.dp = 1; txt.dataset.min = src.min || ''; txt.dataset.max = src.max || '';
+    const hint = document.createElement('div'); hint.className = 'dp-hint'; hint.id = src.id + '-hint';
+    txt.setAttribute('aria-describedby', hint.id);
+    const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'dp-btn'; btn.setAttribute('aria-label', 'Ouvrir le calendrier'); btn.setAttribute('aria-haspopup', 'dialog'); btn.innerHTML = ico('calendar', 19, 2);
+    const box = document.createElement('div'); box.className = 'dp-box';
+    box.append(txt, btn); wrap.append(box, hint, hid); src.replaceWith(wrap);
+    const setHint = (msg, bad) => { hint.textContent = msg; hint.classList.toggle('bad', !!bad); txt.toggleAttribute('aria-invalid', !!bad); };
+    const showOk = () => setHint(hid.value ? dpLong(hid.value).replace(/^./, (c) => c.toUpperCase()) : 'Format : JJ/MM/AAAA', false);
+    const commit = (iso) => { hid.value = iso; txt.value = dpFr(iso); showOk(); };
+    const check = () => {
+      if (!txt.value.trim()) { hid.value = ''; showOk(); return; }
+      const iso = dpParse(txt.value);
+      if (!iso) return setHint('Écrivez la date au format JJ/MM/AAAA, par exemple ' + dpFr(dpIso(new Date(Date.now() + 7 * DAY))) + '.', true);
+      if (iso === 'bad') return setHint('Cette date n\'existe pas. Vérifiez le jour et le mois.', true);
+      if (txt.dataset.min && iso < txt.dataset.min) return setHint('Choisissez une date à partir du ' + dpLong(txt.dataset.min) + '.', true);
+      if (txt.dataset.max && iso > txt.dataset.max) return setHint('Choisissez une date avant le ' + dpLong(txt.dataset.max) + '.', true);
+      commit(iso);
+    };
+    txt.addEventListener('change', check); txt.addEventListener('blur', check);
+    txt.addEventListener('keydown', (e) => { if (e.key === 'ArrowDown' && e.altKey) { e.preventDefault(); dpOpen(); } });
+    showOk();
+    let pop = null, view = null, focusIso = null;
+    const dpClose = (back) => { if (!pop) return; pop.remove(); pop = null; window.DP_OPEN = false; btn.setAttribute('aria-expanded', 'false'); document.removeEventListener('pointerdown', outside, true); if (back) txt.focus(); };
+    const outside = (e) => { if (pop && !pop.contains(e.target) && !box.contains(e.target)) dpClose(false); };
+    const can = (iso) => !(txt.dataset.min && iso < txt.dataset.min) && !(txt.dataset.max && iso > txt.dataset.max);
+    function draw() {
+      const y = view.getFullYear(), m = view.getMonth(), first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate(), todayIso = dpIso(new Date());
+      const minD = txt.dataset.min ? dpDate(txt.dataset.min) : null, prevOk = !minD || new Date(y, m, 0) >= minD;
+      let cells = ''; for (let i = 0; i < first; i++) cells += '<span></span>';
+      for (let d = 1; d <= days; d++) {
+        const iso = dpIso(new Date(y, m, d)), ok = can(iso), sel = iso === hid.value;
+        cells += `<button type="button" class="dp-d${sel ? ' sel' : ''}${iso === todayIso ? ' today' : ''}" data-iso="${iso}" ${ok ? '' : 'disabled aria-disabled="true"'} tabindex="${iso === focusIso ? 0 : -1}" aria-label="${dpLong(iso)}${iso === todayIso ? ', aujourd\'hui' : ''}${ok ? '' : ', indisponible'}" ${sel ? 'aria-current="date"' : ''}>${d}</button>`;
+      }
+      const base = txt.dataset.min || todayIso;
+      const quick = [['Dans 1 semaine', 7], ['Dans 2 semaines', 14], ['Dans 1 mois', 30]].map(([l, n]) => { const iso = dpIso(new Date(dpDate(base).getTime() + (n - 1) * DAY)); return `<button type="button" class="dp-q${iso === hid.value ? ' on' : ''}" data-iso="${iso}">${l}<small>${dpDate(iso).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}</small></button>`; }).join('');
+      pop.innerHTML = `<div class="dp-quick" aria-label="Choix rapides">${quick}</div>
+        <div class="dp-head"><button type="button" class="dp-nav" data-nav="-1" aria-label="Mois précédent" ${prevOk ? '' : 'disabled'}>${ico('chevl', 18, 2.4)}</button><b aria-live="polite">${DP_M[m].replace(/^./, (c) => c.toUpperCase())} ${y}</b><button type="button" class="dp-nav" data-nav="1" aria-label="Mois suivant">${ico('chevr', 18, 2.4)}</button></div>
+        <div class="dp-wk" aria-hidden="true">${DP_D.map((x) => `<span>${x}</span>`).join('')}</div>
+        <div class="dp-grid" role="grid">${cells}</div>
+        <div class="dp-foot"><span>${hid.value ? 'Choisi : ' + dpLong(hid.value) : 'Aucune date choisie'}</span><button type="button" class="linkbtn" data-close>Fermer</button></div>`;
+    }
+    function dpOpen() {
+      if (pop) return dpClose(true);
+      const start = hid.value || (txt.dataset.min && txt.dataset.min > dpIso(new Date()) ? txt.dataset.min : dpIso(new Date()));
+      focusIso = can(start) ? start : txt.dataset.min; view = dpDate(focusIso); view.setDate(1);
+      pop = document.createElement('div'); pop.className = 'dp-pop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Choisir une date');
+      wrap.appendChild(pop); window.DP_OPEN = true; draw(); btn.setAttribute('aria-expanded', 'true');
+      const f = pop.querySelector('.dp-d[tabindex="0"]'); if (f) f.focus({ preventScroll: true }); pop.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      document.addEventListener('pointerdown', outside, true);
+      pop.addEventListener('click', (e) => {
+        const n = e.target.closest('[data-nav]'), d = e.target.closest('.dp-d,.dp-q');
+        if (n) { view.setMonth(view.getMonth() + +n.dataset.nav); focusIso = dpIso(view); draw(); return; }
+        if (d && !d.disabled) { commit(d.dataset.iso); dpClose(true); return; }
+        if (e.target.closest('[data-close]')) dpClose(true);
+      });
+      pop.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); return dpClose(true); }
+        const cur = e.target.closest('.dp-d'); if (!cur) return;
+        const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key];
+        let d = dpDate(cur.dataset.iso);
+        if (step) d = new Date(d.getTime() + step * DAY);
+        else if (e.key === 'PageUp' || e.key === 'PageDown') d.setMonth(d.getMonth() + (e.key === 'PageUp' ? -1 : 1));
+        else return;
+        e.preventDefault(); let iso = dpIso(d); if (!can(iso)) return;
+        focusIso = iso; if (d.getMonth() !== view.getMonth() || d.getFullYear() !== view.getFullYear()) { view = new Date(d.getFullYear(), d.getMonth(), 1); draw(); }
+        else pop.querySelectorAll('.dp-d').forEach((b) => b.tabIndex = b.dataset.iso === iso ? 0 : -1);
+        pop.querySelector(`.dp-d[data-iso="${iso}"]`).focus();
+      });
+    }
+    btn.addEventListener('click', dpOpen);
+  });
+}
+ICONS.calendar = ICONS.calendar || 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4';
+new MutationObserver(() => dpEnhance(document)).observe(document.body, { childList: true, subtree: true });
+
+dlg.addEventListener('cancel', (e) => { if (window.DP_OPEN) e.preventDefault(); });
+
 function prefsCard() {
   const J = journey(), qs = PQ(), pct = Math.round(J.pDone / J.pTotal * 100);
   const rows = qs.map((q, i) => { const v = pAns(q); return `<li class="${v ? 'ok' : ''}"><span class="ck">${ico(v ? 'check' : 'plus', 15, 2.8)}</span><span style="flex:1;min-width:0"><b class="pf-k">${esc(q.short)}</b><small class="pf-v">${v ? esc(Array.isArray(v) ? v.join(', ') : v) : 'Pas encore répondu'}</small></span><button type="button" class="linkbtn" data-act="prefs-open" data-i="${i}" aria-label="${v ? 'Modifier' : 'Répondre'} : ${esc(q.short)}">${v ? 'Modifier' : 'Répondre'}</button></li>`; }).join('');
@@ -2894,7 +3495,7 @@ function prefsCard() {
     <div class="card-h"><div><h2 style="font-size:18px">Mes préférences</h2><p class="muted" style="margin:4px 0 0">Merci ! Votre code -10 % est débloqué.</p></div><span class="badge badge-express">8/8 · Débloqué</span></div>${list}</section>`;
   return `<section class="card" id="mes-preferences">
     <div class="pf-cta"><span class="pf-gift">${ico('gift', 26, 2)}</span>
-      <div class="pf-txt"><span class="pf-tag">Mes préférences</span><b>Débloquez -10 % sur votre 1re commande</b><span>Répondez à ${J.pTotal} questions rapides · 2 minutes${J.pDone ? ' · déjà ' + J.pDone + '/' + J.pTotal : ''}</span>
+      <div class="pf-txt"><b>Débloquez -10 % sur votre 1re commande</b><span>Répondez à ${J.pTotal} questions rapides · 2 minutes${J.pDone ? ' · déjà ' + J.pDone + '/' + J.pTotal : ''}</span>
         <span class="pf-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${J.pTotal}" aria-valuenow="${J.pDone}" aria-label="Questions répondues"><i style="width:${Math.max(pct, 3)}%"></i></span></div>
       <button type="button" class="btn btn-onLight pf-go" data-act="prefs-open">${J.pDone ? 'Reprendre' : 'Obtenir mes -10 %'} ${ico('chevr', 16, 2.4)}</button></div>
     ${list}</section>`;
