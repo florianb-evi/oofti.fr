@@ -1408,6 +1408,12 @@ p,small,.lead,dd,li{text-wrap:pretty}
 .hero-st{max-width:46ch}
 .lock-note,.q-equiv-note,.au-note{align-items:flex-start!important;line-height:1.45}
 .lock-note>svg,.q-equiv-note>svg,.au-note>svg{flex:0 0 16px;width:16px;height:16px;margin-top:2px}
+/* Dans une rangée : 1 action principale teintée, les autres neutres */
+.btn-ghost~.btn-ghost,.btn-soft~.btn-soft,.btn-ghost~.btn-soft,.btn-soft~.btn-ghost{background:#eef2f3!important;color:var(--metal)!important}
+.btn-ghost~.btn-ghost:hover,.btn-soft~.btn-soft:hover{background:#e3e9eb!important}
+.btn-ghost~.btn-ghost svg{opacity:.75}
+.btn-ghost~.btn-ghost~.btn-ghost{background:transparent!important;box-shadow:inset 0 0 0 1px #dfe6e8!important}
+.btn-ghost~.btn-ghost~.btn-ghost:hover{background:#f3f6f7!important}
 </style>
 </head>
 <body>
